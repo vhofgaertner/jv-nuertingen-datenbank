@@ -15,14 +15,20 @@ const { e } = Astro.props as { e: Eintrag };
 const d = e.data;
 const { Content } = await render(e);
 const titelbild = d.bild ? bild(d.bild, e.id) : null;
-const steckbrief = steckbriefFelder(e.collection)
-  .map((f) => [
-    f.label ?? f.name,
-    f.name === 'dauer' && d[f.name]
+
+const PRAXIS_FELDER = new Set(['dauer', 'gruppengroesse', 'material']);
+const alleSteckbriefFelder = steckbriefFelder(e.collection)
+  .map((f) => ({
+    name: f.name,
+    label: f.label ?? f.name,
+    wert: f.name === 'dauer' && d[f.name]
       ? `${d[f.name]} Min.`
       : kurzWerte(f, alsListe(d[f.name])).join(', '),
-  ])
-  .filter(([, v]) => v);
+  }))
+  .filter((f) => f.wert);
+const praxisDaten = alleSteckbriefFelder.filter((f) => PRAXIS_FELDER.has(f.name));
+const einordnungDaten = alleSteckbriefFelder.filter((f) => !PRAXIS_FELDER.has(f.name));
+
 const passend = await verwandte(e);
 ---
 
@@ -62,7 +68,21 @@ const passend = await verwandte(e);
       </div>
 
       <aside class="seite">
-        {steckbrief.length > 0 && <dl class="steckbrief">{steckbrief.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}</dl>}
+        {
+          praxisDaten.length > 0 && (
+            <dl class="steckbrief praxis">
+              {praxisDaten.map((f) => <><dt>{f.label}</dt><dd>{f.wert}</dd></>)}
+            </dl>
+          )
+        }
+
+        {
+          einordnungDaten.length > 0 && (
+            <dl class="steckbrief einordnung">
+              {einordnungDaten.map((f) => <><dt>{f.label}</dt><dd>{f.wert}</dd></>)}
+            </dl>
+          )
+        }
 
         {
           passend.length > 0 && (
