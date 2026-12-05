@@ -36,6 +36,7 @@ content:
       - &titel { name: titel, label: Titel, type: string, required: true }
       - &kurz { name: kurz, label: Kurzbeschreibung, type: text, required: true, description: '1–2 Sätze, erscheinen auf der Karte in der Übersicht' }
       - &bild { name: bild, label: Titelbild, type: image, description: 'Erscheint oben auf der Detailseite und als Vorschaubild in der Übersicht. Weitere Bilder fügst du direkt in die Beschreibung ein. Bitte Bilder vor dem Hochladen verkleinern (max. 1MB, besser 500KB).' }
+      - &body { name: body, label: Beschreibung, type: rich-text, options: { media: true } }
       - &videos
         name: videos
         label: Videos
@@ -52,12 +53,11 @@ content:
         label: Fähigkeiten
         type: select
         options: { multiple: true, values: [Kraft, Ausdauer, Schnelligkeit, Beweglichkeit, Koordination, Konzentration, Taktik] }
+      - &material { name: material, label: Material, type: string, list: true }
       - &dauer { name: dauer, label: Dauer, type: number, description: 'in Minuten' }
       - &gruppengroesse { name: gruppengroesse, label: Gruppengröße, type: select, options: { multiple: true, values: [alleine, mit Partner, zu dritt, Kleingruppe, Großgruppe] } }
-      - &material { name: material, label: Material, type: string, list: true }
       - &alter { name: alter, label: Altersgruppe, type: select, default: [Kinder, Jugendliche, Erwachsene], options: { multiple: true, values: [Kinder, Jugendliche, Erwachsene] }, description: 'Standardmäßig sind alle ausgewählt – unpassende per × entfernen.' }
       - &niveau { name: niveau, label: Niveau, type: select, default: [Einsteiger, Fortgeschritten, Experte], options: { multiple: true, values: [Einsteiger, Fortgeschritten, Experte] }, description: 'Standardmäßig sind alle ausgewählt – unpassende per × entfernen.' }
-      - &body { name: body, label: Beschreibung, type: rich-text, options: { media: true } }
       - &verwandteSpiele { name: verwandteSpiele, label: Passende Spiele, type: reference, options: { collection: spiele, multiple: true } }
       - &verwandteTechniken { name: verwandteTechniken, label: Passende Techniken, type: reference, options: { collection: techniken, multiple: true } }
       - &verwandteUebungen { name: verwandteUebungen, label: Passende Übungen, type: reference, options: { collection: uebungen, multiple: true } }
@@ -75,6 +75,7 @@ content:
       - { name: deutsch, label: Deutscher Name, type: string }
       - *kurz
       - *bild
+      - *body
       - *videos
       - name: gruppe
         label: Technikgruppe
@@ -87,7 +88,6 @@ content:
         options: { values: [Te-waza, Koshi-waza, Ashi-waza, Ma-sutemi-waza, Yoko-sutemi-waza, Osaekomi-waza, Shime-waza, Kansetsu-waza] }
       - *alter
       - *niveau
-      - *body
       - *verwandteTechniken
       - *verwandteSpiele
       - *verwandteUebungen
@@ -104,6 +104,7 @@ content:
       - *titel
       - *kurz
       - *bild
+      - *body
       - *videos
       # WO / WAS wird trainiert
       - name: bereich
@@ -128,12 +129,11 @@ content:
         type: select
         description: 'Nur für Athletik-Übungen. Bei Judo-Übungen leer lassen.'
         options: { multiple: true, values: [Beine, Rumpf, Oberkörper Zug, Oberkörper Druck, Ganzkörper] }
+      - *material
       - *dauer
       - *gruppengroesse
-      - *material
       - *alter
       - *niveau
-      - *body
       - *verwandteTechniken
       - *verwandteSpiele
       - *verwandteUebungen
