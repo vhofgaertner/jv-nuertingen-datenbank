@@ -112,8 +112,9 @@ export function filterListe(): Filter[] {
       const optionen = (f.options?.values ?? []).map((v) => (typeof v === 'string' ? v : v.value));
       liste.push({ key: f.name, label: f.label ?? f.name, optionen, nurFuer: allgemein ? undefined : s.name });
     }
-  // allgemeine Filter zuerst
-  return [...liste.filter((f) => !f.nurFuer), ...liste.filter((f) => f.nurFuer)];
+  // Altersgruppe und Niveau ganz unten
+  const zuletzt = ['alter', 'niveau'];
+  return [...liste.filter((f) => !zuletzt.includes(f.key)), ...zuletzt.flatMap((k) => liste.filter((f) => f.key === k))];
 }
 
 function klartext(md = ''): string {
