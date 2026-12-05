@@ -168,7 +168,6 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
                     <div className="vorschau">
                       {e.vorschau ? <img src={e.vorschau} alt="" loading="lazy" width={480} height={320} /> : <div className="ohnebild">{e.titel[0]}</div>}
                       <span className={`typ typ-${e.typ}`}>{e.typName}</span>
-                      {e.hatVideo && <span className="video" title="Mit Video">▶</span>}
                     </div>
                     <div className="text">
                       <h3>

@@ -26,6 +26,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .kopf nav a { text-decoration: none; color: var(--leise); font-weight: 500; }
 .kopf nav a:hover { color: var(--text); }
 
+
 /* Etiketten, Chips, Knöpfe */
 .typ { display: inline-block; font-size: 0.72rem; font-weight: 600; padding: 0.1rem 0.5rem; border-radius: 999px; color: #fff; background: var(--leise); }
 .typ-spiele { background: var(--spiele); } .typ-techniken { background: var(--techniken); } .typ-uebungen { background: var(--uebungen); }
@@ -59,14 +60,14 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .vorschau img { width: 100%; height: 100%; object-fit: cover; }
 .ohnebild { display: grid; place-items: center; height: 100%; font-size: 3rem; font-weight: 700; color: var(--leise); }
 .vorschau .typ { position: absolute; top: 0.5rem; left: 0.5rem; }
-.vorschau .video { position: absolute; bottom: 0.5rem; right: 0.5rem; display: grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: rgb(0 0 0 / 0.65); color: #fff; font-size: 0.75rem; }
 .karte .text { display: flex; flex-direction: column; gap: 0.2rem; flex: 1; padding: 0.7rem 0.85rem 0.85rem; }
 .karte h3 { margin: 0; font-size: 1.05rem; line-height: 1.3; }
 .karte p { margin: 0; }
 .details, .meta { font-size: 0.8rem; color: var(--leise); }
 .kurz { font-size: 0.9rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .meta { margin-top: auto !important; padding-top: 0.4rem; }
-.karte h3 .typ, .video-klein { display: none; } /* Etikett und ▶ im Titel nur in der Listenansicht */
+.karte h3 .typ { display: none; } /* Etikett im Titel nur in der Listenansicht */
+.video-klein { margin-left: 0.3rem; font-size: 0.65rem; color: var(--leise); vertical-align: 0.15em; } /* ▶ hinter dem Titel = Eintrag hat Video */
 
 /* Umschalter Kacheln / Liste */
 .umschalter { display: inline-flex; border: 1px solid var(--linie); border-radius: 8px; overflow: hidden; background: var(--flaeche); }
@@ -85,7 +86,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .liste .karte .text { flex-direction: row; align-items: center; gap: 0.9rem; padding: 0.5rem 0.85rem; min-width: 0; white-space: nowrap; }
 .liste .karte h3 { display: flex; align-items: center; gap: 0.5rem; flex: none; font-size: 0.95rem; }
 .liste .karte h3 .typ { display: inline-block; order: -1; min-width: 4.2rem; text-align: center; }
-.liste .video-klein { display: inline; font-size: 0.65rem; color: var(--leise); }
+.liste .video-klein { margin-left: 0; }
 .liste .details, .liste .kurz { display: none; }
 .liste .meta { flex: none; margin: 0 0 0 auto !important; padding: 0; }
 
