@@ -113,6 +113,10 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 }
 @media (max-width: 480px) {
   .kopf nav { display: none; }
+  /* Ergebniszeile bleibt einzeilig: kleinere Schrift, Würfel ohne Text */
+  .ergebniskopf { font-size: 0.9rem; }
+  .aktionen { gap: 0.6rem; }
+  .zufall-text { display: none; }
   .typen { gap: 0.3rem; }
   .typen button { padding: 0.35rem 0.65rem; font-size: 0.85rem; }
 }

@@ -183,9 +183,8 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
           <div className="ergebniskopf">
             <span>{treffer.length} {treffer.length === 1 ? 'Eintrag' : 'Einträge'}</span>
             <span className="aktionen">
-              {(q || anzahlAktiv > 0) && (
-                <button type="button" className="link" onClick={zuruecksetzen}>Zurücksetzen</button>
-              )}
+              {/* Platz immer freihalten, damit die Zeile nicht springt, wenn der Knopf erscheint */}
+              <button type="button" className="link" onClick={zuruecksetzen} style={{ visibility: q || anzahlAktiv > 0 ? 'visible' : 'hidden' }}>Zurücksetzen</button>
               <span className="umschalter" role="group" aria-label="Ansicht">
                 <button type="button" className={ansicht === 'kacheln' ? 'an' : ''} aria-pressed={ansicht === 'kacheln'} onClick={() => ansichtWaehlen('kacheln')} title="Kachelansicht">
                   <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z" /></svg>
@@ -197,7 +196,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
                 </button>
               </span>
               <button type="button" className="knopf" onClick={zufall} disabled={!treffer.length} title="Zufälligen Eintrag aus den Treffern öffnen">
-                🎲 Zufällig
+                🎲<span className="zufall-text"> Zufällig</span>
               </button>
             </span>
           </div>
