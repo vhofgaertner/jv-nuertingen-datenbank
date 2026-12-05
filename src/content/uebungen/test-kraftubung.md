@@ -15,12 +15,13 @@ koerperbereich:
   - Oberkörper Zug
   - Oberkörper Druck
   - Ganzkörper
+alter:
+  - Kinder
 gruppengroesse:
   - alleine
 dauer: 2
 entwurf: false
 trainingsform: []
-alter: []
 niveau: []
 verwandteTechniken: []
 verwandteSpiele: []
