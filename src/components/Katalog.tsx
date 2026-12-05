@@ -21,13 +21,22 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
   const [filterOffen, setFilterOffen] = useState(false); // nur auf dem Handy relevant
   const [ansicht, setAnsicht] = useState<'kacheln' | 'liste'>('kacheln');
 
-  // Zustand aus der Adresszeile lesen und dorthin schreiben → Filter-Links lassen sich teilen
+  // Allgemeine Filter (in allen Kategorien, z. B. Altersgruppe, Niveau) sind eine Einstellung oben auf der Seite,
+  // die übrigen stehen in der Seitenleiste
+  const allgemein = useMemo(() => filter.filter((f) => !f.nurFuer), [filter]);
+  const istAllgemein = (key: string) => allgemein.some((f) => f.key === key);
+
+  // Zustand aus der Adresszeile lesen und dorthin schreiben → Filter-Links lassen sich teilen.
+  // Die Einstellung wird zusätzlich für den nächsten Besuch gemerkt; ein Link hat Vorrang.
   useEffect(() => {
     const p = new URLSearchParams(location.search);
     setQ(p.get('q') ?? '');
     const t = p.get('typ');
     setTyp(t && typen.some((x) => x.key === t) ? t : null);
-    setAuswahl(Object.fromEntries(filter.filter((f) => p.get(f.key)).map((f) => [f.key, p.get(f.key)!.split('|')])));
+    let gemerkt: Auswahl = {};
+    try { gemerkt = JSON.parse(localStorage.getItem('einstellung') ?? '{}'); } catch {}
+    const wert = (f: Filter) => p.get(f.key)?.split('|') ?? (f.nurFuer ? undefined : gemerkt[f.key]);
+    setAuswahl(Object.fromEntries(filter.filter((f) => wert(f)?.length).map((f) => [f.key, wert(f)!])));
     if (localStorage.getItem('ansicht') === 'liste') setAnsicht('liste');
     setBereit(true);
   }, []);
@@ -42,6 +51,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
     if (typ) p.set('typ', typ);
     for (const [k, v] of Object.entries(auswahl)) if (v.length) p.set(k, v.join('|'));
     history.replaceState(null, '', p.size ? `?${p}` : location.pathname);
+    localStorage.setItem('einstellung', JSON.stringify(Object.fromEntries(allgemein.map((f) => [f.key, auswahl[f.key] ?? []]))));
   }, [q, typ, auswahl, bereit]);
 
   const index = useMemo(() => eintraege.map((e) => ({ e, text: norm(e.suchtext), titel: norm(e.titel) })), [eintraege]);
@@ -79,7 +89,12 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
     setAuswahl((a) => Object.fromEntries(Object.entries(a).filter(([k]) => filter.find((f) => f.key === k && (!f.nurFuer || f.nurFuer === t)))));
   };
 
-  const anzahlAktiv = Object.values(auswahl).reduce((n, v) => n + v.length, 0);
+  // Zählt nur die Filter der Seitenleiste; die Einstellung oben bleibt beim Zurücksetzen erhalten
+  const anzahlAktiv = Object.entries(auswahl).reduce((n, [k, v]) => n + (istAllgemein(k) ? 0 : v.length), 0);
+  const zuruecksetzen = () => {
+    setQ('');
+    setAuswahl((a) => Object.fromEntries(Object.entries(a).filter(([k]) => istAllgemein(k))));
+  };
   const zufall = () => treffer.length && (location.href = treffer[Math.floor(Math.random() * treffer.length)].link);
 
   // Optionen in der Reihenfolge aus .pages.yml, nur solche, die vorkommen (gewählte immer)
@@ -100,6 +115,33 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
         aria-label="Suche"
       />
 
+      {allgemein.length > 0 && (
+        <div className="einstellung">
+          {allgemein.map((f) => {
+            const gewaehlt = auswahl[f.key] ?? [];
+            return (
+              <div key={f.key} className="einstellung-gruppe" role="group" aria-label={f.label}>
+                <span className="einstellung-name">{f.label}</span>
+                <div className="chips">
+                  <button type="button" className={`chip${gewaehlt.length ? '' : ' an'}`} aria-pressed={!gewaehlt.length}
+                    onClick={() => setAuswahl((a) => ({ ...a, [f.key]: [] }))}>
+                    Alle
+                  </button>
+                  {optionenVon(f).map((o) => {
+                    const an = gewaehlt.includes(o);
+                    return (
+                      <button key={o} type="button" className={`chip${an ? ' an' : ''}`} aria-pressed={an} onClick={() => umschalten(f.key, o)}>
+                        {o} <span className="anzahl">{zaehler[f.key]?.[o] ?? 0}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      )}
+
       <nav className="typen" aria-label="Kategorie">
         {[{ key: null, label: 'Alle' }, ...typen].map((t) => (
           <button key={t.label} type="button" className={typ === t.key ? 'an' : ''} onClick={() => typWaehlen(t.key)}>
@@ -110,11 +152,11 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
 
       <div className="inhalt">
         <aside className="filter">
-          <button type="button" className="filterknopf" aria-expanded={filterOffen} onClick={() => setFilterOffen((o) => !o)}>
+          <button type="button" className="filterknopf" hidden={!sichtbar.some((f) => f.nurFuer)} aria-expanded={filterOffen} onClick={() => setFilterOffen((o) => !o)}>
             Filter {anzahlAktiv > 0 && <span className="anzahl">{anzahlAktiv}</span>} {filterOffen ? '▲' : '▼'}
           </button>
           <div className={`filterinhalt${filterOffen ? ' offen' : ''}`}>
-            {sichtbar.map((f) => {
+            {sichtbar.filter((f) => f.nurFuer).map((f) => {
               const opts = optionenVon(f);
               return opts.length === 0 ? null : (
                 <fieldset key={f.key}>
@@ -140,7 +182,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
             <span>{treffer.length} {treffer.length === 1 ? 'Eintrag' : 'Einträge'}</span>
             <span className="aktionen">
               {(q || anzahlAktiv > 0) && (
-                <button type="button" className="link" onClick={() => { setQ(''); setAuswahl({}); }}>Zurücksetzen</button>
+                <button type="button" className="link" onClick={zuruecksetzen}>Zurücksetzen</button>
               )}
               <span className="umschalter" role="group" aria-label="Ansicht">
                 <button type="button" className={ansicht === 'kacheln' ? 'an' : ''} aria-pressed={ansicht === 'kacheln'} onClick={() => ansichtWaehlen('kacheln')} title="Kachelansicht">

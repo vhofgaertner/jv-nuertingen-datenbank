@@ -101,7 +101,8 @@ export interface Filter {
 
 const istFilter = (f: Feld) => f.type === 'select';
 
-/** Auswahllisten werden Filter. Was in allen Kategorien vorkommt, gilt immer. */
+/** Auswahllisten werden Filter. Was in allen Kategorien vorkommt (z. B. Altersgruppe, Niveau),
+ *  gilt immer und steht in der Übersicht als Einstellung über den Kategorien. */
 export function filterListe(): Filter[] {
   const liste: Filter[] = [];
   const gemeinsam = (name: string) => SAMMLUNGEN.every((s) => s.fields.some((f) => f.name === name && istFilter(f)));
@@ -112,9 +113,7 @@ export function filterListe(): Filter[] {
       const optionen = (f.options?.values ?? []).map((v) => (typeof v === 'string' ? v : v.value));
       liste.push({ key: f.name, label: f.label ?? f.name, optionen, nurFuer: allgemein ? undefined : s.name });
     }
-  // Altersgruppe und Niveau ganz unten
-  const zuletzt = ['alter', 'niveau'];
-  return [...liste.filter((f) => !zuletzt.includes(f.key)), ...zuletzt.flatMap((k) => liste.filter((f) => f.key === k))];
+  return liste;
 }
 
 function klartext(md = ''): string {
