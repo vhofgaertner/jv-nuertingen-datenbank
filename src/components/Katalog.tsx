@@ -56,6 +56,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
 
   const index = useMemo(() => eintraege.map((e) => ({ e, text: norm(e.suchtext), titel: norm(e.titel) })), [eintraege]);
   const sichtbar = useMemo(() => filter.filter((f) => !f.nurFuer || f.nurFuer === typ), [filter, typ]);
+  const hatFilter = sichtbar.some((f) => f.nurFuer); // Seitenleiste nur, wenn die Kategorie eigene Filter hat
 
   // Treffer: alle Suchwörter UND alle Filter (innerhalb eines Filters reicht eine Option)
   const { treffer, zaehler } = useMemo(() => {
@@ -150,9 +151,9 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
         ))}
       </nav>
 
-      <div className="inhalt">
-        <aside className="filter">
-          <button type="button" className="filterknopf" hidden={!sichtbar.some((f) => f.nurFuer)} aria-expanded={filterOffen} onClick={() => setFilterOffen((o) => !o)}>
+      <div className={`inhalt${hatFilter ? '' : ' ohne-filter'}`}>
+        <aside className="filter" hidden={!hatFilter}>
+          <button type="button" className="filterknopf" aria-expanded={filterOffen} onClick={() => setFilterOffen((o) => !o)}>
             Filter {anzahlAktiv > 0 && <span className="anzahl">{anzahlAktiv}</span>} {filterOffen ? '▲' : '▼'}
           </button>
           <div className={`filterinhalt${filterOffen ? ' offen' : ''}`}>
