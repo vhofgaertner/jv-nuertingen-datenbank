@@ -55,7 +55,7 @@ content:
         options: { multiple: true, values: [Kraft, Ausdauer, Schnelligkeit, Beweglichkeit, Koordination, Konzentration, Taktik] }
       - &alter { name: alter, label: Altersgruppe, type: select, default: [Kinder, Jugendliche, Erwachsene], options: { multiple: true, values: [Kinder, Jugendliche, Erwachsene] }, description: 'Standardmäßig sind alle ausgewählt – unpassende per × entfernen.' }
       - &niveau { name: niveau, label: Niveau, type: select, default: [Einsteiger, Fortgeschritten, Experte], options: { multiple: true, values: [Einsteiger, Fortgeschritten, Experte] }, description: 'Standardmäßig sind alle ausgewählt – unpassende per × entfernen.' }
-      - &gruppengroesse { name: gruppengroesse, label: Gruppengröße, type: select, options: { multiple: true, values: [alleine, mit Partner, zu dritt, Kleingruppe, Großgruppe] } }
+      - &gruppengroesse { name: gruppengroesse, label: Gruppengröße, type: select, options: { multiple: true, values: [alleine, mit Partner, zu dritt, Kleingruppe, Großgruppe] }, required: true }
       - &dauer { name: dauer, label: Dauer, type: number, description: 'in Minuten' }
       - &material { name: material, label: Material, type: string, list: true }
       - &verwandteSpiele { name: verwandteSpiele, label: Passende Spiele, type: reference, options: { collection: spiele, multiple: true } }

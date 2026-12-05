@@ -118,7 +118,8 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
   .aktionen { gap: 0.6rem; }
   .zufall-text { display: none; }
   .typen { gap: 0.3rem; }
-  .typen button { padding: 0.35rem 0.65rem; font-size: 0.85rem; }
+  /* Größere Schrift, die mit der Bildschirmbreite mitwächst; weniger Innenabstand, Knöpfe teilen sich die Zeile */
+  .typen button { flex: 1; padding: 0.4rem 0.3rem; font-size: min(0.95rem, 3.9vw); }
 }
 
 /* Detailseite */
