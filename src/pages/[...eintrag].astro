@@ -4,7 +4,7 @@ import { render } from 'astro:content';
 import { Image } from 'astro:assets';
 import Seite from '../layouts/Seite.astro';
 import {
-  alleEintraege, verwandte, steckbriefFelder, alsListe, kurzWerte, bild, pfad, eintragLink, typName, typLabel, youtubeEmbed, type Eintrag,
+  alleEintraege, verwandte, steckbriefFelder, filterListe, alsListe, kurzWerte, bild, pfad, eintragLink, typName, typLabel, youtubeEmbed, type Eintrag,
 } from '../lib/daten';
 
 export async function getStaticPaths() {
@@ -16,7 +16,8 @@ const d = e.data;
 const { Content } = await render(e);
 const titelbild = d.bild ? bild(d.bild, e.id) : null;
 
-const PRAXIS_FELDER = new Set(['dauer', 'gruppengroesse', 'material']);
+// Oberer Block: die Einstellung aus der Übersicht (Altersgruppe, Niveau) und Planungsangaben, Reihenfolge wie in .pages.yml
+const PRAXIS_FELDER = new Set([...filterListe().filter((f) => !f.nurFuer).map((f) => f.key), 'gruppengroesse', 'dauer', 'material']);
 const alleSteckbriefFelder = steckbriefFelder(e.collection)
   .map((f) => ({
     name: f.name,
