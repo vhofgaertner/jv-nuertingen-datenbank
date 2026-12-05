@@ -1,0 +1,32 @@
+---
+/** Grundgerüst jeder Seite: Kopfzeile, Inhalt, Gestaltung */
+import '../styles/global.css';
+import { SAMMLUNGEN } from '../content.config';
+import { pfad } from '../lib/daten';
+import logoBild from '../assets/bilder/logo.png';
+
+interface Props { titel?: string; beschreibung?: string }
+const NAME = 'Judoverein Nürtingen Datenbank';
+const { titel, beschreibung = 'Spiele, Techniken und Übungen für das Judotraining' } = Astro.props;
+---
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={beschreibung} />
+    <link rel="icon" type="image/jpeg" href={logoBild.src} />
+    <title>{titel ? `${titel} · ${NAME}` : NAME}</title>
+  </head>
+  <body>
+    <header class="kopf">
+      <a class="logo" href={pfad()}>
+        <img src={logoBild.src} alt="" width="32" height="32" />
+        {NAME}
+      </a>
+      <nav>{SAMMLUNGEN.map((s) => <a href={pfad(`?typ=${s.name}`)}>{s.label}</a>)}</nav>
+    </header>
+    <main><slot /></main>
+  </body>
+</html>

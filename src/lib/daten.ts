@@ -1,0 +1,167 @@
+/** Lädt die Einträge und bereitet sie für Übersicht und Detailseiten auf. */
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { getImage } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import { SAMMLUNGEN, type Feld } from '../content.config';
+
+export type Eintrag = CollectionEntry<'spiele'> & { data: Record<string, any> };
+
+const EINZAHL: Record<string, string> = { spiele: 'Spiel', techniken: 'Technik', uebungen: 'Übung' };
+export const typName = (typ: string) => EINZAHL[typ] ?? SAMMLUNGEN.find((s) => s.name === typ)?.label ?? typ;
+export const typLabel = (typ: string) => SAMMLUNGEN.find((s) => s.name === typ)?.label ?? typ;
+export const felderVon = (typ: string) => SAMMLUNGEN.find((s) => s.name === typ)!.fields;
+
+/** Felder mit eigener Darstellung, die nicht im Steckbrief auftauchen */
+const SONDERFELDER = new Set(['titel', 'kurz', 'bild', 'videos', 'entwurf', 'body']);
+export const steckbriefFelder = (typ: string) =>
+  felderVon(typ).filter((f) => !SONDERFELDER.has(f.name) && f.type !== 'reference');
+
+/** Link relativ zur Basis-Adresse (nötig für GitHub Pages) */
+export function pfad(p = ''): string {
+  return `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${p.replace(/^\//, '')}`;
+}
+export const eintragLink = (e: { collection: string; id: string }) => pfad(`${e.collection}/${e.id}/`);
+
+// ---------- Titelbild: "../../assets/bilder/x.jpg" (so speichert es Pages CMS) → Datei in src/assets/bilder ----------
+// Es zählt nur der Dateiname, ältere Angaben wie "/bilder/x.jpg" funktionieren also weiter.
+const BILDER = import.meta.glob<{ default: ImageMetadata }>('/src/assets/bilder/*', { eager: true });
+export function bild(wert: string, eintrag: string): ImageMetadata {
+  const datei = BILDER[`/src/assets/bilder/${wert.replace(/^.*\//, '')}`];
+  if (!datei) throw new Error(`Bild „${wert}“ in Eintrag „${eintrag}“ nicht gefunden (erwartet in src/assets/bilder/)`);
+  return datei.default;
+}
+
+// ---------- Einträge ----------
+let cache: Eintrag[] | undefined;
+export async function alleEintraege(): Promise<Eintrag[]> {
+  if (cache) return cache;
+  const sichtbar = (e: Eintrag) => import.meta.env.DEV || !e.data.entwurf;
+  const alle = (await Promise.all(SAMMLUNGEN.map((s) => getCollection(s.name as 'spiele')))).flat() as Eintrag[];
+
+  // Verweise prüfen, damit keine kaputten Links online gehen
+  const ids = new Set(alle.map((e) => `${e.collection}/${e.id}`));
+  for (const e of alle)
+    for (const f of felderVon(e.collection).filter((f) => f.type === 'reference'))
+      for (const ziel of e.data[f.name] ?? [])
+        if (!ids.has(`${f.options!.collection}/${ziel}`))
+          throw new Error(`Eintrag „${e.collection}/${e.id}“: ${f.label ?? f.name} verweist auf „${ziel}“, den es nicht gibt`);
+
+  cache = alle.filter(sichtbar).sort((a, b) => a.data.titel.localeCompare(b.data.titel, 'de'));
+  return cache;
+}
+
+export async function verwandte(e: Eintrag): Promise<Eintrag[]> {
+  const alle = await alleEintraege();
+  return felderVon(e.collection)
+    .filter((f) => f.type === 'reference')
+    .flatMap((f) => (e.data[f.name] as string[]).map((id) => alle.find((x) => x.collection === f.options!.collection && x.id === id)))
+    .filter((x): x is Eintrag => Boolean(x));
+}
+
+/** Wert eines Feldes als Liste von Texten */
+export function alsListe(wert: unknown): string[] {
+  if (wert === undefined || wert === null || wert === '') return [];
+  return Array.isArray(wert) ? wert.map(String) : [String(wert)];
+}
+
+/** Fasst Auswahllisten zusammen, wenn alle verfügbaren Optionen gewählt sind */
+const ALLE_LABELS: Record<string, string> = {
+  alter: 'Alle Altersgruppen',
+  niveau: 'Alle Niveaus',
+};
+export function kurzWerte(feld: Feld | undefined, werte: string[]): string[] {
+  const alleOptionen = feld?.options?.values ?? [];
+  if (alleOptionen.length > 0 && werte.length === alleOptionen.length && ALLE_LABELS[feld!.name]) {
+    return [ALLE_LABELS[feld!.name]];
+  }
+  return werte;
+}
+
+// ---------- Für die Übersicht (Suche, Filter, Karten) ----------
+export interface KatalogEintrag {
+  id: string;
+  typ: string;
+  typName: string;
+  titel: string;
+  kurz: string;
+  link: string;
+  vorschau: string | null;
+  hatVideo: boolean;
+  werte: Record<string, string[]>; // Filterwerte je Feld
+  details: string[];
+  meta: string[];
+  suchtext: string;
+}
+export interface Filter {
+  key: string;
+  label: string;
+  optionen: string[];
+  nurFuer?: string; // nur sichtbar, wenn diese Kategorie gewählt ist
+}
+
+const istFilter = (f: Feld) => f.type === 'select';
+
+/** Auswahllisten werden Filter. Was in allen Kategorien vorkommt, gilt immer. */
+export function filterListe(): Filter[] {
+  const liste: Filter[] = [];
+  const gemeinsam = (name: string) => SAMMLUNGEN.every((s) => s.fields.some((f) => f.name === name && istFilter(f)));
+  for (const s of SAMMLUNGEN)
+    for (const f of s.fields.filter(istFilter)) {
+      const allgemein = gemeinsam(f.name);
+      if (allgemein && liste.some((x) => x.key === f.name)) continue;
+      const optionen = (f.options?.values ?? []).map((v) => (typeof v === 'string' ? v : v.value));
+      liste.push({ key: f.name, label: f.label ?? f.name, optionen, nurFuer: allgemein ? undefined : s.name });
+    }
+  // allgemeine Filter zuerst
+  return [...liste.filter((f) => !f.nurFuer), ...liste.filter((f) => f.nurFuer)];
+}
+
+function klartext(md = ''): string {
+  return md.replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[#>*_`~|-]/g, ' ');
+}
+
+export async function fuerKatalog(e: Eintrag): Promise<KatalogEintrag> {
+  const d = e.data;
+  const felder = felderVon(e.collection);
+  const vorschau = d.bild
+    ? (await getImage({ src: bild(d.bild, e.id), width: 480, height: 320, fit: 'cover', format: 'webp' })).src
+    : null;
+
+  const werte: Record<string, string[]> = {};
+  for (const f of felder.filter(istFilter)) werte[f.name] = alsListe(d[f.name]);
+
+  const allgemein = filterListe().filter((f) => !f.nurFuer).map((f) => f.key);
+  return {
+    id: e.id,
+    typ: e.collection,
+    typName: typName(e.collection),
+    titel: d.titel,
+    kurz: d.kurz,
+    link: eintragLink(e),
+    vorschau,
+    hatVideo: d.videos.length > 0,
+    werte,
+    details: steckbriefFelder(e.collection).filter((f) => f.type === 'string' && !f.list).flatMap((f) => alsListe(d[f.name])),
+    meta: allgemein.flatMap((k) => kurzWerte(felder.find((f) => f.name === k), werte[k] ?? [])),
+    suchtext: [d.titel, d.kurz, ...Object.values(werte).flat(), ...steckbriefFelder(e.collection).flatMap((f) => alsListe(d[f.name])), klartext(e.body)].join(' '),
+  };
+}
+
+// ---------- Videos ----------
+/** YouTube-Link → Einbettungs-Adresse (datenschutzfreundliche Variante), sonst null */
+export function youtubeEmbed(url: string): string | null {
+  try {
+    const u = new URL(url);
+    const host = u.hostname.replace(/^(www|m)\./, '');
+    const id =
+      host === 'youtu.be' ? u.pathname.slice(1)
+      : host.endsWith('youtube.com') ? u.searchParams.get('v') ?? u.pathname.match(/^\/(?:embed|shorts|live)\/([^/]+)/)?.[1]
+      : null;
+    if (!id) return null;
+    const t = u.searchParams.get('t')?.match(/^(?:(\d+)m)?(\d+)s?$/);
+    const start = t ? Number(t[1] ?? 0) * 60 + Number(t[2]) : 0;
+    return `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0${start ? `&start=${start}` : ''}`;
+  } catch {
+    return null;
+  }
+}

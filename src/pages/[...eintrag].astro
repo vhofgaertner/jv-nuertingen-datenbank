@@ -1,0 +1,95 @@
+---
+/** Detailseite eines Eintrags, z. B. /spiele/schildkroete/ */
+import { render } from 'astro:content';
+import { Image } from 'astro:assets';
+import Seite from '../layouts/Seite.astro';
+import {
+  alleEintraege, verwandte, steckbriefFelder, alsListe, kurzWerte, bild, pfad, eintragLink, typName, typLabel, youtubeEmbed, type Eintrag,
+} from '../lib/daten';
+
+export async function getStaticPaths() {
+  return (await alleEintraege()).map((e) => ({ params: { eintrag: `${e.collection}/${e.id}` }, props: { e } }));
+}
+
+const { e } = Astro.props as { e: Eintrag };
+const d = e.data;
+const { Content } = await render(e);
+const titelbild = d.bild ? bild(d.bild, e.id) : null;
+const steckbrief = steckbriefFelder(e.collection)
+  .map((f) => [
+    f.label ?? f.name,
+    f.name === 'dauer' && d[f.name]
+      ? `${d[f.name]} Min.`
+      : kurzWerte(f, alsListe(d[f.name])).join(', '),
+  ])
+  .filter(([, v]) => v);
+const passend = await verwandte(e);
+---
+
+<Seite titel={d.titel} beschreibung={d.kurz}>
+  <article class="eintrag">
+    <p class="brotkrumen"><a href={pfad()}>Alle</a> › <a href={pfad(`?typ=${e.collection}`)}>{typLabel(e.collection)}</a></p>
+    <span class={`typ typ-${e.collection}`}>{typName(e.collection)}</span>
+    {d.entwurf && <span class="entwurf">Entwurf</span>}
+    <h1>{d.titel}</h1>
+    <p class="lead">{d.kurz}</p>
+
+    <div class="spalten">
+      <div>
+        {titelbild && <Image src={titelbild} alt={d.titel} widths={[480, 800, 1200]} sizes="(max-width: 900px) 100vw, 860px" class="hauptbild" />}
+
+        <div class="prosa"><Content /></div>
+
+        {
+          (d.videos as { url: string; titel?: string }[]).map((v) => {
+            const embed = youtubeEmbed(v.url);
+            return embed ? (
+              <figure class="video-block">
+                <div class="video-rahmen" data-embed={embed}>
+                  <button type="button" class="video-laden">
+                    <b aria-hidden="true">▶</b>
+                    <span>{v.titel ?? 'Video abspielen'}</span>
+                    <small>Beim Abspielen werden Daten an YouTube übertragen.</small>
+                  </button>
+                </div>
+                <figcaption><a href={v.url} target="_blank" rel="noopener">Auf YouTube öffnen ↗</a></figcaption>
+              </figure>
+            ) : (
+              <p><a href={v.url} target="_blank" rel="noopener">▶ {v.titel ?? v.url} ↗</a></p>
+            );
+          })
+        }
+      </div>
+
+      <aside class="seite">
+        {steckbrief.length > 0 && <dl class="steckbrief">{steckbrief.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}</dl>}
+
+        {
+          passend.length > 0 && (
+            <section class="verwandt">
+              <h2>Passt dazu</h2>
+              <ul>
+                {passend.map((v) => (
+                  <li><a href={eintragLink(v)}><span class={`typ typ-${v.collection}`}>{typName(v.collection)}</span>{v.data.titel}</a></li>
+                ))}
+              </ul>
+            </section>
+          )
+        }
+      </aside>
+    </div>
+  </article>
+</Seite>
+
+<script>
+  // Zwei-Klick-Lösung: YouTube wird erst geladen, wenn man auf Abspielen klickt
+  document.querySelectorAll<HTMLElement>('.video-rahmen').forEach((rahmen) =>
+    rahmen.querySelector('button')!.addEventListener('click', () => {
+      const iframe = document.createElement('iframe');
+      iframe.src = rahmen.dataset.embed!;
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      iframe.allowFullscreen = true;
+      rahmen.replaceChildren(iframe);
+    }),
+  );
+</script>

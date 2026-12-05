@@ -1,0 +1,119 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Felder der Judo-Datenbank: die einzige Stelle, an der du sie änderst.
+#
+#  - Pages CMS (app.pagescms.org) baut daraus die Eingabeformulare.
+#  - Die Website liest dieselbe Datei: Jede Auswahlliste (type: select) wird
+#    automatisch zu einem Filter, alle übrigen Felder erscheinen im Steckbrief.
+#  - Einträge, die nicht zu diesen Feldern passen, lassen den Build mit einer
+#    Fehlermeldung scheitern. So gehen keine Tippfehler online.
+#
+#  Felder, die in allen drei Kategorien vorkommen, sind einmal mit &name
+#  definiert und werden mit *name wiederverwendet.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# output ist relativ zu den .md-Dateien (src/content/<kategorie>/). So findet Astro
+# auch die Bilder, die in der Beschreibung (body) eingefügt werden, und optimiert sie.
+media:
+  input: src/assets/bilder
+  output: ../../assets/bilder
+  categories: [image]
+  rename: safe
+
+content:
+  # ───────────────────────────── Spiele ─────────────────────────────
+  - name: spiele
+    label: Spiele
+    type: collection
+    path: src/content/spiele
+    view: { primary: titel, fields: [titel, alter, niveau, faehigkeiten], sort: [titel] } # steuert die Tabellenansicht im pages cms (dort ist dann Tabelle mit 3 spalten zu sehen, jede Zeile ist eine markdown Datei)
+    fields:
+      - &titel { name: titel, label: Titel, type: string, required: true }
+      - &kurz { name: kurz, label: Kurzbeschreibung, type: text, required: true, description: '1–2 Sätze, erscheinen auf der Karte in der Übersicht' } # descr. zeigt im cms einen kleinen Hilfetext unter dem Feld an
+      - &bild { name: bild, label: Titelbild, type: image, description: 'Erscheint oben auf der Detailseite und als Vorschaubild in der Übersicht. Weitere Bilder fügst du direkt in die Beschreibung ein. Bitte Bilder vor dem Hochladen verkleinern (max. 1MB, besser 500KB).' }
+      - &videos
+        name: videos
+        label: Videos
+        type: object
+        list: true
+        fields:
+          - { name: url, label: Link, type: string, required: true }
+          - { name: titel, label: Titel, type: string }
+      - &alter { name: alter, label: Altersgruppe, type: select, default: [Kinder, Jugendliche, Erwachsene], options: { multiple: true, values: [Kinder, Jugendliche, Erwachsene] } , description: "Leer lassen = passend für alle Altersgruppen."}
+      - &niveau { name: niveau, label: Niveau, type: select, default: [Einsteiger, Fortgeschritten, Experte], options: { multiple: true, values: [Einsteiger, Fortgeschritten, Experte] }, description: "Leer lassen = passend für alle Niveaustufen." }
+      - &dauer { name: dauer, label: Dauer, type: number, description: "in Minuten" }
+      - &gruppengroesse { name: gruppengroesse, label: Gruppengröße, type: select, options: { multiple: true, values: [alleine, mit Partner, zu dritt, Kleingruppe, Großgruppe]} }
+      - &material { name: material, label: Material, type: string, list: true }
+      - name: faehigkeiten
+        label: Fähigkeiten
+        type: select
+        options: { multiple: true, values: [Kraft, Koordination, Beweglichkeit, Taktik, Entspannung, Zweikampf, Schnelligkeit, Vertrauen, Ausdauer, Konzentration, Fallschule] }
+      - &verwandteSpiele { name: verwandteSpiele, label: Passende Spiele, type: reference, options: { collection: spiele, multiple: true } }
+      - &verwandteTechniken { name: verwandteTechniken, label: Passende Techniken, type: reference, options: { collection: techniken, multiple: true } }
+      - &verwandteUebungen { name: verwandteUebungen, label: Passende Übungen, type: reference, options: { collection: uebungen, multiple: true } }
+      - &entwurf { name: entwurf, label: Entwurf (nicht veröffentlichen), type: boolean }
+      - &body { name: body, label: Beschreibung, type: rich-text, options: { media: true } }
+
+  # ──────────────────────────── Techniken ───────────────────────────
+  - name: techniken
+    label: Techniken
+    type: collection
+    path: src/content/techniken
+    filename: '{primary}.md'
+    view: { primary: titel, fields: [titel, gruppe], sort: [titel] }
+    fields:
+      - *titel
+      - { name: deutsch, label: Deutscher Name, type: string }
+      - *kurz
+      - *bild
+      - *videos
+      - name: gruppe
+        label: Technikgruppe
+        type: select
+        required: true
+        options: { values: [Nage-waza, Katame-waza, Ukemi] }
+      - name: untergruppe
+        label: Untergruppe
+        type: select
+        options: { values: [Te-waza, Koshi-waza, Ashi-waza, Ma-sutemi-waza, Yoko-sutemi-waza, Osaekomi-waza, Shime-waza, Kansetsu-waza] }
+      - *alter
+      - *niveau
+      - *verwandteTechniken
+      - *verwandteSpiele
+      - *verwandteUebungen
+      - *entwurf
+      - *body
+
+  # ───────────────────────────── Übungen ────────────────────────────
+  - name: uebungen
+    label: Übungen
+    type: collection
+    path: src/content/uebungen
+    filename: '{primary}.md'
+    view: { primary: titel, fields: [titel, bereich, alter], sort: [titel] }
+    fields:
+      - *titel
+      - *kurz
+      - *bild
+      - *videos
+      - *alter
+      - *niveau
+      - *dauer
+      - *gruppengroesse
+      - *material
+      - name: bereich
+        label: Judo-Bereich
+        type: select
+        options: { multiple: true, values: [Stand, Boden, Übergang Stand-Boden]}
+      - name: trainingsform
+        label: Trainingsform
+        type: select
+        options: { multiple: true, values: [Aufwärmen, Fallschule, Uchi-komi, Vorübung, Nage-komi, Kumi-Kata, Randori, Tandoku-Renshu, Kraft & Athletik] }
+      - name: faehigkeiten
+        label: Fähigkeiten
+        type: select
+        options: { multiple: true, values: [Kraft, Koordination, Beweglichkeit, Taktik, Entspannung, Zweikampf, Schnelligkeit, Vertrauen, Ausdauer, Konzentration] }     
+      - *verwandteTechniken
+      - *verwandteSpiele
+      - *verwandteUebungen
+      - *entwurf
+      - *body

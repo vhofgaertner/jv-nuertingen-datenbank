@@ -1,0 +1,191 @@
+/** Übersicht mit Suche, Filtern und Karten. Läuft im Browser. */
+import { useEffect, useMemo, useState } from 'react';
+import type { Filter, KatalogEintrag } from '../lib/daten';
+
+interface Props {
+  eintraege: KatalogEintrag[];
+  filter: Filter[];
+  typen: { key: string; label: string }[];
+}
+type Auswahl = Record<string, string[]>;
+
+/** Für die Suche: Kleinbuchstaben ohne Akzente, Bindestriche und Leerzeichen ("osotogari" findet "O-soto-gari") */
+const norm = (s: string) =>
+  s.toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
+
+export default function Katalog({ eintraege, filter, typen }: Props) {
+  const [q, setQ] = useState('');
+  const [typ, setTyp] = useState<string | null>(null);
+  const [auswahl, setAuswahl] = useState<Auswahl>({});
+  const [bereit, setBereit] = useState(false);
+  const [filterOffen, setFilterOffen] = useState(false); // nur auf dem Handy relevant
+  const [ansicht, setAnsicht] = useState<'kacheln' | 'liste'>('kacheln');
+
+  // Zustand aus der Adresszeile lesen und dorthin schreiben → Filter-Links lassen sich teilen
+  useEffect(() => {
+    const p = new URLSearchParams(location.search);
+    setQ(p.get('q') ?? '');
+    const t = p.get('typ');
+    setTyp(t && typen.some((x) => x.key === t) ? t : null);
+    setAuswahl(Object.fromEntries(filter.filter((f) => p.get(f.key)).map((f) => [f.key, p.get(f.key)!.split('|')])));
+    if (localStorage.getItem('ansicht') === 'liste') setAnsicht('liste');
+    setBereit(true);
+  }, []);
+  const ansichtWaehlen = (a: 'kacheln' | 'liste') => {
+    setAnsicht(a);
+    localStorage.setItem('ansicht', a); // Vorliebe für den nächsten Besuch merken
+  };
+  useEffect(() => {
+    if (!bereit) return;
+    const p = new URLSearchParams();
+    if (q) p.set('q', q);
+    if (typ) p.set('typ', typ);
+    for (const [k, v] of Object.entries(auswahl)) if (v.length) p.set(k, v.join('|'));
+    history.replaceState(null, '', p.size ? `?${p}` : location.pathname);
+  }, [q, typ, auswahl, bereit]);
+
+  const index = useMemo(() => eintraege.map((e) => ({ e, text: norm(e.suchtext), titel: norm(e.titel) })), [eintraege]);
+  const sichtbar = useMemo(() => filter.filter((f) => !f.nurFuer || f.nurFuer === typ), [filter, typ]);
+
+  // Treffer: alle Suchwörter UND alle Filter (innerhalb eines Filters reicht eine Option)
+  const { treffer, zaehler } = useMemo(() => {
+    const woerter = q.split(/\s+/).map(norm).filter(Boolean);
+    const passt = (e: KatalogEintrag, ausser?: string) =>
+      sichtbar.every((f) => f.key === ausser || !auswahl[f.key]?.length || auswahl[f.key].some((w) => e.werte[f.key]?.includes(w)));
+    const basis = index.filter((x) => (!typ || x.e.typ === typ) && woerter.every((w) => x.text.includes(w)));
+    const imTitel = (x: (typeof index)[number]) => (woerter.length && woerter.every((w) => x.titel.includes(w)) ? 0 : 1);
+    const treffer = basis
+      .filter((x) => passt(x.e))
+      .sort((a, b) => imTitel(a) - imTitel(b) || a.e.titel.localeCompare(b.e.titel, 'de'))
+      .map((x) => x.e);
+    // Anzahl je Option, wenn man sie zusätzlich wählen würde
+    const zaehler: Record<string, Record<string, number>> = {};
+    for (const f of sichtbar) {
+      const z: Record<string, number> = (zaehler[f.key] = {});
+      for (const x of basis) if (passt(x.e, f.key)) for (const w of x.e.werte[f.key] ?? []) z[w] = (z[w] ?? 0) + 1;
+    }
+    return { treffer, zaehler };
+  }, [index, q, typ, auswahl, sichtbar]);
+
+  const umschalten = (key: string, wert: string) =>
+    setAuswahl((a) => {
+      const alt = a[key] ?? [];
+      return { ...a, [key]: alt.includes(wert) ? alt.filter((x) => x !== wert) : [...alt, wert] };
+    });
+
+  const typWaehlen = (t: string | null) => {
+    setTyp(t);
+    // Filter, die zur neuen Kategorie nicht passen, entfernen
+    setAuswahl((a) => Object.fromEntries(Object.entries(a).filter(([k]) => filter.find((f) => f.key === k && (!f.nurFuer || f.nurFuer === t)))));
+  };
+
+  const anzahlAktiv = Object.values(auswahl).reduce((n, v) => n + v.length, 0);
+  const zufall = () => treffer.length && (location.href = treffer[Math.floor(Math.random() * treffer.length)].link);
+
+  // Optionen in der Reihenfolge aus .pages.yml, nur solche, die vorkommen (gewählte immer)
+  const optionenVon = (f: Filter) => {
+    const da = Object.keys(zaehler[f.key] ?? {});
+    const liste = f.optionen.length ? f.optionen.filter((o) => da.includes(o)) : da.sort((a, b) => a.localeCompare(b, 'de'));
+    return [...liste, ...(auswahl[f.key] ?? []).filter((g) => !liste.includes(g))];
+  };
+
+  return (
+    <div className="katalog">
+      <input
+        className="suche"
+        type="search"
+        placeholder="Suchen … z. B. „osoto“ oder „Kinder Boden“"
+        value={q}
+        onChange={(ev) => setQ(ev.target.value)}
+        aria-label="Suche"
+      />
+
+      <nav className="typen" aria-label="Kategorie">
+        {[{ key: null, label: 'Alle' }, ...typen].map((t) => (
+          <button key={t.label} type="button" className={typ === t.key ? 'an' : ''} onClick={() => typWaehlen(t.key)}>
+            {t.label} <span className="anzahl">{t.key ? eintraege.filter((e) => e.typ === t.key).length : eintraege.length}</span>
+          </button>
+        ))}
+      </nav>
+
+      <div className="inhalt">
+        <aside className="filter">
+          <button type="button" className="filterknopf" aria-expanded={filterOffen} onClick={() => setFilterOffen((o) => !o)}>
+            Filter {anzahlAktiv > 0 && <span className="anzahl">{anzahlAktiv}</span>} {filterOffen ? '▲' : '▼'}
+          </button>
+          <div className={`filterinhalt${filterOffen ? ' offen' : ''}`}>
+            {sichtbar.map((f) => {
+              const opts = optionenVon(f);
+              return opts.length === 0 ? null : (
+                <fieldset key={f.key}>
+                  <legend>{f.label}</legend>
+                  <div className="chips">
+                    {opts.map((o) => {
+                      const an = auswahl[f.key]?.includes(o) ?? false;
+                      return (
+                        <button key={o} type="button" className={`chip${an ? ' an' : ''}`} aria-pressed={an} onClick={() => umschalten(f.key, o)}>
+                          {o} <span className="anzahl">{zaehler[f.key]?.[o] ?? 0}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </fieldset>
+              );
+            })}
+          </div>
+        </aside>
+
+        <section aria-live="polite">
+          <div className="ergebniskopf">
+            <span>{treffer.length} {treffer.length === 1 ? 'Eintrag' : 'Einträge'}</span>
+            <span className="aktionen">
+              {(q || anzahlAktiv > 0) && (
+                <button type="button" className="link" onClick={() => { setQ(''); setAuswahl({}); }}>Zurücksetzen</button>
+              )}
+              <span className="umschalter" role="group" aria-label="Ansicht">
+                <button type="button" className={ansicht === 'kacheln' ? 'an' : ''} aria-pressed={ansicht === 'kacheln'} onClick={() => ansichtWaehlen('kacheln')} title="Kachelansicht">
+                  <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z" /></svg>
+                  <span className="sr">Kacheln</span>
+                </button>
+                <button type="button" className={ansicht === 'liste' ? 'an' : ''} aria-pressed={ansicht === 'liste'} onClick={() => ansichtWaehlen('liste')} title="Listenansicht">
+                  <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M1 2h3v3H1zM6 2.75h9v1.5H6zM1 6.5h3v3H1zM6 7.25h9v1.5H6zM1 11h3v3H1zM6 11.75h9v1.5H6z" /></svg>
+                  <span className="sr">Liste</span>
+                </button>
+              </span>
+              <button type="button" className="knopf" onClick={zufall} disabled={!treffer.length} title="Zufälligen Eintrag aus den Treffern öffnen">
+                🎲 Zufällig
+              </button>
+            </span>
+          </div>
+
+          {treffer.length === 0 ? (
+            <p className="leer">Nichts gefunden. Weniger Filter oder ein anderes Suchwort probieren.</p>
+          ) : (
+            <ul className={`raster${ansicht === 'liste' ? ' liste' : ''}`}>
+              {treffer.map((e) => (
+                <li key={`${e.typ}/${e.id}`}>
+                  <a className="karte" href={e.link}>
+                    <div className="vorschau">
+                      {e.vorschau ? <img src={e.vorschau} alt="" loading="lazy" width={480} height={320} /> : <div className="ohnebild">{e.titel[0]}</div>}
+                      <span className={`typ typ-${e.typ}`}>{e.typName}</span>
+                      {e.hatVideo && <span className="video" title="Mit Video">▶</span>}
+                    </div>
+                    <div className="text">
+                      <h3>
+                        {e.titel} <span className={`typ typ-${e.typ}`}>{e.typName}</span>
+                        {e.hatVideo && <span className="video-klein" title="Mit Video">▶</span>}
+                      </h3>
+                      {e.details.length > 0 && <p className="details">{e.details.join(' · ')}</p>}
+                      <p className="kurz">{e.kurz}</p>
+                      <p className="meta">{e.meta.join(' · ')}</p>
+                    </div>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      </div>
+    </div>
+  );
+}

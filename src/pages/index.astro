@@ -1,0 +1,13 @@
+---
+import Seite from '../layouts/Seite.astro';
+import Katalog from '../components/Katalog';
+import { SAMMLUNGEN } from '../content.config';
+import { alleEintraege, fuerKatalog, filterListe } from '../lib/daten';
+
+const eintraege = await Promise.all((await alleEintraege()).map(fuerKatalog));
+const typen = SAMMLUNGEN.map((s) => ({ key: s.name, label: s.label }));
+---
+
+<Seite>
+  <Katalog client:load eintraege={eintraege} filter={filterListe()} typen={typen} />
+</Seite>
