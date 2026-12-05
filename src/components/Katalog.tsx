@@ -124,7 +124,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
               <div key={f.key} className="einstellung-gruppe" role="group" aria-label={f.label}>
                 <span className="einstellung-name">{f.label}</span>
                 <div className="chips">
-                  <button type="button" className={`chip${gewaehlt.length ? '' : ' an'}`} aria-pressed={!gewaehlt.length}
+                  <button type="button" className={`chip alle${gewaehlt.length ? '' : ' an'}`} aria-pressed={!gewaehlt.length}
                     onClick={() => setAuswahl((a) => ({ ...a, [f.key]: [] }))}>
                     Alle
                   </button>

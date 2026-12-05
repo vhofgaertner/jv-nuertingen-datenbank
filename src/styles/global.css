@@ -46,6 +46,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .einstellung { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin-top: 0.9rem; }
 .einstellung-gruppe { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
 .einstellung-name { font-weight: 600; font-size: 0.8rem; color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
+.einstellung .chip.an { background: var(--text); border-color: var(--text); color: var(--bg); } /* wie die Kategorie-Auswahl */
 .typen { display: flex; gap: 0.4rem; margin: 0.9rem 0; overflow-x: auto; }
 .typen button { border: 1px solid var(--linie); background: var(--flaeche); border-radius: 999px; padding: 0.4rem 0.9rem; white-space: nowrap; font-weight: 500; }
 .typen button.an { background: var(--text); color: var(--bg); border-color: var(--text); }
@@ -100,6 +101,9 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
   .inhalt { grid-template-columns: 1fr; gap: 0.6rem; }
   .filter { position: static; max-height: none; }
   .filterknopf { display: block; width: 100%; text-align: left; padding: 0.55rem 0.9rem; border: 1px solid var(--linie); background: var(--flaeche); border-radius: var(--radius); font-weight: 600; }
+  /* Einstellung kompakt: ohne Überschriften und ohne „Alle“ – nichts gewählt heißt alle, wie bei den übrigen Filtern */
+  .einstellung { gap: 0.4rem 0.9rem; margin-top: 0.7rem; }
+  .einstellung-name, .einstellung .chip.alle { display: none; }
   .filterinhalt { display: none; padding-top: 0.8rem; }
   .filterinhalt.offen { display: block; }
   .raster { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.7rem; }
