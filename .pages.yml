@@ -25,7 +25,7 @@ content:
     label: Spiele
     type: collection
     path: src/content/spiele
-    view: { primary: titel, fields: [titel, alter, niveau, faehigkeiten], sort: [titel] } # steuert die Tabellenansicht im pages cms (dort ist dann Tabelle mit 3 spalten zu sehen, jede Zeile ist eine markdown Datei)
+    view: { primary: titel, fields: [titel], sort: [titel] } # steuert die Tabellenansicht im pages cms (dort ist dann Tabelle mit 3 spalten zu sehen, jede Zeile ist eine markdown Datei)
     fields:
       - &titel { name: titel, label: Titel, type: string, required: true }
       - &kurz { name: kurz, label: Kurzbeschreibung, type: text, required: true, description: '1–2 Sätze, erscheinen auf der Karte in der Übersicht' } # descr. zeigt im cms einen kleinen Hilfetext unter dem Feld an
@@ -38,8 +38,8 @@ content:
         fields:
           - { name: url, label: Link, type: string, required: true }
           - { name: titel, label: Titel, type: string }
-      - &alter { name: alter, label: Altersgruppe, type: select, default: [Kinder, Jugendliche, Erwachsene], options: { multiple: true, values: [Kinder, Jugendliche, Erwachsene] } , description: "Leer lassen = passend für alle Altersgruppen."}
-      - &niveau { name: niveau, label: Niveau, type: select, default: [Einsteiger, Fortgeschritten, Experte], options: { multiple: true, values: [Einsteiger, Fortgeschritten, Experte] }, description: "Leer lassen = passend für alle Niveaustufen." }
+      - &alter { name: alter, label: Altersgruppe, type: select, default: [Kinder, Jugendliche, Erwachsene], options: { multiple: true, values: [Kinder, Jugendliche, Erwachsene] } , description: "Standardmäßig sind alle ausgewählt – unpassende einfach per × entfernen." }
+      - &niveau { name: niveau, label: Niveau, type: select, default: [Einsteiger, Fortgeschritten, Experte], options: { multiple: true, values: [Einsteiger, Fortgeschritten, Experte] }, description: "Standardmäßig sind alle ausgewählt – unpassende einfach per × entfernen." }
       - &dauer { name: dauer, label: Dauer, type: number, description: "in Minuten" }
       - &gruppengroesse { name: gruppengroesse, label: Gruppengröße, type: select, options: { multiple: true, values: [alleine, mit Partner, zu dritt, Kleingruppe, Großgruppe]} }
       - &material { name: material, label: Material, type: string, list: true }
@@ -59,7 +59,7 @@ content:
     type: collection
     path: src/content/techniken
     filename: '{primary}.md'
-    view: { primary: titel, fields: [titel, gruppe], sort: [titel] }
+    view: { primary: titel, fields: [titel, gruppe, untergruppe], sort: [titel] }
     fields:
       - *titel
       - { name: deutsch, label: Deutscher Name, type: string }
@@ -89,7 +89,7 @@ content:
     type: collection
     path: src/content/uebungen
     filename: '{primary}.md'
-    view: { primary: titel, fields: [titel, bereich, alter], sort: [titel] }
+    view: { primary: titel, fields: [titel, bereich], sort: [titel] }
     fields:
       - *titel
       - *kurz

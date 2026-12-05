@@ -54,6 +54,7 @@ npm run dev    # Seite unter http://localhost:4321, aktualisiert sich bei jeder 
 
 1. Im Repository auf github.com unter **Settings → Pages → Source** die Option **GitHub Actions** wählen.
 2. Unter **Actions → Seite veröffentlichen → Run workflow** den ersten Durchlauf starten.
+3. Damit man über Pages CMS Einträge hinzufügen kann, muss in den allgemeinen Github-Einstellungen unter "Integrations" im Punkt "Applications" Die Berechtigung für Pages CMS für das entsprechende Repository erteilt werden.
 
 Die Datenbank ist unter `https://vhofgaertner.github.io/jv-nuertingen-datenbank/` erreichbar.
 
