@@ -46,6 +46,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .einstellung { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin-top: 0.9rem; }
 .einstellung-gruppe { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
 .einstellung-name { font-weight: 600; font-size: 0.8rem; color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
+.einstellung .chip.ohne:not(.an) { opacity: 0.5; } /* keine Treffer mit den übrigen Filtern */
 .einstellung .chip.an { background: var(--text); border-color: var(--text); color: var(--bg); } /* wie die Kategorie-Auswahl */
 .typen { display: flex; gap: 0.4rem; margin: 0.9rem 0; overflow-x: auto; }
 .typen button { border: 1px solid var(--linie); background: var(--flaeche); border-radius: 999px; padding: 0.4rem 0.9rem; white-space: nowrap; font-weight: 500; }

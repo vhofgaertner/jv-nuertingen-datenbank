@@ -128,10 +128,11 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
                     onClick={() => setAuswahl((a) => ({ ...a, [f.key]: [] }))}>
                     Alle
                   </button>
-                  {optionenVon(f).map((o) => {
+                  {/* Immer alle Optionen zeigen, auch ohne Treffer: die Einstellung soll nicht verschwinden */}
+                  {(f.optionen.length ? f.optionen : optionenVon(f)).map((o) => {
                     const an = gewaehlt.includes(o);
                     return (
-                      <button key={o} type="button" className={`chip${an ? ' an' : ''}`} aria-pressed={an} onClick={() => umschalten(f.key, o)}>
+                      <button key={o} type="button" className={`chip${an ? ' an' : ''}${zaehler[f.key]?.[o] ? '' : ' ohne'}`} aria-pressed={an} onClick={() => umschalten(f.key, o)}>
                         {o} <span className="anzahl">{zaehler[f.key]?.[o] ?? 0}</span>
                       </button>
                     );
