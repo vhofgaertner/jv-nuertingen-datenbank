@@ -48,13 +48,14 @@ content:
       - name: spielform
         label: Spielform
         type: select
+        required: true
         options: { multiple: true, values: [Fangspiel, Kampfspiel, Ballspiel, Staffel & Wettbewerb, Kooperation, Entspannung] }
       - name: faehigkeiten
         label: Fähigkeiten
         type: select
         options: { multiple: true, values: [Kraft, Ausdauer, Schnelligkeit, Beweglichkeit, Koordination, Konzentration, Taktik] }
-      - &alter { name: alter, label: Altersgruppe, type: select, default: [Kinder, Jugendliche, Erwachsene], options: { multiple: true, values: [Kinder, Jugendliche, Erwachsene] }, description: 'Standardmäßig sind alle ausgewählt – unpassende per × entfernen.' }
-      - &niveau { name: niveau, label: Niveau, type: select, default: [Einsteiger, Fortgeschritten, Experte], options: { multiple: true, values: [Einsteiger, Fortgeschritten, Experte] }, description: 'Standardmäßig sind alle ausgewählt – unpassende per × entfernen.' }
+      - &alter { name: alter, label: Altersgruppe, type: select, default: [Kinder, Jugendliche, Erwachsene], options: { multiple: true, values: [Kinder, Jugendliche, Erwachsene] }, description: 'Standardmäßig sind alle ausgewählt – unpassende per × entfernen.', required: true }
+      - &niveau { name: niveau, label: Niveau, type: select, default: [Einsteiger, Fortgeschritten, Experte], options: { multiple: true, values: [Einsteiger, Fortgeschritten, Experte] }, description: 'Standardmäßig sind alle ausgewählt – unpassende per × entfernen.', required: true }
       - &gruppengroesse { name: gruppengroesse, label: Gruppengröße, type: select, options: { multiple: true, values: [alleine, mit Partner, zu dritt, Kleingruppe, Großgruppe] }, required: true }
       - &dauer { name: dauer, label: Dauer, type: number, description: 'in Minuten' }
       - &material { name: material, label: Material, type: string, list: true }
@@ -110,6 +111,7 @@ content:
       - name: bereich
         label: Bereich
         type: select
+        required: true
         options: { multiple: true, values: [Fallschule, Stand, Übergang Stand-Boden, Boden, Athletik] }
       # Nur für Judo-Übungen. Athletik-Übungen (Kniebeuge, Burpees, Dehnen …) lassen das Feld leer.
       - name: trainingsform
@@ -128,7 +130,7 @@ content:
         label: Athletik-Körperbereich
         type: select
         description: 'Nur für Athletik-Übungen. Bei Judo-Übungen leer lassen.'
-        options: { multiple: true, values: [Beine, Rumpf, Oberkörper Zug, Oberkörper Druck, Ganzkörper] }
+        options: { multiple: true, values: [Beine, Rumpf, Oberkörper Zug, Oberkörper Druck, Ganzkörper, Griffkraft] }
       - *alter
       - *niveau
       - *gruppengroesse
