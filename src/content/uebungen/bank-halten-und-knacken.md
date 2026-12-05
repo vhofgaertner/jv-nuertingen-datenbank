@@ -19,9 +19,6 @@ bereich:
 trainingsform:
   - Vorübung
   - Randori
-faehigkeiten:
-  - Kraft
-  - Taktik
 verwandteTechniken:
   - o-soto-gari
 verwandteSpiele:

@@ -107,7 +107,7 @@ content:
       - *videos
       # WO / WAS wird trainiert
       - name: bereich
-        label: Judo-Bereich
+        label: Bereich
         type: select
         options: { multiple: true, values: [Stand, Boden, Übergang Stand-Boden, Fallschule, Athletik] }
       # Nur für Judo-Übungen. Athletik-Übungen (Kniebeuge, Burpees, Dehnen …) lassen das Feld leer.

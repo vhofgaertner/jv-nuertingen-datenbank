@@ -18,7 +18,6 @@ material:
   - Gürtel
 faehigkeiten:
   - Kraft
-  - Zweikampf
   - Taktik
 verwandteSpiele: []
 verwandteUebungen:
