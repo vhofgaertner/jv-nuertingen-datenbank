@@ -28,6 +28,8 @@ gruppengroesse:
   - Großgruppe
 material:
   - seile
+  - auto
+  - gürtel
 alter:
   - Kinder
   - Jugendliche
@@ -36,8 +38,12 @@ niveau:
   - Einsteiger
   - Fortgeschritten
   - Experte
+verwandteSpiele:
+  - src/content/spiele/schildkroete-umdrehen.md
+verwandteTechniken:
+  - src/content/techniken/o-soto-gari.md
+verwandteUebungen:
+  - src/content/uebungen/bank-halten-und-knacken.md
 entwurf: false
-verwandteSpiele: []
-verwandteTechniken: []
-verwandteUebungen: []
 ---
+Hier ist die Beschreibung
