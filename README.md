@@ -1,4 +1,4 @@
-# JV-Nürtingen Datenbank
+# Judoverein Nürtingen Datenbank
 
 Spiele, Techniken und Übungen für das Vereinstraining, als Website mit Suche und Filtern.
 Gebaut mit Astro und React, gehostet auf GitHub Pages, bearbeitbar über Pages CMS.
