@@ -109,13 +109,13 @@ content:
       - name: bereich
         label: Bereich
         type: select
-        options: { multiple: true, values: [Stand, Boden, Übergang Stand-Boden, Fallschule, Athletik] }
+        options: { multiple: true, values: [Fallschule, Stand, Übergang Stand-Boden, Boden, Athletik] }
       # Nur für Judo-Übungen. Athletik-Übungen (Kniebeuge, Burpees, Dehnen …) lassen das Feld leer.
       - name: trainingsform
         label: Judo-Übungsform
         type: select
         description: 'Nur für Judo-Übungen. Bei Athletik leer lassen.'
-        options: { multiple: true, values: [Vorübung, Uchi-komi, Nage-komi, Kumi-Kata, Kombinationen & Finten, Konter, Umdreher, Verteidigung, Randori, Tandoku-renshu] }
+        options: { multiple: true, values: [Vorübung, Tandoku-renshu, Uchi-komi, Nage-komi, Kombinationen & Finten, Konter, Verteidigung, Umdreher, Kumi-Kata, Randori] }
       # Nur für Athletik-Übungen. Judo-Übungen lassen das Feld leer.
       - name: schwerpunkt
         label: Athletik-Schwerpunkt
