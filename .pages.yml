@@ -122,7 +122,7 @@ content:
         label: Judo-Übungsform
         type: select
         description: 'Nur für Judo-Übungen. Bei Athletik leer lassen.'
-        options: { multiple: true, values: [Vorübung, Tandoku-renshu, Uchi-komi, Nage-komi, Kombinationen & Finten, Konter, Verteidigung, Umdreher, Kumi-Kata, Randori] }
+        options: { multiple: true, values: [Vorübung, Tandoku-renshu, Uchi-komi, Nage-komi, Kumi-Kata, Kombinationen/Finten, Blocken/Konter, Befreiung, Umdreher, Angriff zw. den Beinen, Randori] }
       # Nur für Athletik-Übungen. Judo-Übungen lassen das Feld leer.
       - name: schwerpunkt
         label: Athletik-Schwerpunkt
