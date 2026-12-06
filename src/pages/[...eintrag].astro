@@ -2,9 +2,10 @@
 /** Detailseite eines Eintrags, z. B. /spiele/schildkroete/ */
 import { render } from 'astro:content';
 import { Image } from 'astro:assets';
+import { marked } from 'marked';
 import Seite from '../layouts/Seite.astro';
 import {
-  alleEintraege, verwandte, steckbriefFelder, filterListe, alsListe, kurzWerte, bild, pfad, eintragLink, typName, typLabel, youtubeEmbed, type Eintrag,
+  alleEintraege, verwandte, steckbriefFelder, textFelder, filterListe, alsListe, kurzWerte, bild, pfad, eintragLink, typName, typLabel, youtubeEmbed, type Eintrag,
 } from '../lib/daten';
 
 export async function getStaticPaths() {
@@ -15,6 +16,10 @@ const { e } = Astro.props as { e: Eintrag };
 const d = e.data;
 const { Content } = await render(e);
 const titelbild = d.bild ? bild(d.bild, e.id) : null;
+// Weitere Textfelder (z. B. Variationsmöglichkeiten): Pages CMS speichert sie als Markdown im Dateikopf
+const abschnitte = textFelder(e.collection)
+  .filter((f) => typeof d[f.name] === 'string' && d[f.name].trim())
+  .map((f) => ({ name: f.name, label: f.label ?? f.name, html: marked.parse(d[f.name], { async: false }) }));
 
 // Oberer Block: die Einstellung aus der Übersicht (Altersgruppe, Niveau) und Planungsangaben, Reihenfolge wie in .pages.yml
 const PRAXIS_FELDER = new Set([...filterListe().filter((f) => !f.nurFuer).map((f) => f.key), 'gruppengroesse', 'dauer', 'material']);
@@ -46,6 +51,13 @@ const passend = await verwandte(e);
         {titelbild && <Image src={titelbild} alt={d.titel} widths={[480, 800, 1200]} sizes="(max-width: 900px) 100vw, 860px" class="hauptbild" />}
 
         <div class="prosa"><Content /></div>
+
+        {abschnitte.map((a) => (
+          <section class={`prosa abschnitt abschnitt-${a.name}`}>
+            <h2>{a.label}</h2>
+            <Fragment set:html={a.html} />
+          </section>
+        ))}
 
         {
           (d.videos as { url: string; titel?: string }[]).map((v) => {

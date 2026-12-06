@@ -11,10 +11,12 @@ export const typName = (typ: string) => EINZAHL[typ] ?? SAMMLUNGEN.find((s) => s
 export const typLabel = (typ: string) => SAMMLUNGEN.find((s) => s.name === typ)?.label ?? typ;
 export const felderVon = (typ: string) => SAMMLUNGEN.find((s) => s.name === typ)!.fields;
 
-/** Felder mit eigener Darstellung, die nicht im Steckbrief auftauchen */
+/** Felder mit eigener Darstellung, die nicht im Steckbrief auftauchen (dazu alle Textfelder, siehe textFelder) */
 const SONDERFELDER = new Set(['titel', 'kurz', 'bild', 'videos', 'entwurf', 'body']);
 export const steckbriefFelder = (typ: string) =>
-  felderVon(typ).filter((f) => !SONDERFELDER.has(f.name) && f.type !== 'reference');
+  felderVon(typ).filter((f) => !SONDERFELDER.has(f.name) && f.type !== 'reference' && f.type !== 'rich-text');
+/** Zusätzliche Textfelder (rich-text außer body), z. B. Variationsmöglichkeiten: eigener Abschnitt unter der Beschreibung */
+export const textFelder = (typ: string) => felderVon(typ).filter((f) => f.type === 'rich-text' && f.name !== 'body');
 
 /** Link relativ zur Basis-Adresse (nötig für GitHub Pages) */
 export function pfad(p = ''): string {
@@ -143,7 +145,7 @@ export async function fuerKatalog(e: Eintrag): Promise<KatalogEintrag> {
     werte,
     details: steckbriefFelder(e.collection).filter((f) => f.type === 'string' && !f.list).flatMap((f) => alsListe(d[f.name])),
     meta: allgemein.flatMap((k) => kurzWerte(felder.find((f) => f.name === k), werte[k] ?? [])),
-    suchtext: [d.titel, d.kurz, ...Object.values(werte).flat(), ...steckbriefFelder(e.collection).flatMap((f) => alsListe(d[f.name])), klartext(e.body)].join(' '),
+    suchtext: [d.titel, d.kurz, ...Object.values(werte).flat(), ...steckbriefFelder(e.collection).flatMap((f) => alsListe(d[f.name])), klartext(e.body), ...textFelder(e.collection).map((f) => klartext(d[f.name] ?? ''))].join(' '),
   };
 }
 
