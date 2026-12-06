@@ -56,7 +56,7 @@ content:
         label: Fähigkeiten
         type: select
         options: { multiple: true, values: [Kraft, Ausdauer, Schnelligkeit, Beweglichkeit, Koordination, Konzentration, Taktik] }
-      - &alter { name: alter, label: Altersgruppe, type: select, default: [Kinder, Jugendliche, Erwachsene], options: { multiple: true, values: [Kinder, Jugendliche, Erwachsene] }, description: 'Standardmäßig sind alle ausgewählt – unpassende per × entfernen.', required: true }
+      - &alter { name: alter, label: Altersgruppe, type: select, default: [Kinder, Jugendliche, Erwachsene], options: { multiple: true, values: [Kinder, Jugendliche, Erwachsene] }, description: 'Standardmäßig sind alle ausgewählt – unpassende per × entfernen. Kinder ca. bis u11. Jugendliche ca. bis Anfang/Mitte u18.', required: true }
       - &niveau { name: niveau, label: Niveau, type: select, default: [Einsteiger, Fortgeschritten, Experte], options: { multiple: true, values: [Einsteiger, Fortgeschritten, Experte] }, description: 'Standardmäßig sind alle ausgewählt – unpassende per × entfernen.', required: true }
       - &gruppengroesse { name: gruppengroesse, label: Gruppengröße, type: select, options: { multiple: true, values: [alleine, mit Partner, zu dritt, Kleingruppe, Großgruppe] }, required: true }
       - &dauer { name: dauer, label: Dauer, type: number, description: 'in Minuten' }
