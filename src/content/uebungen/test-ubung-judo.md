@@ -9,22 +9,16 @@ bereich:
   - Fallschule
 trainingsform:
   - Vorübung
+  - Tandoku-renshu
   - Uchi-komi
   - Nage-komi
   - Kumi-Kata
-  - Kombinationen & Finten
-  - Konter
+  - Kombinationen/Finten
+  - Blocken/Konter
+  - Befreiung
   - Umdreher
-  - Verteidigung
+  - Angriff zw. den Beinen
   - Randori
-  - Tandoku-renshu
-dauer: 10
-gruppengroesse:
-  - alleine
-  - mit Partner
-  - zu dritt
-  - Kleingruppe
-  - Großgruppe
 alter:
   - Kinder
   - Jugendliche
@@ -33,6 +27,12 @@ niveau:
   - Einsteiger
   - Fortgeschritten
   - Experte
+gruppengroesse:
+  - alleine
+  - mit Partner
+  - Kleingruppe
+  - Großgruppe
+dauer: 10
 entwurf: false
 schwerpunkt: []
 koerperbereich: []
