@@ -12,8 +12,9 @@ variationen: |-
 bereich:
   - Aufwärmen
   - Stand
+  - Cool-Down
 trainingsform:
-  - Uchi-komi
+  - Vorübung
 alter:
   - Kinder
 niveau:
