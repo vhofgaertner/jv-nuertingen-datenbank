@@ -36,9 +36,9 @@ content:
       - &titel { name: titel, label: Titel, type: string, required: true }
       - &kurz { name: kurz, label: Kurzbeschreibung, type: text, required: true, description: '1–2 Sätze, erscheinen auf der Karte in der Übersicht' }
       - &bild { name: bild, label: Titelbild, type: image, description: 'Erscheint oben auf der Detailseite und als Vorschaubild in der Übersicht. Weitere Bilder fügst du direkt in die Beschreibung ein. Bitte Bilder vor dem Hochladen verkleinern (max. 1MB, besser 500KB).' }
-      - &body { name: body, label: Beschreibung, type: rich-text, options: { media: true }, description: 'Überschriften als "Überschrift 2", Unterpunkte darin als "Überschrift 3". "Überschrift 1" nicht verwenden, das ist der Seitentitel.' }
+      - &body { name: body, label: Beschreibung, type: rich-text, options: { media: true }, description: 'Überschriften als "Überschrift 2", Unterpunkte darin als "Überschrift 3". "Überschrift 4" nur, wenn man innerhalb davon noch eine Ebene brauchst (sie ist gleich groß wie der Text). "Überschrift 1" nicht verwenden, das ist der Seitentitel.' }
       # Weitere Textfelder (type: rich-text) erscheinen auf der Detailseite unter der Beschreibung, mit ihrem label als Überschrift.
-      - &variationen { name: variationen, label: Variationsmöglichkeiten, type: rich-text, options: { media: false }, description: 'Abwandlungen, leichtere oder schwerere Varianten. Die Überschrift setzt die Website automatisch.' }
+      - &variationen { name: variationen, label: Variationsmöglichkeiten, type: rich-text, options: { media: false }, description: 'Abwandlungen, leichtere oder schwerere Varianten. Die Überschrift setzt die Website automatisch. In diesem Feld nur "Überschrift 3" und "Überschrift 4" verwenden.' }
       - &videos
         name: videos
         label: Videos
