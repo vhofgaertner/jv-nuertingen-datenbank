@@ -12,6 +12,8 @@
   .typ { color: #111 !important; }
 }
 * { box-sizing: border-box; }
+/* iOS vergrößert Text im Querformat sonst eigenmächtig und ungleichmäßig */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body { margin: 0; font: 16px/1.55 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); }
 a { color: inherit; }
 img { max-width: 100%; height: auto; display: block; }
@@ -22,9 +24,6 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .kopf { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.6rem 1rem; background: var(--flaeche); border-bottom: 1px solid var(--linie); }
 .logo { display: flex; align-items: center; gap: 0.5rem; font-weight: 700; font-size: 1.1rem; text-decoration: none; }
 .logo span { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--akzent); color: #fff; font-size: 1rem; }
-.kopf nav { display: flex; gap: 1rem; }
-.kopf nav a { text-decoration: none; color: var(--leise); font-weight: 500; }
-.kopf nav a:hover { color: var(--text); }
 
 
 /* Etiketten, Chips, Knöpfe */
@@ -95,8 +94,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .liste .karte h3 { display: flex; align-items: center; gap: 0.5rem; flex: none; font-size: 0.95rem; }
 .liste .karte h3 .typ { display: inline-block; order: -1; min-width: 4.2rem; text-align: center; }
 .liste .video-klein { margin-left: 0; }
-.liste .details, .liste .kurz { display: none; }
-.liste .meta { flex: none; margin: 0 0 0 auto !important; padding: 0; }
+.liste .details, .liste .kurz, .liste .meta { display: none; }
 
 @media (max-width: 800px) {
   .inhalt { grid-template-columns: 1fr; gap: 0.6rem; }
@@ -109,10 +107,8 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
   .filterinhalt.offen { display: block; }
   .raster { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.7rem; }
   .liste .karte .text { flex-wrap: wrap; row-gap: 0.1rem; white-space: normal; }
-  .liste .meta { flex-basis: 100%; margin: 0 !important; }
 }
 @media (max-width: 480px) {
-  .kopf nav { display: none; }
   /* Ergebniszeile bleibt einzeilig: kleinere Schrift, Würfel ohne Text */
   .ergebniskopf { font-size: 0.9rem; }
   .aktionen { gap: 0.6rem; }
