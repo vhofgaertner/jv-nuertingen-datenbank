@@ -133,7 +133,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .prosa :is(h1, h2) { font-size: 1.3rem; margin: 1.8rem 0 0.5rem; }
 .prosa h3 { font-size: 1.1rem; margin: 1.4rem 0 0.4rem; }
 .prosa :is(h4, h5, h6) { font-size: 1rem; margin: 1.2rem 0 0.3rem; }
-.prosa img { max-width: min(100%, 480px); max-height: 360px; width: auto; height: auto; border-radius: 8px; margin: 1rem 0; } /* Bilder aus der Beschreibung */
+.prosa img { max-width: min(100%, 480px); max-height: min(360px, 50vh); width: auto; height: auto; border-radius: 8px; margin: 1rem 0; } /* Bilder aus der Beschreibung */
 .prosa > :first-child { margin-top: 0; }
 .abschnitt { margin-top: 1.8rem; } /* z. B. Variationsmöglichkeiten unter der Beschreibung */
 .prosa + .video-block, .prosa + p { margin-top: 1.5rem; }
