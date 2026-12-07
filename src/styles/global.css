@@ -125,7 +125,8 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .lead { font-size: 1.15rem; color: var(--leise); margin: 0 0 1.5rem; max-width: 60ch; }
 .entwurf { margin-left: 0.4rem; font-size: 0.72rem; font-weight: 600; padding: 0.1rem 0.5rem; border-radius: 999px; background: #f2c94c; color: #222; }
 .spalten { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 2rem; align-items: start; }
-.hauptbild { width: 100%; border-radius: var(--radius); margin-bottom: 1.2rem; }
+/* Höchstens so hoch, dass im Querformat und am PC noch Text sichtbar bleibt; das Seitenverhältnis bleibt erhalten */
+.hauptbild { width: auto; max-width: 100%; max-height: min(65vh, 520px); border-radius: var(--radius); margin-bottom: 1.2rem; }
 .prosa { max-width: 70ch; }
 .prosa :is(h1, h2, h3, h4, h5, h6) { line-height: 1.3; }
 /* Überschriften im Fließtext. H1 ist der Seitentitel, eine H1 im Text wird deshalb wie H2 dargestellt. */
