@@ -8,9 +8,12 @@ spielform:
   - Fangspiel
   - Kampfspiel
   - Ballspiel
-  - Staffel & Wettbewerb
   - Kooperation
   - Entspannung
+  - Staffel
+  - Reaktionsspiele
+  - Bewegungsgeschichte
+  - Sonstiges
 faehigkeiten:
   - Kraft
   - Ausdauer
@@ -19,17 +22,6 @@ faehigkeiten:
   - Koordination
   - Konzentration
   - Taktik
-dauer: 5
-gruppengroesse:
-  - alleine
-  - mit Partner
-  - zu dritt
-  - Kleingruppe
-  - Großgruppe
-material:
-  - seile
-  - auto
-  - gürtel
 alter:
   - Kinder
   - Jugendliche
@@ -38,6 +30,16 @@ niveau:
   - Einsteiger
   - Fortgeschritten
   - Experte
+gruppengroesse:
+  - alleine
+  - mit Partner
+  - Kleingruppe
+  - Großgruppe
+dauer: 5
+material:
+  - seile
+  - auto
+  - gürtel
 verwandteSpiele:
   - src/content/spiele/schildkroete-umdrehen.md
 verwandteTechniken:
