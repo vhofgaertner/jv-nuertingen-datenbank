@@ -106,7 +106,9 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
   };
 
   return (
-    <div className="katalog">
+    // Bis die gespeicherten Einstellungen (Ansicht, Filter) übernommen sind, unsichtbar bleiben –
+    // sonst blitzt kurz die vorgerenderte Standardansicht auf
+    <div className="katalog" style={bereit ? undefined : { visibility: 'hidden' }}>
       <input
         className="suche"
         type="search"

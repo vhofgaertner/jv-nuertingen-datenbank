@@ -9,5 +9,6 @@ const typen = SAMMLUNGEN.map((s) => ({ key: s.name, label: s.label }));
 ---
 
 <Seite>
+  <noscript><style>.katalog { visibility: visible !important; }</style></noscript>
   <Katalog client:load eintraege={eintraege} filter={filterListe()} typen={typen} />
 </Seite>
