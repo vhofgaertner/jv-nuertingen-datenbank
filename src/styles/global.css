@@ -156,7 +156,8 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 
 /* Video: wird erst nach Klick von YouTube geladen */
 .video-block { margin: 0 0 1.2rem; }
-.video-rahmen { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: #111; }
+/* Breite so begrenzen, dass das Video höchstens so hoch wird wie das Titelbild */
+.video-rahmen { max-width: calc(min(65vh, 520px) * 16 / 9); position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: #111; }
 .video-rahmen iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .video-laden { position: absolute; inset: 0; width: 100%; border: 0; background: linear-gradient(135deg, #1c1f26, #2c2f38); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.4rem; padding: 1rem; text-align: center; }
 .video-laden b { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 50%; background: var(--akzent); font-size: 1.3rem; padding-left: 0.2rem; }
