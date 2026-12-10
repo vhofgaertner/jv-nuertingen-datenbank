@@ -127,7 +127,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 
 /* Detailseite */
 .brotkrumen { display: flex; align-items: center; gap: 0.3rem; color: var(--leise); font-size: 0.9rem; margin: 0.3rem 0 1rem; }
-.druck-steckbrief { display: none; }
+.druck-steckbrief, .druck-qr { display: none; }
 .drucken { margin-left: auto; font-size: 0.85rem; padding: 0.2rem 0.6rem; }
 .brotkrumen a { text-decoration: none; }
 .eintrag h1 { margin: 0.4rem 0 0.3rem; font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.15; }
@@ -186,6 +186,11 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
   /* Etikett ohne Hintergrundfarbe (Browser drucken Hintergründe meist nicht) */
   .typ { background: none !important; color: #000 !important; border: 1px solid #000; }
   .eintrag h1 { font-size: 20pt; margin-top: 0.2rem; }
+  /* QR-Code oben rechts neben dem Titel */
+  .druck-qr { display: block; float: right; width: 2.6cm; margin: 0 0 0.4rem 1rem; text-align: center; }
+  .druck-qr svg { display: block; width: 100%; height: auto; }
+  .druck-qr figcaption { font-size: 7.5pt; color: #444; margin-top: 0.15rem; }
+  .druck-steckbrief { clear: both; }
   .lead { font-size: 12pt; color: #333; margin-bottom: 0.8rem; }
   /* Einspaltig als einfacher Block (kein Flex/Grid: darin teilt Chrome Bilder über zwei Seiten).
      Die Kästen kommen aus .druck-steckbrief oben, die Seitenleiste entfällt. */

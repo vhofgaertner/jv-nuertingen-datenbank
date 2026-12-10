@@ -117,7 +117,7 @@ content:
         label: Bereich
         type: select
         required: true
-        options: { multiple: true, values: [Aufwärmen, Fallschule, Stand, Übergang Stand-Boden, Boden, Athletik, Cool-Down] }
+        options: { multiple: true, values: [Aufwärmen, Fallschule, Stand, Übergang Stand-Boden, Boden, Athletik, Prävention, Cool-Down] }
       # Für alle Übungen, Judo wie Athletik; dieselbe Liste wie bei den Spielen
       - *faehigkeiten
       # Nur für Judo-Übungen. Athletik-Übungen (Kniebeuge, Burpees, Dehnen …) lassen das Feld leer.

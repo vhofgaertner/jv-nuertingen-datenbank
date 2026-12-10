@@ -3,6 +3,7 @@ titel: Test kraftübung
 kurz: kraft
 bereich:
   - Athletik
+  - Prävention
 faehigkeiten:
   - Kraft
   - Ausdauer

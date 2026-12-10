@@ -3,6 +3,7 @@
 import { render } from 'astro:content';
 import { Image } from 'astro:assets';
 import { marked } from 'marked';
+import QRCode from 'qrcode';
 import Seite from '../layouts/Seite.astro';
 import {
   alleEintraege, verwandte, steckbriefFelder, textFelder, filterListe, alsListe, kurzWerte, bild, pfad, eintragLink, typName, typLabel, youtubeEmbed, anriss, untertitelFelder, type Eintrag,
@@ -39,11 +40,16 @@ const untertitel = d.kurz || unterTitel.flatMap((f) => alsListe(d[f.name])).join
 const einordnungDaten = alleSteckbriefFelder.filter((f) => !PRAXIS_FELDER.has(f.name) && !unterTitel.some((u) => u.name === f.name));
 
 const passend = await verwandte(e);
+
+// QR-Code für den Ausdruck: führt vom Blatt in der Halle zurück auf diese Seite (z. B. zum Video)
+const adresse = new URL(eintragLink(e), Astro.site).href;
+const qr = await QRCode.toString(adresse, { type: 'svg', margin: 0, errorCorrectionLevel: 'M' });
 ---
 
 <Seite titel={d.titel} beschreibung={d.kurz || anriss(e.body) || undefined}>
   <article class="eintrag">
     <p class="brotkrumen"><a href={pfad()} data-typ="">Alle</a> › <a href={pfad(`?typ=${e.collection}`)} data-typ={e.collection}>{typLabel(e.collection)}</a><button type="button" class="knopf drucken">🖨<span class="drucken-text"> Drucken</span></button></p>
+    <figure class="druck-qr" aria-hidden="true"><Fragment set:html={qr} /><figcaption>Online ansehen</figcaption></figure>
     <span class={`typ typ-${e.collection}`}>{typName(e.collection)}</span>
     {d.entwurf && <span class="entwurf">Entwurf</span>}
     <h1>{d.titel}</h1>
