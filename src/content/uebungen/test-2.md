@@ -23,8 +23,7 @@ alter:
   - Kinder
 niveau:
   - Einsteiger
-  - Fortgeschritten
-  - Leistungsbereich
+  - Fortgeschrittene
 gruppengroesse:
   - mit Partner
 entwurf: false

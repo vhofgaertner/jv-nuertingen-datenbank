@@ -10,8 +10,7 @@ alter:
   - Erwachsene
 niveau:
   - Einsteiger
-  - Fortgeschritten
-  - Leistungsbereich
+  - Fortgeschrittene
 entwurf: false
 verwandteTechniken: []
 verwandteSpiele: []

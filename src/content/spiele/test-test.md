@@ -28,8 +28,7 @@ alter:
   - Erwachsene
 niveau:
   - Einsteiger
-  - Fortgeschritten
-  - Leistungsbereich
+  - Fortgeschrittene
 gruppengroesse:
   - alleine
   - mit Partner

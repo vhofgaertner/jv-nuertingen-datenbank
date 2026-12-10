@@ -18,7 +18,7 @@ alter:
   - Jugendliche
 niveau:
   - Einsteiger
-  - Fortgeschritten
+  - Fortgeschrittene
 gruppengroesse:
   - mit Partner
 dauer: 10

@@ -7,7 +7,7 @@ alter:
   - Jugendliche
   - Erwachsene
 niveau:
-  - Fortgeschritten
+  - Fortgeschrittene
 dauer: 15
 gruppengroesse:
   - mit Partner

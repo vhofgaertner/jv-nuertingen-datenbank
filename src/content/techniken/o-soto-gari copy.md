@@ -11,8 +11,7 @@ alter:
   - Erwachsene
 niveau:
   - Einsteiger
-  - Fortgeschritten
-  - Leistungsbereich
+  - Fortgeschrittene
 verwandteSpiele:
   - schildkroete-umdrehen
 verwandteUebungen:
