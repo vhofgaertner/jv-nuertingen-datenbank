@@ -1,7 +1,6 @@
 ---
 titel: O-soto-gari
 deutsch: Große Außensichel
-kurz: Klassischer Fußwurf aus der Gokyo, bei dem Tori das belastete Bein von Uke von außen wegsichelt.
 videos:
   - url: https://www.youtube.com/watch?v=c-A_nP7mKAc
     titel: Kodokan O-soto-gari Demonstration

@@ -34,7 +34,7 @@ content:
     view: { primary: titel, fields: [titel, spielform], sort: [titel] } # Tabellenansicht im Pages CMS: eine Zeile pro Markdown-Datei
     fields:
       - &titel { name: titel, label: Titel, type: string, required: true }
-      - &kurz { name: kurz, label: Kurzbeschreibung, type: text, required: true, description: '1–2 Sätze, erscheinen auf der Karte in der Übersicht' }
+      - &kurz { name: kurz, label: Kurzbeschreibung, type: text, description: 'Optional. 1–2 Sätze für die Karte in der Übersicht. Leer lassen: Dann steht dort der Anfang der Beschreibung.' }
       - &bild { name: bild, label: Titelbild, type: image, description: 'Erscheint oben auf der Detailseite und als Vorschaubild in der Übersicht. Weitere Bilder fügst du direkt in die Beschreibung ein. Bitte Bilder vor dem Hochladen verkleinern (max. 1MB, besser 500KB).' }
       - &body { name: body, label: Beschreibung, type: rich-text, options: { media: true }, description: 'Überschriften als "Überschrift 2", Unterpunkte darin als "Überschrift 3". "Überschrift 4" nur, wenn man innerhalb davon noch eine Ebene brauchst (sie ist gleich groß wie der Text). "Überschrift 1" nicht verwenden, das ist der Seitentitel.' }
       # Weitere Textfelder (type: rich-text) erscheinen auf der Detailseite unter der Beschreibung, mit ihrem label als Überschrift.
@@ -76,7 +76,6 @@ content:
     fields:
       - *titel
       - { name: deutsch, label: Deutscher Name, type: string }
-      - *kurz
       - *bild
       - *body
       - *variationen

@@ -5,7 +5,7 @@ import { Image } from 'astro:assets';
 import { marked } from 'marked';
 import Seite from '../layouts/Seite.astro';
 import {
-  alleEintraege, verwandte, steckbriefFelder, textFelder, filterListe, alsListe, kurzWerte, bild, pfad, eintragLink, typName, typLabel, youtubeEmbed, type Eintrag,
+  alleEintraege, verwandte, steckbriefFelder, textFelder, filterListe, alsListe, kurzWerte, bild, pfad, eintragLink, typName, typLabel, youtubeEmbed, anriss, type Eintrag,
 } from '../lib/daten';
 
 export async function getStaticPaths() {
@@ -38,13 +38,13 @@ const einordnungDaten = alleSteckbriefFelder.filter((f) => !PRAXIS_FELDER.has(f.
 const passend = await verwandte(e);
 ---
 
-<Seite titel={d.titel} beschreibung={d.kurz}>
+<Seite titel={d.titel} beschreibung={d.kurz || anriss(e.body) || undefined}>
   <article class="eintrag">
     <p class="brotkrumen"><a href={pfad()}>Alle</a> › <a href={pfad(`?typ=${e.collection}`)}>{typLabel(e.collection)}</a></p>
     <span class={`typ typ-${e.collection}`}>{typName(e.collection)}</span>
     {d.entwurf && <span class="entwurf">Entwurf</span>}
     <h1>{d.titel}</h1>
-    <p class="lead">{d.kurz}</p>
+    {d.kurz && <p class="lead">{d.kurz}</p>}
 
     <div class="spalten">
       <div>

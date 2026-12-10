@@ -1,7 +1,6 @@
 ---
 titel: test technik
 deutsch: wurf
-kurz: boo
 bild: ../../assets/bilder/babytiger.jpeg
 gruppe: Nage-waza
 untergruppe: Koshi-waza

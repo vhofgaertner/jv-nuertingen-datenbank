@@ -122,6 +122,16 @@ function klartext(md = ''): string {
   return md.replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[#>*_`~|-]/g, ' ');
 }
 
+/** Erster Textabsatz der Beschreibung (ohne Überschriften, Bilder, Listenzeichen), als Ersatz für eine fehlende Kurzbeschreibung. */
+export function anriss(md = '', max = 220): string {
+  const absatz = md
+    .replace(/<[^>]+>/g, ' ')
+    .split(/\n\s*\n/)
+    .map((a) => a.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/^\s*(#{1,6}\s.*|[*+-]\s+|\d+\.\s+|>\s*)/gm, '').replace(/[*_`]/g, '').replace(/\s+/g, ' ').trim())
+    .find((a) => a.length > 0) ?? '';
+  return absatz.length > max ? absatz.slice(0, max).replace(/\s+\S*$/, '') + ' …' : absatz;
+}
+
 export async function fuerKatalog(e: Eintrag): Promise<KatalogEintrag> {
   const d = e.data;
   const felder = felderVon(e.collection);
@@ -133,19 +143,22 @@ export async function fuerKatalog(e: Eintrag): Promise<KatalogEintrag> {
   for (const f of felder.filter(istFilter)) werte[f.name] = alsListe(d[f.name]);
 
   const allgemein = filterListe().filter((f) => !f.nurFuer).map((f) => f.key);
+  const details = steckbriefFelder(e.collection).filter((f) => f.type === 'string' && !f.list).flatMap((f) => alsListe(d[f.name]));
+  // Kategorien ohne Kurzbeschreibung (Techniken) zeigen an ihrer Stelle die kurzen Textfelder (deutscher Name), sonst nichts.
+  const hatKurz = felder.some((f) => f.name === 'kurz');
   return {
     id: e.id,
     typ: e.collection,
     typName: typName(e.collection),
     titel: d.titel,
-    kurz: d.kurz,
+    kurz: hatKurz ? d.kurz || anriss(e.body) : details.join(' · '),
     link: eintragLink(e),
     vorschau,
     hatVideo: d.videos.length > 0,
     werte,
-    details: steckbriefFelder(e.collection).filter((f) => f.type === 'string' && !f.list).flatMap((f) => alsListe(d[f.name])),
+    details: hatKurz ? details : [],
     meta: allgemein.flatMap((k) => kurzWerte(felder.find((f) => f.name === k), werte[k] ?? [])),
-    suchtext: [d.titel, d.kurz, ...Object.values(werte).flat(), ...steckbriefFelder(e.collection).flatMap((f) => alsListe(d[f.name])), klartext(e.body), ...textFelder(e.collection).map((f) => klartext(d[f.name] ?? ''))].join(' '),
+    suchtext: [d.titel, d.kurz ?? '', ...Object.values(werte).flat(), ...steckbriefFelder(e.collection).flatMap((f) => alsListe(d[f.name])), klartext(e.body), ...textFelder(e.collection).map((f) => klartext(d[f.name] ?? ''))].join(' '),
   };
 }
 
