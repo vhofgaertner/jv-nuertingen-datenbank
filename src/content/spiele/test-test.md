@@ -29,7 +29,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschritten
-  - Experte
+  - Leistungsbereich
 gruppengroesse:
   - alleine
   - mit Partner

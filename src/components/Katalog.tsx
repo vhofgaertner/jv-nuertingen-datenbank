@@ -35,7 +35,9 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
     setTyp(t && typen.some((x) => x.key === t) ? t : null);
     let gemerkt: Auswahl = {};
     try { gemerkt = JSON.parse(localStorage.getItem('einstellung') ?? '{}'); } catch {}
-    const wert = (f: Filter) => p.get(f.key)?.split('|') ?? (f.nurFuer ? undefined : gemerkt[f.key]);
+    // Werte, die es nicht mehr gibt (z. B. nach dem Umbenennen einer Option in .pages.yml), verwerfen
+    const wert = (f: Filter) =>
+      (p.get(f.key)?.split('|') ?? (f.nurFuer ? undefined : gemerkt[f.key]))?.filter((w) => !f.optionen.length || f.optionen.includes(w));
     setAuswahl(Object.fromEntries(filter.filter((f) => wert(f)?.length).map((f) => [f.key, wert(f)!])));
     if (localStorage.getItem('ansicht') === 'liste') setAnsicht('liste');
     setBereit(true);

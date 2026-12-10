@@ -9,7 +9,7 @@ alter:
   - Jugendliche
   - Erwachsene
 niveau:
-  - Experte
+  - Leistungsbereich
 verwandteSpiele:
   - src/content/spiele/schildkroete-umdrehen.md
 entwurf: false

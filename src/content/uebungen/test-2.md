@@ -24,7 +24,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschritten
-  - Experte
+  - Leistungsbereich
 gruppengroesse:
   - mit Partner
 entwurf: false

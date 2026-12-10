@@ -12,7 +12,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschritten
-  - Experte
+  - Leistungsbereich
 verwandteSpiele:
   - schildkroete-umdrehen
 verwandteUebungen:

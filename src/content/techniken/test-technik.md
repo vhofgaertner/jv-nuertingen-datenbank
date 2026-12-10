@@ -11,7 +11,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschritten
-  - Experte
+  - Leistungsbereich
 entwurf: false
 verwandteTechniken: []
 verwandteSpiele: []
