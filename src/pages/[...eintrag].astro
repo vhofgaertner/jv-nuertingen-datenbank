@@ -43,7 +43,7 @@ const passend = await verwandte(e);
 
 <Seite titel={d.titel} beschreibung={d.kurz || anriss(e.body) || undefined}>
   <article class="eintrag">
-    <p class="brotkrumen"><a href={pfad()} data-typ="">Alle</a> › <a href={pfad(`?typ=${e.collection}`)} data-typ={e.collection}>{typLabel(e.collection)}</a></p>
+    <p class="brotkrumen"><a href={pfad()} data-typ="">Alle</a> › <a href={pfad(`?typ=${e.collection}`)} data-typ={e.collection}>{typLabel(e.collection)}</a><button type="button" class="knopf drucken" onclick="print()">🖨<span class="drucken-text"> Drucken</span></button></p>
     <span class={`typ typ-${e.collection}`}>{typName(e.collection)}</span>
     {d.entwurf && <span class="entwurf">Entwurf</span>}
     <h1>{d.titel}</h1>
@@ -74,7 +74,10 @@ const passend = await verwandte(e);
                     <small>Beim Abspielen werden Daten an YouTube übertragen.</small>
                   </button>
                 </div>
-                <figcaption><a href={v.url} target="_blank" rel="noopener">Auf YouTube öffnen ↗</a></figcaption>
+                <figcaption>
+                  <a href={v.url} target="_blank" rel="noopener">Auf YouTube öffnen ↗</a>
+                  <span class="nur-druck">▶ Video{v.titel && `: ${v.titel}`} – {v.url}</span>
+                </figcaption>
               </figure>
             ) : (
               <p><a href={v.url} target="_blank" rel="noopener">▶ {v.titel ?? v.url} ↗</a></p>
