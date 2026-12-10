@@ -34,7 +34,7 @@ gruppengroesse:
   - Großgruppe
 dauer: 10
 entwurf: false
-schwerpunkt: []
+faehigkeiten: []
 koerperbereich: []
 verwandteTechniken: []
 verwandteSpiele: []

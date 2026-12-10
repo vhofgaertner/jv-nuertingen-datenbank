@@ -52,9 +52,11 @@ content:
         type: select
         required: true
         options: { multiple: true, values: [Fangspiel, Kampfspiel, Ballspiel, Staffel, Kooperation, Entspannung, Reaktionsspiele, Bewegungsgeschichte, Sonstiges] }
-      - name: faehigkeiten
+      - &faehigkeiten
+        name: faehigkeiten
         label: Fähigkeiten
         type: select
+        description: 'Was wird vor allem trainiert?'
         options: { multiple: true, values: [Kraft, Ausdauer, Schnelligkeit, Beweglichkeit, Koordination, Konzentration, Taktik] }
       - &alter { name: alter, label: Altersgruppe, type: select, default: [Kinder, Jugendliche, Erwachsene], options: { multiple: true, values: [Kinder, Jugendliche, Erwachsene] }, description: 'Standardmäßig sind alle ausgewählt – unpassende per × entfernen. Kinder ca. bis u11. Jugendliche ca. bis Anfang/Mitte u18.', required: true }
       - &niveau { name: niveau, label: Niveau, type: select, default: [Einsteiger, Fortgeschritten, Leistungsbereich], options: { multiple: true, values: [Einsteiger, Fortgeschritten, Leistungsbereich] }, description: 'Standardmäßig sind alle ausgewählt – unpassende per × entfernen.', required: true }
@@ -116,18 +118,14 @@ content:
         type: select
         required: true
         options: { multiple: true, values: [Aufwärmen, Fallschule, Stand, Übergang Stand-Boden, Boden, Athletik, Cool-Down] }
+      # Für alle Übungen, Judo wie Athletik; dieselbe Liste wie bei den Spielen
+      - *faehigkeiten
       # Nur für Judo-Übungen. Athletik-Übungen (Kniebeuge, Burpees, Dehnen …) lassen das Feld leer.
       - name: trainingsform
         label: Judo-Übungsform
         type: select
         description: 'Nur für Judo-Übungen. Bei Athletik leer lassen.'
         options: { multiple: true, values: [Vorübung, Tandoku-renshu, Uchi-komi, Nage-komi, Kumi-Kata, Kombinationen/Finten, Blocken/Konter, Befreiung, Umdreher, Angriff zw. den Beinen, Randori] }
-      # Nur für Athletik-Übungen. Judo-Übungen lassen das Feld leer.
-      - name: schwerpunkt
-        label: Athletik-Schwerpunkt
-        type: select
-        description: 'Nur für Athletik-Übungen. Bei Judo-Übungen leer lassen.'
-        options: { multiple: true, values: [Kraft, Ausdauer, Schnelligkeit, Beweglichkeit, Koordination] }
       # Nur für Athletik-Übungen. Judo-Übungen lassen das Feld leer.
       - name: koerperbereich
         label: Athletik-Körperbereich

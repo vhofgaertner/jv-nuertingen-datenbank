@@ -28,7 +28,7 @@ niveau:
 gruppengroesse:
   - mit Partner
 entwurf: false
-schwerpunkt: []
+faehigkeiten: []
 koerperbereich: []
 verwandteTechniken: []
 verwandteSpiele: []

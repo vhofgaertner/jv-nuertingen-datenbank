@@ -3,7 +3,7 @@ titel: Test kraftübung
 kurz: kraft
 bereich:
   - Athletik
-schwerpunkt:
+faehigkeiten:
   - Kraft
   - Ausdauer
   - Schnelligkeit
