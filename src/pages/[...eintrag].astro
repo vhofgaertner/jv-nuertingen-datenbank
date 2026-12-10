@@ -43,11 +43,19 @@ const passend = await verwandte(e);
 
 <Seite titel={d.titel} beschreibung={d.kurz || anriss(e.body) || undefined}>
   <article class="eintrag">
-    <p class="brotkrumen"><a href={pfad()} data-typ="">Alle</a> › <a href={pfad(`?typ=${e.collection}`)} data-typ={e.collection}>{typLabel(e.collection)}</a><button type="button" class="knopf drucken" onclick="print()">🖨<span class="drucken-text"> Drucken</span></button></p>
+    <p class="brotkrumen"><a href={pfad()} data-typ="">Alle</a> › <a href={pfad(`?typ=${e.collection}`)} data-typ={e.collection}>{typLabel(e.collection)}</a><button type="button" class="knopf drucken">🖨<span class="drucken-text"> Drucken</span></button></p>
     <span class={`typ typ-${e.collection}`}>{typName(e.collection)}</span>
     {d.entwurf && <span class="entwurf">Entwurf</span>}
     <h1>{d.titel}</h1>
     {untertitel && <p class="lead">{untertitel}</p>}
+
+    {/* Nur beim Drucken: die Kästen oben. Die Seitenleiste wird dort ausgeblendet, damit das Layout ohne Flex/Grid auskommt
+        (Chrome teilt darin sonst Bilder über zwei Seiten). */}
+    <div class="druck-steckbrief">
+      {[praxisDaten, einordnungDaten].filter((liste) => liste.length).map((liste) => (
+        <dl class="steckbrief">{liste.map((f) => <><dt>{f.label}</dt><dd>{f.wert}</dd></>)}</dl>
+      ))}
+    </div>
 
     <div class="spalten">
       <div>
@@ -121,6 +129,12 @@ const passend = await verwandte(e);
 </Seite>
 
 <script>
+  // Drucken: direkt im Klick aufrufen (Safari lässt print() sonst nicht zu)
+  document.querySelector('.drucken')?.addEventListener('click', () => window.print());
+
+  // Bilder laden normalerweise erst beim Hinscrollen. Für die Druckvorschau nach dem Laden der Seite alle nachholen.
+  addEventListener('load', () => document.querySelectorAll<HTMLImageElement>('img[loading="lazy"]').forEach((img) => (img.loading = 'eager')));
+
   // Zurück zur Übersicht mit denselben Filtern: Die Übersicht merkt sich ihre Adresse (sessionStorage, nur für diesen Tab).
   // Passt die gemerkte Kategorie zum Link, führt er genau dorthin. Kommt man direkt von dort, geht es per „Zurück“,
   // damit auch die Scrollposition erhalten bleibt.

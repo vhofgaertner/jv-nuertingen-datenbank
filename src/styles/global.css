@@ -127,6 +127,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 
 /* Detailseite */
 .brotkrumen { display: flex; align-items: center; gap: 0.3rem; color: var(--leise); font-size: 0.9rem; margin: 0.3rem 0 1rem; }
+.druck-steckbrief { display: none; }
 .drucken { margin-left: auto; font-size: 0.85rem; padding: 0.2rem 0.6rem; }
 .brotkrumen a { text-decoration: none; }
 .eintrag h1 { margin: 0.4rem 0 0.3rem; font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.15; }
@@ -178,23 +179,25 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 @media print {
   :root { --bg: #fff; --flaeche: #fff; --text: #000; --leise: #444; --linie: #bbb; --schatten: none; color-scheme: light; }
   @page { margin: 1.5cm; }
-  body { font-size: 11pt; line-height: 1.45; }
+  /* Feste Schrift, damit der Ausdruck auf Handy und PC möglichst gleich aussieht (Helvetica auf Apple, Arial auf Windows) */
+  body { font: 11pt/1.45 Helvetica, Arial, sans-serif; }
   main { max-width: none; padding: 0; }
   .kopf, .brotkrumen, .verwandt, .video-rahmen { display: none !important; }
   /* Etikett ohne Hintergrundfarbe (Browser drucken Hintergründe meist nicht) */
   .typ { background: none !important; color: #000 !important; border: 1px solid #000; }
   .eintrag h1 { font-size: 20pt; margin-top: 0.2rem; }
   .lead { font-size: 12pt; color: #333; margin-bottom: 0.8rem; }
-  /* Einspaltig, Steckbrief-Kästen oben nebeneinander, Bilder kleiner */
-  .spalten { display: flex; flex-direction: column; gap: 0.8rem; }
-  .spalten > div { order: 2; }
-  /* Das Papier ist schmal, deshalb greifen auch die Handy-Regeln (.seite: display: contents) – hier überschreiben */
-  .seite { display: flex !important; position: static; order: 1; flex-direction: row; flex-wrap: wrap; gap: 0.6rem; }
-  .steckbrief { flex: 1 1 14rem; padding: 0.5rem 0.7rem; font-size: 9.5pt; break-inside: avoid; }
+  /* Einspaltig als einfacher Block (kein Flex/Grid: darin teilt Chrome Bilder über zwei Seiten).
+     Die Kästen kommen aus .druck-steckbrief oben, die Seitenleiste entfällt. */
+  .spalten { display: block; }
+  .seite { display: none !important; }
+  .druck-steckbrief { display: block; margin-bottom: 0.8rem; }
+  .druck-steckbrief .steckbrief { display: inline-grid; vertical-align: top; width: calc(50% - 0.35rem); margin: 0 0.5rem 0.5rem 0; padding: 0.5rem 0.7rem; font-size: 9.5pt; break-inside: avoid; }
+  .druck-steckbrief .steckbrief:last-child { margin-right: 0; }
   .hauptbild { max-height: 7cm; margin-bottom: 0.8rem; }
   .prosa { max-width: none; }
   .prosa img { max-height: 6cm; max-width: 9cm; }
-  img, figure { break-inside: avoid; }
+  img, figure, p:has(> img) { break-inside: avoid; }
   .prosa :is(h1, h2, h3, h4) { break-after: avoid; }
   /* Videos: statt Player der Link als Text */
   .video-block { margin: 0.4rem 0; }
