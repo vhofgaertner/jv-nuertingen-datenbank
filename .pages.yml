@@ -52,6 +52,7 @@ content:
         type: select
         required: true
         options: { multiple: true, values: [Fangspiel, Kampfspiel, Ballspiel, Staffel, Kooperation, Entspannung, Reaktionsspiele, Bewegungsgeschichte, Sonstiges] }
+      - &gruppengroesse { name: gruppengroesse, label: Gruppengröße, type: select, options: { multiple: true, values: [alleine, mit Partner, Kleingruppe, Großgruppe] }, required: true }
       - &faehigkeiten
         name: faehigkeiten
         label: Fähigkeiten
@@ -60,7 +61,6 @@ content:
         options: { multiple: true, values: [Kraft, Ausdauer, Schnelligkeit, Beweglichkeit, Koordination, Konzentration, Taktik] }
       - &alter { name: alter, label: Altersgruppe, type: select, default: [Kinder, Jugendliche, Erwachsene], options: { multiple: true, values: [Kinder, Jugendliche, Erwachsene] }, description: 'Standardmäßig sind alle ausgewählt – unpassende per × entfernen. Kinder ca. bis u11. Jugendliche ca. bis Anfang/Mitte u18.', required: true }
       - &niveau { name: niveau, label: Niveau, type: select, default: [Einsteiger, Fortgeschrittene], options: { multiple: true, values: [Einsteiger, Fortgeschrittene] }, description: 'Standardmäßig sind beide ausgewählt – unpassende per × entfernen.', required: true }
-      - &gruppengroesse { name: gruppengroesse, label: Gruppengröße, type: select, options: { multiple: true, values: [alleine, mit Partner, Kleingruppe, Großgruppe] }, required: true }
       - &dauer { name: dauer, label: Dauer, type: number, description: 'in Minuten' }
       - &material { name: material, label: Material, type: string, list: true }
       - &verwandteSpiele { name: verwandteSpiele, label: Passende Spiele, type: reference, options: { collection: spiele, multiple: true } }
@@ -118,6 +118,7 @@ content:
         type: select
         required: true
         options: { multiple: true, values: [Aufwärmen, Fallschule, Stand, Übergang Stand-Boden, Boden, Athletik, Prävention, Cool-Down] }
+      - *gruppengroesse
       # Für alle Übungen, Judo wie Athletik; dieselbe Liste wie bei den Spielen
       - *faehigkeiten
       # Nur für Judo-Übungen. Athletik-Übungen (Kniebeuge, Burpees, Dehnen …) lassen das Feld leer.
@@ -134,7 +135,6 @@ content:
         options: { multiple: true, values: [Beine, Rumpf, Oberkörper Zug, Oberkörper Druck, Ganzkörper, Griffkraft] }
       - *alter
       - *niveau
-      - *gruppengroesse
       - *dauer
       - *material
       - *verwandteTechniken

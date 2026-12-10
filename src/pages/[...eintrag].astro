@@ -23,7 +23,9 @@ const abschnitte = textFelder(e.collection)
   .map((f) => ({ name: f.name, label: f.label ?? f.name, html: marked.parse(d[f.name], { async: false }) }));
 
 // Oberer Block: die Einstellung aus der Übersicht (Altersgruppe, Niveau) und Planungsangaben, Reihenfolge wie in .pages.yml
-const PRAXIS_FELDER = new Set([...filterListe().filter((f) => !f.nurFuer).map((f) => f.key), 'gruppengroesse', 'dauer', 'material']);
+// Reihenfolge im Kasten: erst die Einstellung (Altersgruppe, Niveau), dann Gruppengröße, Dauer, Material – unabhängig von .pages.yml
+const PRAXIS_REIHENFOLGE = [...filterListe().filter((f) => !f.nurFuer).map((f) => f.key), 'gruppengroesse', 'dauer', 'material'];
+const PRAXIS_FELDER = new Set(PRAXIS_REIHENFOLGE);
 const alleSteckbriefFelder = steckbriefFelder(e.collection)
   .map((f) => ({
     name: f.name,
@@ -33,7 +35,9 @@ const alleSteckbriefFelder = steckbriefFelder(e.collection)
       : kurzWerte(f, alsListe(d[f.name])).join(', '),
   }))
   .filter((f) => f.wert);
-const praxisDaten = alleSteckbriefFelder.filter((f) => PRAXIS_FELDER.has(f.name));
+const praxisDaten = alleSteckbriefFelder
+  .filter((f) => PRAXIS_FELDER.has(f.name))
+  .sort((a, b) => PRAXIS_REIHENFOLGE.indexOf(a.name) - PRAXIS_REIHENFOLGE.indexOf(b.name));
 // Techniken: der deutsche Name steht unter dem Titel statt im Kasten
 const unterTitel = untertitelFelder(e.collection);
 const untertitel = d.kurz || unterTitel.flatMap((f) => alsListe(d[f.name])).join(' · ');
