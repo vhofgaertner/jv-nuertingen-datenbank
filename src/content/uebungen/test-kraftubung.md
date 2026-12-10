@@ -9,6 +9,8 @@ faehigkeiten:
   - Schnelligkeit
   - Beweglichkeit
   - Koordination
+  - Konzentration
+  - Taktik
 koerperbereich:
   - Beine
   - Rumpf
