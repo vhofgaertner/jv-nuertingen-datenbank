@@ -51,10 +51,12 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
     if (typ) p.set('typ', typ);
     for (const [k, v] of Object.entries(auswahl)) if (v.length) p.set(k, v.join('|'));
     history.replaceState(null, '', p.size ? `?${p}` : location.pathname);
+    sessionStorage.setItem('katalog', p.toString()); // für „Zurück zur Übersicht“ auf der Detailseite
     localStorage.setItem('einstellung', JSON.stringify(Object.fromEntries(allgemein.map((f) => [f.key, auswahl[f.key] ?? []]))));
   }, [q, typ, auswahl, bereit]);
 
   const index = useMemo(() => eintraege.map((e) => ({ e, text: norm(e.suchtext), titel: norm(e.titel) })), [eintraege]);
+  // Filtergruppen ohne Treffer (z. B. Judo-Übungsform, wenn nur Athletik gewählt ist) blendet die Seitenleiste von selbst aus
   const sichtbar = useMemo(() => filter.filter((f) => !f.nurFuer || f.nurFuer === typ), [filter, typ]);
   const hatFilter = sichtbar.some((f) => f.nurFuer); // Seitenleiste nur, wenn die Kategorie eigene Filter hat
 
@@ -159,6 +161,18 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
           <button type="button" className="filterknopf" aria-expanded={filterOffen} onClick={() => setFilterOffen((o) => !o)}>
             Filter {anzahlAktiv > 0 && <span className="anzahl">{anzahlAktiv}</span>} {filterOffen ? '▲' : '▼'}
           </button>
+          {/* Handy, Filter zugeklappt: gewählte Filter trotzdem zeigen, mit × zum Entfernen */}
+          {!filterOffen && anzahlAktiv > 0 && (
+            <div className="chips aktiv">
+              {sichtbar.filter((f) => f.nurFuer).flatMap((f) =>
+                (auswahl[f.key] ?? []).map((o) => (
+                  <button key={`${f.key}/${o}`} type="button" className="chip an" onClick={() => umschalten(f.key, o)} aria-label={`${f.label}: ${o} entfernen`}>
+                    {o} <span aria-hidden="true">×</span>
+                  </button>
+                )),
+              )}
+            </div>
+          )}
           <div className={`filterinhalt${filterOffen ? ' offen' : ''}`}>
             {sichtbar.filter((f) => f.nurFuer).map((f) => {
               const opts = optionenVon(f);
@@ -209,15 +223,21 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
             <ul className={`raster${ansicht === 'liste' ? ' liste' : ''}`}>
               {treffer.map((e) => (
                 <li key={`${e.typ}/${e.id}`}>
-                  <a className="karte" href={e.link}>
-                    <div className="vorschau">
-                      {e.vorschau ? <img src={e.vorschau} alt="" loading="lazy" width={480} height={320} /> : <div className="ohnebild">{e.titel[0]}</div>}
-                      <span className={`typ typ-${e.typ}`}>{e.typName}</span>
-                    </div>
+                  {/* Ohne Bild kein Platzhalter: die Karte zeigt dafür mehr Text und oben einen Streifen in der Farbe der Kategorie */}
+                  <a className={`karte${e.vorschau ? '' : ` ohne-bild karte-${e.typ}`}`} href={e.link}>
+                    {e.vorschau && (
+                      <div className="vorschau">
+                        <img src={e.vorschau} alt="" loading="lazy" width={480} height={320} />
+                        <span className={`typ typ-${e.typ}`}>{e.typName}</span>
+                      </div>
+                    )}
                     <div className="text">
                       <h3>
-                        {e.titel} <span className={`typ typ-${e.typ}`}>{e.typName}</span>
-                        {e.hatVideo && <span className="video-klein" title="Mit Video">▶</span>}
+                        <span>
+                          {e.titel}
+                          {e.hatVideo && <span className="video-klein" title="Mit Video">▶</span>}
+                        </span>
+                        <span className={`typ typ-${e.typ}`}>{e.typName}</span>
                       </h3>
                       {e.details.length > 0 && <p className="details">{e.details.join(' · ')}</p>}
                       <p className="kurz">{e.kurz}</p>

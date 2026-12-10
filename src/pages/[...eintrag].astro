@@ -5,7 +5,7 @@ import { Image } from 'astro:assets';
 import { marked } from 'marked';
 import Seite from '../layouts/Seite.astro';
 import {
-  alleEintraege, verwandte, steckbriefFelder, textFelder, filterListe, alsListe, kurzWerte, bild, pfad, eintragLink, typName, typLabel, youtubeEmbed, anriss, type Eintrag,
+  alleEintraege, verwandte, steckbriefFelder, textFelder, filterListe, alsListe, kurzWerte, bild, pfad, eintragLink, typName, typLabel, youtubeEmbed, anriss, untertitelFelder, type Eintrag,
 } from '../lib/daten';
 
 export async function getStaticPaths() {
@@ -33,18 +33,21 @@ const alleSteckbriefFelder = steckbriefFelder(e.collection)
   }))
   .filter((f) => f.wert);
 const praxisDaten = alleSteckbriefFelder.filter((f) => PRAXIS_FELDER.has(f.name));
-const einordnungDaten = alleSteckbriefFelder.filter((f) => !PRAXIS_FELDER.has(f.name));
+// Techniken: der deutsche Name steht unter dem Titel statt im Kasten
+const unterTitel = untertitelFelder(e.collection);
+const untertitel = d.kurz || unterTitel.flatMap((f) => alsListe(d[f.name])).join(' · ');
+const einordnungDaten = alleSteckbriefFelder.filter((f) => !PRAXIS_FELDER.has(f.name) && !unterTitel.some((u) => u.name === f.name));
 
 const passend = await verwandte(e);
 ---
 
 <Seite titel={d.titel} beschreibung={d.kurz || anriss(e.body) || undefined}>
   <article class="eintrag">
-    <p class="brotkrumen"><a href={pfad()}>Alle</a> › <a href={pfad(`?typ=${e.collection}`)}>{typLabel(e.collection)}</a></p>
+    <p class="brotkrumen"><a href={pfad()} data-typ="">Alle</a> › <a href={pfad(`?typ=${e.collection}`)} data-typ={e.collection}>{typLabel(e.collection)}</a></p>
     <span class={`typ typ-${e.collection}`}>{typName(e.collection)}</span>
     {d.entwurf && <span class="entwurf">Entwurf</span>}
     <h1>{d.titel}</h1>
-    {d.kurz && <p class="lead">{d.kurz}</p>}
+    {untertitel && <p class="lead">{untertitel}</p>}
 
     <div class="spalten">
       <div>
@@ -115,6 +118,19 @@ const passend = await verwandte(e);
 </Seite>
 
 <script>
+  // Zurück zur Übersicht mit denselben Filtern: Die Übersicht merkt sich ihre Adresse (sessionStorage, nur für diesen Tab).
+  // Passt die gemerkte Kategorie zum Link, führt er genau dorthin. Kommt man direkt von dort, geht es per „Zurück“,
+  // damit auch die Scrollposition erhalten bleibt.
+  const gemerkt = sessionStorage.getItem('katalog');
+  if (gemerkt !== null)
+    document.querySelectorAll<HTMLAnchorElement>('.brotkrumen a[data-typ]').forEach((a) => {
+      if ((new URLSearchParams(gemerkt).get('typ') ?? '') !== a.dataset.typ) return;
+      a.href = a.href.split('?')[0] + (gemerkt ? `?${gemerkt}` : '');
+      a.addEventListener('click', (ev) => {
+        if (document.referrer === a.href) { ev.preventDefault(); history.back(); }
+      });
+    });
+
   // Zwei-Klick-Lösung: YouTube wird erst geladen, wenn man auf Abspielen klickt
   document.querySelectorAll<HTMLElement>('.video-rahmen').forEach((rahmen) =>
     rahmen.querySelector('button')!.addEventListener('click', () => {

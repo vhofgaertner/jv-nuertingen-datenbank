@@ -16,6 +16,9 @@ const SONDERFELDER = new Set(['titel', 'kurz', 'bild', 'videos', 'entwurf', 'bod
 export const steckbriefFelder = (typ: string) =>
   felderVon(typ).filter((f) => !SONDERFELDER.has(f.name) && f.type !== 'reference' && f.type !== 'rich-text');
 /** Zusätzliche Textfelder (rich-text außer body), z. B. Variationsmöglichkeiten: eigener Abschnitt unter der Beschreibung */
+/** Kategorien ohne Kurzbeschreibung (Techniken) zeigen an ihrer Stelle die kurzen Textfelder, z. B. den deutschen Namen */
+export const untertitelFelder = (typ: string) =>
+  felderVon(typ).some((f) => f.name === 'kurz') ? [] : steckbriefFelder(typ).filter((f) => f.type === 'string' && !f.list);
 export const textFelder = (typ: string) => felderVon(typ).filter((f) => f.type === 'rich-text' && f.name !== 'body');
 
 /** Link relativ zur Basis-Adresse (nötig für GitHub Pages) */
@@ -101,6 +104,10 @@ export interface Filter {
   nurFuer?: string; // nur sichtbar, wenn diese Kategorie gewählt ist
 }
 
+/** Angaben in der unteren Zeile der Karte, in dieser Reihenfolge, soweit die Kategorie das Feld hat */
+const KARTEN_INFO = ['gruppe', 'untergruppe', 'dauer', 'gruppengroesse', 'material'];
+const MAX_MATERIAL = 2; // weitere als „+3“
+
 const istFilter = (f: Feld) => f.type === 'select';
 
 /** Auswahllisten werden Filter. Was in allen Kategorien vorkommt (z. B. Altersgruppe, Niveau),
@@ -142,10 +149,15 @@ export async function fuerKatalog(e: Eintrag): Promise<KatalogEintrag> {
   const werte: Record<string, string[]> = {};
   for (const f of felder.filter(istFilter)) werte[f.name] = alsListe(d[f.name]);
 
-  const allgemein = filterListe().filter((f) => !f.nurFuer).map((f) => f.key);
-  const details = steckbriefFelder(e.collection).filter((f) => f.type === 'string' && !f.list).flatMap((f) => alsListe(d[f.name]));
-  // Kategorien ohne Kurzbeschreibung (Techniken) zeigen an ihrer Stelle die kurzen Textfelder (deutscher Name), sonst nichts.
   const hatKurz = felder.some((f) => f.name === 'kurz');
+  const details = steckbriefFelder(e.collection).filter((f) => f.type === 'string' && !f.list).flatMap((f) => alsListe(d[f.name]));
+  const info = KARTEN_INFO.filter((n) => felder.some((f) => f.name === n)).flatMap((n) => {
+    const w = alsListe(d[n]);
+    if (!w.length) return [];
+    if (n === 'dauer') return [`${w[0]} Min.`];
+    if (n === 'material' && w.length > MAX_MATERIAL) return [`${w.slice(0, MAX_MATERIAL).join(', ')} +${w.length - MAX_MATERIAL}`];
+    return [w.join(', ')];
+  });
   return {
     id: e.id,
     typ: e.collection,
@@ -157,7 +169,7 @@ export async function fuerKatalog(e: Eintrag): Promise<KatalogEintrag> {
     hatVideo: d.videos.length > 0,
     werte,
     details: hatKurz ? details : [],
-    meta: allgemein.flatMap((k) => kurzWerte(felder.find((f) => f.name === k), werte[k] ?? [])),
+    meta: info,
     suchtext: [d.titel, d.kurz ?? '', ...Object.values(werte).flat(), ...steckbriefFelder(e.collection).flatMap((f) => alsListe(d[f.name])), klartext(e.body), ...textFelder(e.collection).map((f) => klartext(d[f.name] ?? ''))].join(' '),
   };
 }
