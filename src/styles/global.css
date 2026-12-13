@@ -107,7 +107,6 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .liste .karte .text { flex-direction: row; align-items: center; gap: 0.9rem; padding: 0.5rem 0.85rem; min-width: 0; white-space: nowrap; }
 .liste .karte h3 { display: flex; align-items: center; gap: 0.5rem; flex: none; font-size: 0.95rem; }
 .liste .karte h3 .typ { display: inline-block; order: -1; min-width: 4.2rem; text-align: center; }
-.liste .video-klein { margin-left: 0; }
 .liste .details, .liste .kurz, .liste .meta { display: none; }
 
 @media (max-width: 800px) {

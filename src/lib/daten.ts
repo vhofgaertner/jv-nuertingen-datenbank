@@ -174,7 +174,7 @@ export async function fuerKatalog(e: Eintrag): Promise<KatalogEintrag> {
     id: e.id,
     typ: e.collection,
     typName: typName(e.collection),
-    titel: d.titel,
+    titel: d.titel.trim(),
     kurz: hatKurz ? d.kurz || anriss(e.body) : details.join(' · '),
     link: eintragLink(e),
     vorschau,
