@@ -2,9 +2,9 @@
 titel: neuer Test für Quelle
 kurz: Spiel von Dokume
 spielform:
-  - Kampfspiel
+  - Kämpfen
 gruppengroesse:
-  - mit Partner
+  - zu zweit
 alter:
   - Kinder
   - Jugendliche
