@@ -26,7 +26,7 @@ niveau:
   - Einsteiger
   - Fortgeschrittene
 gruppengroesse:
-  - mit Partner
+  - zu zweit
 entwurf: false
 faehigkeiten: []
 koerperbereich: []

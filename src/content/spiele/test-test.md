@@ -6,13 +6,13 @@ bild: ../../assets/bilder/logo.png
 videos:
   - url: https://www.youtube.com/watch?v=Ff6TVcylRQo
 spielform:
-  - Fangspiel
-  - Kampfspiel
-  - Ballspiel
+  - Fangen
+  - Kämpfen
+  - Ball
   - Kooperation
   - Entspannung
   - Staffel
-  - Reaktionsspiele
+  - Reaktion
   - Bewegungsgeschichte
   - Sonstiges
 faehigkeiten:
@@ -32,7 +32,7 @@ niveau:
   - Fortgeschrittene
 gruppengroesse:
   - alleine
-  - mit Partner
+  - zu zweit
   - Kleingruppe
   - Großgruppe
 dauer: 5

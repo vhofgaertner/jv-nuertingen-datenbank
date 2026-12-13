@@ -21,7 +21,7 @@ niveau:
   - Einsteiger
   - Fortgeschrittene
 gruppengroesse:
-  - mit Partner
+  - zu zweit
 dauer: 10
 material:
   - Gürtel

@@ -29,7 +29,7 @@ niveau:
   - Fortgeschrittene
 gruppengroesse:
   - alleine
-  - mit Partner
+  - zu zweit
   - Kleingruppe
   - Großgruppe
 dauer: 10

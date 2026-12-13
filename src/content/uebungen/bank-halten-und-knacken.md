@@ -11,7 +11,7 @@ niveau:
   - Fortgeschrittene
 dauer: 15
 gruppengroesse:
-  - mit Partner
+  - zu zweit
 material:
   - Timer
 bereich:

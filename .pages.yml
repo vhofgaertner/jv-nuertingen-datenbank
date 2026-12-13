@@ -11,6 +11,10 @@
 #  Felder, die in mehreren Kategorien vorkommen, sind einmal mit &name
 #  definiert und werden mit *name wiederverwendet.
 #
+#  Reihenfolge im Formular: erst die kurzen Angaben (Titel, Auswahllisten),
+#  dann die langen Textfelder, Bilder und Videos, zuletzt Verweise und Autor.
+#  So muss niemand an der Beschreibung vorbeiscrollen, um die Pflichtfelder zu finden.
+#
 #  Einordnungsregel:
 #  - Technik  = die Grundform einer benannten Technik (O-goshi, Mae-ukemi, Kesa-gatame, ...)
 #  - Übung    = alles, womit man etwas trainiert (Vorübungen, Liegestützen)
@@ -24,6 +28,16 @@ media:
   output: ../../assets/bilder
   categories: [image]
   rename: safe
+  maxsize: 1MB
+
+# Verständliche Texte in der Änderungshistorie auf GitHub
+settings:
+  commit:
+    templates:
+      create: 'Neu: {path} (via Pages CMS)'
+      update: 'Geändert: {path} (via Pages CMS)'
+      delete: 'Gelöscht: {path} (via Pages CMS)'
+      rename: 'Umbenannt: {oldPath} → {newPath} (via Pages CMS)'
 
 content:
   # ───────────────────────────── Spiele ─────────────────────────────
@@ -32,28 +46,17 @@ content:
     type: collection
     path: src/content/spiele
     filename: '{primary}.md'
+    create: { label: Neues Spiel }
     view: { primary: titel, fields: [titel, spielform], sort: [titel] } # Tabellenansicht im Pages CMS: eine Zeile pro Markdown-Datei
     fields:
       - &titel { name: titel, label: Titel, type: string, required: true }
       - &kurz { name: kurz, label: Kurzbeschreibung, type: text, description: 'Optional. 1–2 Sätze für die Karte in der Übersicht. Leer lassen: Dann steht dort der Anfang der Beschreibung.' }
-      - &bild { name: bild, label: Titelbild, type: image, description: 'Erscheint oben auf der Detailseite und als Vorschaubild in der Übersicht. Weitere Bilder fügst du direkt in die Beschreibung ein. Bitte Bilder vor dem Hochladen verkleinern (max. 1MB, besser 500KB).' }
-      - &body { name: body, label: Beschreibung, type: rich-text, options: { media: true }, description: 'Überschriften als "Überschrift 2", Unterpunkte darin als "Überschrift 3". "Überschrift 4" nur, wenn man innerhalb davon noch eine Ebene brauchst (sie ist gleich groß wie der Text). "Überschrift 1" nicht verwenden, das ist der Seitentitel.' }
-      # Weitere Textfelder (type: rich-text) erscheinen auf der Detailseite unter der Beschreibung, mit ihrem label als Überschrift.
-      - &variationen { name: variationen, label: Variationsmöglichkeiten, type: rich-text, options: { media: false }, description: 'Abwandlungen, leichtere oder schwerere Varianten. Die Überschrift setzt die Website automatisch. In diesem Feld nur "Überschrift 3" und "Überschrift 4" verwenden.' }
-      - &videos
-        name: videos
-        label: Videos
-        type: object
-        list: true
-        fields:
-          - { name: url, label: Link, type: string, required: true }
-          - { name: titel, label: Titel, type: string }
       - name: spielform
         label: Spielform
         type: select
         required: true
-        options: { multiple: true, values: [Fangspiel, Kampfspiel, Ballspiel, Staffel, Kooperation, Entspannung, Reaktionsspiele, Bewegungsgeschichte, Sonstiges] }
-      - &gruppengroesse { name: gruppengroesse, label: Gruppengröße, type: select, options: { multiple: true, values: [alleine, mit Partner, Kleingruppe, Großgruppe] }, required: true }
+        options: { multiple: true, values: [Fangen, Kämpfen, Ball, Staffel, Kooperation, Entspannung, Reaktion, Bewegungsgeschichte, Sonstiges] }
+      - &gruppengroesse { name: gruppengroesse, label: Gruppengröße, type: select, options: { multiple: true, values: [alleine, zu zweit, Kleingruppe, Großgruppe] }, required: true }
       - &faehigkeiten
         name: faehigkeiten
         label: Fähigkeiten
@@ -64,6 +67,25 @@ content:
       - &niveau { name: niveau, label: Niveau, type: select, default: [Einsteiger, Fortgeschrittene], options: { multiple: true, values: [Einsteiger, Fortgeschrittene] }, description: 'Standardmäßig sind beide ausgewählt – unpassende per × entfernen.', required: true }
       - &dauer { name: dauer, label: Dauer, type: number, description: 'in Minuten' }
       - &material { name: material, label: Material, type: string, list: true }
+      - &bild { name: bild, label: Titelbild, type: image, description: 'Erscheint oben auf der Detailseite und als Vorschaubild in der Übersicht. Weitere Bilder fügst du direkt in die Beschreibung ein. Bitte Bilder vor dem Hochladen verkleinern (max. 1MB, besser 500KB).' }
+      # Die Beschreibung startet mit vorgegebenen Überschriften (default, je Kategorie verschieden).
+      # Bleibt eine davon leer, blendet die Website sie aus (siehe astro.config.mjs).
+      - name: body
+        label: Beschreibung
+        type: rich-text
+        options: { media: true }
+        default: "## Ablauf\n\n## Regeln\n\n## Hinweise\n"
+        description: &bodyHinweis 'Überschriften als "Überschrift 2", Unterpunkte darin als "Überschrift 3". "Überschrift 4" nur, wenn man innerhalb davon noch eine Ebene brauchst (sie ist gleich groß wie der Text). "Überschrift 1" nicht verwenden, das ist der Seitentitel.'
+      # Weitere Textfelder (type: rich-text) erscheinen auf der Detailseite unter der Beschreibung, mit ihrem label als Überschrift.
+      - &variationen { name: variationen, label: Variationsmöglichkeiten, type: rich-text, options: { media: false }, description: 'Abwandlungen, leichtere oder schwerere Varianten. Die Überschrift setzt die Website automatisch. In diesem Feld nur "Überschrift 3" und "Überschrift 4" verwenden.' }
+      - &videos
+        name: videos
+        label: Videos
+        type: object
+        list: true
+        fields:
+          - { name: url, label: Link, type: string, required: true }
+          - { name: titel, label: Titel, type: string }
       - &verwandteSpiele { name: verwandteSpiele, label: Passende Spiele, type: reference, options: { collection: spiele, multiple: true } }
       - &verwandteTechniken { name: verwandteTechniken, label: Passende Techniken, type: reference, options: { collection: techniken, multiple: true } }
       - &verwandteUebungen { name: verwandteUebungen, label: Passende Übungen, type: reference, options: { collection: uebungen, multiple: true } }
@@ -77,14 +99,11 @@ content:
     type: collection
     path: src/content/techniken
     filename: '{primary}.md'
+    create: { label: Neue Technik }
     view: { primary: titel, fields: [titel, gruppe, untergruppe], sort: [titel] }
     fields:
       - *titel
       - { name: deutsch, label: Deutscher Name, type: string }
-      - *bild
-      - *body
-      - *variationen
-      - *videos
       - name: gruppe
         label: Technikgruppe
         type: select
@@ -96,6 +115,15 @@ content:
         options: { values: [Te-waza, Koshi-waza, Ashi-waza, Ma-sutemi-waza, Yoko-sutemi-waza, Osaekomi-waza, Shime-waza, Kansetsu-waza] }
       - *alter
       - *niveau
+      - *bild
+      - name: body
+        label: Beschreibung
+        type: rich-text
+        options: { media: true }
+        default: "## Ausführung\n\n## Häufige Fehler\n\n## Tipps\n"
+        description: *bodyHinweis
+      - *variationen
+      - *videos
       - *verwandteTechniken
       - *verwandteSpiele
       - *verwandteUebungen
@@ -109,14 +137,11 @@ content:
     type: collection
     path: src/content/uebungen
     filename: '{primary}.md'
+    create: { label: Neue Übung }
     view: { primary: titel, fields: [titel, bereich], sort: [titel] }
     fields:
       - *titel
       - *kurz
-      - *bild
-      - *body
-      - *variationen
-      - *videos
       # WO / WAS wird trainiert
       - name: bereich
         label: Bereich
@@ -142,6 +167,15 @@ content:
       - *niveau
       - *dauer
       - *material
+      - *bild
+      - name: body
+        label: Beschreibung
+        type: rich-text
+        options: { media: true }
+        default: "## Ablauf\n\n## Worauf achten\n"
+        description: *bodyHinweis
+      - *variationen
+      - *videos
       - *verwandteTechniken
       - *verwandteSpiele
       - *verwandteUebungen

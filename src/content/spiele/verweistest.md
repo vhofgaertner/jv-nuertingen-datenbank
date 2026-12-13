@@ -2,7 +2,7 @@
 titel: Verweistest
 autor: Valentin Hofgärtner
 spielform:
-  - Fangspiel
+  - Fangen
 gruppengroesse:
   - alleine
 alter:
