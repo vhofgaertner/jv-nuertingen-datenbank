@@ -1,7 +1,7 @@
 ---
 /** Grundgerüst jeder Seite: Kopfzeile, Inhalt, Gestaltung */
 import '../styles/global.css';
-import { pfad } from '../lib/daten';
+import { pfad, PAGES_CMS } from '../lib/daten';
 import logoBild from '../assets/bilder/logo.png';
 import { Image } from 'astro:assets';
 
@@ -28,5 +28,8 @@ const { titel, beschreibung = 'Spiele, Techniken und Übungen für das Judotrain
       </a>
     </header>
     <main><slot /></main>
+    <footer class="fuss">
+      <a href={PAGES_CMS} target="_blank" rel="noopener">Einträge bearbeiten (Pages CMS)</a>
+    </footer>
   </body>
 </html>

@@ -22,6 +22,10 @@ a { color: inherit; }
 img { max-width: 100%; height: auto; display: block; }
 button { font: inherit; color: inherit; cursor: pointer; }
 main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
+/* Fußzeile: unauffälliger Link für Trainer zum Bearbeiten */
+.fuss { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 1.5rem; border-top: 1px solid var(--linie); font-size: 0.8rem; color: var(--leise); }
+.fuss a { color: inherit; }
+@media print { .fuss { display: none; } }
 
 /* Kopfzeile im Vereins-Look: schwarz mit rotem Streifen, Logo und weißer Schrift */
 .kopf { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.5rem 1rem; background: var(--kopf); color: #fff; border-bottom: 3px solid var(--akzent); }

@@ -27,6 +27,10 @@ export function pfad(p = ''): string {
 }
 export const eintragLink = (e: { collection: string; id: string }) => pfad(`${e.collection}/${e.id}/`);
 
+// ---------- Pages CMS ----------
+/** Bearbeitungsoberfläche dieses Repositorys in Pages CMS (Anmeldung mit GitHub nötig) */
+export const PAGES_CMS = 'https://app.pagescms.org/github/vhofgaertner/jv-nuertingen-datenbank/main';
+
 // ---------- Titelbild: "../../assets/bilder/x.jpg" (so speichert es Pages CMS) → Datei in src/assets/bilder ----------
 // Es zählt nur der Dateiname, ältere Angaben wie "/bilder/x.jpg" funktionieren also weiter.
 const BILDER = import.meta.glob<{ default: ImageMetadata }>('/src/assets/bilder/*', { eager: true });
