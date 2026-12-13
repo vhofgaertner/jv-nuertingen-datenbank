@@ -163,7 +163,9 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .verwandt ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.4rem; }
 .verwandt a { display: flex; gap: 0.5rem; align-items: center; text-decoration: none; padding: 0.5rem 0.7rem; background: var(--flaeche); border: 1px solid var(--linie); border-radius: 8px; }
 .verwandt a:hover { border-color: var(--leise); }
-.autor { margin: 0; font-size: 0.85rem; color: var(--leise); }
+.autor { font-size: 0.85rem; color: var(--leise); }
+.autor p { margin: 0 0 0.2rem; }
+.autor a { color: inherit; }
 
 /* Video: wird erst nach Klick von YouTube geladen */
 .video-block { margin: 0 0 1.2rem; }

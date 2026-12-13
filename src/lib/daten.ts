@@ -12,7 +12,7 @@ export const typLabel = (typ: string) => SAMMLUNGEN.find((s) => s.name === typ)?
 export const felderVon = (typ: string) => SAMMLUNGEN.find((s) => s.name === typ)!.fields;
 
 /** Felder mit eigener Darstellung, die nicht im Steckbrief auftauchen (dazu alle Textfelder, siehe textFelder) */
-const SONDERFELDER = new Set(['titel', 'kurz', 'bild', 'videos', 'entwurf', 'body', 'autor']);
+const SONDERFELDER = new Set(['titel', 'kurz', 'bild', 'videos', 'entwurf', 'body', 'autor', 'quelle']);
 export const steckbriefFelder = (typ: string) =>
   felderVon(typ).filter((f) => !SONDERFELDER.has(f.name) && f.type !== 'reference' && f.type !== 'rich-text');
 /** Zusätzliche Textfelder (rich-text außer body), z. B. Variationsmöglichkeiten: eigener Abschnitt unter der Beschreibung */

@@ -134,7 +134,14 @@ const qr = await QRCode.toString(adresse, { type: 'svg', margin: 0, errorCorrect
           )
         }
 
-        {d.autor && <p class="autor">Eingetragen von {d.autor}</p>}
+        {(d.autor || d.quelle) && (
+          <div class="autor">
+            {d.autor && <p>Eingetragen von {d.autor}</p>}
+            {d.quelle && (
+              <p>Quelle: {/^https?:\/\//.test(d.quelle) ? <a href={d.quelle} target="_blank" rel="noopener">{new URL(d.quelle).hostname.replace(/^www\./, '')} ↗</a> : d.quelle}</p>
+            )}
+          </div>
+        )}
       </aside>
     </div>
   </article>
