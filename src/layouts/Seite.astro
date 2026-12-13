@@ -3,6 +3,7 @@
 import '../styles/global.css';
 import { pfad } from '../lib/daten';
 import logoBild from '../assets/bilder/logo.png';
+import { Image } from 'astro:assets';
 
 interface Props { titel?: string; beschreibung?: string }
 const NAME = 'Judoverein Nürtingen Datenbank';
@@ -21,8 +22,9 @@ const { titel, beschreibung = 'Spiele, Techniken und Übungen für das Judotrain
   <body>
     <header class="kopf">
       <a class="logo" href={pfad()}>
-        <img src={logoBild.src} alt="" width="32" height="32" />
-        {NAME}
+        {/* Das Logo-Original ist 1024 px groß: verkleinert ausliefern (doppelte Größe für scharfe Handy-Bildschirme) */}
+        <Image src={logoBild} alt="" width={88} height={88} format="webp" loading="eager" />
+        <span>Judoverein Nürtingen<small>Datenbank · Spiele, Techniken, Übungen</small></span>
       </a>
     </header>
     <main><slot /></main>

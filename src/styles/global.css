@@ -1,13 +1,16 @@
 :root {
   --bg: #f6f5f2; --flaeche: #fff; --text: #1d1f24; --leise: #5f6470; --linie: #e2e0da;
-  --akzent: #b3261e; --spiele: #2f6f4f; --techniken: #1f3a68; --uebungen: #8a4b12;
+  /* Vereinsfarben aus dem Logo: Schwarz, Rot (#dc0910), Weiß. Die Kategorie-Farben sind gedämpft, damit sie neben Rot nicht konkurrieren. */
+  --akzent: #dc0910; --akzent-text: #dc0910; --kopf: #111;
+  --spiele: #2f6f4f; --techniken: #1f3a68; --uebungen: #7a5a10;
   --radius: 12px; --schatten: 0 1px 2px rgb(0 0 0 / 0.06), 0 2px 8px rgb(0 0 0 / 0.04);
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #15171b; --flaeche: #1e2127; --text: #e9e9ec; --leise: #a0a4ad; --linie: #2e323a;
-    --akzent: #ef6b5f; --spiele: #4fae80; --techniken: #6f9be0; --uebungen: #e0995a;
+    --akzent: #e0262c; --akzent-text: #ff8085; --kopf: #000;
+    --spiele: #4fae80; --techniken: #6f9be0; --uebungen: #d9b44a;
   }
   .typ { color: #111 !important; }
 }
@@ -20,10 +23,11 @@ img { max-width: 100%; height: auto; display: block; }
 button { font: inherit; color: inherit; cursor: pointer; }
 main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 
-/* Kopfzeile */
-.kopf { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.6rem 1rem; background: var(--flaeche); border-bottom: 1px solid var(--linie); }
-.logo { display: flex; align-items: center; gap: 0.5rem; font-weight: 700; font-size: 1.1rem; text-decoration: none; }
-.logo span { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--akzent); color: #fff; font-size: 1rem; }
+/* Kopfzeile im Vereins-Look: schwarz mit rotem Streifen, Logo und weißer Schrift */
+.kopf { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.5rem 1rem; background: var(--kopf); color: #fff; border-bottom: 3px solid var(--akzent); }
+.logo { display: flex; align-items: center; gap: 0.7rem; font-weight: 700; font-size: 1.15rem; letter-spacing: 0.01em; text-decoration: none; }
+.logo img { width: 44px; height: 44px; }
+.logo small { display: block; font-weight: 400; font-size: 0.78rem; letter-spacing: 0.04em; color: rgb(255 255 255 / 0.7); }
 
 
 /* Etiketten, Chips, Knöpfe */
@@ -63,7 +67,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .leer { padding: 2rem; text-align: center; color: var(--leise); }
 .raster { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
 .karte { display: flex; flex-direction: column; height: 100%; text-decoration: none; background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--radius); overflow: hidden; box-shadow: var(--schatten); transition: transform 0.12s, box-shadow 0.12s; }
-.karte:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgb(0 0 0 / 0.1); }
+.karte:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgb(0 0 0 / 0.1); border-color: var(--akzent); }
 .vorschau { position: relative; aspect-ratio: 3 / 2; overflow: hidden; background: var(--linie); }
 .vorschau img { width: 100%; height: 100%; object-fit: cover; }
 /* Karte ohne Bild: kein Platzhalter, stattdessen farbiger Streifen oben, Etikett vor dem Titel und mehr Zeilen Text */
@@ -94,7 +98,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .raster.liste { grid-template-columns: 1fr; gap: 0; background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--radius); overflow: hidden; box-shadow: var(--schatten); }
 .liste li + li { border-top: 1px solid var(--linie); }
 .liste .karte { border: 0; border-radius: 0; box-shadow: none; background: none; }
-.liste .karte:hover { transform: none; box-shadow: none; background: var(--bg); }
+.liste .karte:hover { transform: none; box-shadow: none; background: var(--bg); border-color: transparent; }
 .liste .vorschau { display: none; }
 .liste .karte .text { flex-direction: row; align-items: center; gap: 0.9rem; padding: 0.5rem 0.85rem; min-width: 0; white-space: nowrap; }
 .liste .karte h3 { display: flex; align-items: center; gap: 0.5rem; flex: none; font-size: 0.95rem; }
@@ -144,6 +148,8 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .prosa :is(h4, h5, h6) { font-size: 1rem; margin: 1.2rem 0 0.3rem; }
 .prosa img { max-width: min(100%, 480px); max-height: min(360px, 50vh); width: auto; height: auto; border-radius: 8px; margin: 1rem 0; } /* Bilder aus der Beschreibung */
 .prosa > :first-child { margin-top: 0; }
+.prosa a { color: var(--akzent-text); }
+.prosa :is(h1, h2) { padding-left: 0.6rem; border-left: 3px solid var(--akzent); } /* roter Strich wie die Kopfzeile */
 .abschnitt { margin-top: 1.8rem; } /* z. B. Variationsmöglichkeiten unter der Beschreibung */
 .prosa + .video-block, .prosa + p { margin-top: 1.5rem; }
 .seite { display: flex; flex-direction: column; gap: 1.2rem; position: sticky; top: 4.5rem; }
@@ -162,7 +168,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .verwandt h2 { font-size: 1rem; margin: 0 0 0.5rem; }
 .verwandt ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.4rem; }
 .verwandt a { display: flex; gap: 0.5rem; align-items: center; text-decoration: none; padding: 0.5rem 0.7rem; background: var(--flaeche); border: 1px solid var(--linie); border-radius: 8px; }
-.verwandt a:hover { border-color: var(--leise); }
+.verwandt a:hover { border-color: var(--akzent); }
 .autor { font-size: 0.85rem; color: var(--leise); }
 .autor p { margin: 0 0 0.2rem; }
 .autor a { color: inherit; }
