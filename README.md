@@ -13,19 +13,20 @@ src/                             die Seite selbst
     spiele/  techniken/  uebungen/
   assets/bilder/                 alle Bilder
   pages/                         index = Übersicht, [...eintrag] = Detailseite
-  layouts/Seite.astro            Grundgerüst jeder Seite (Kopfzeile)
+  layouts/Seite.astro            Grundgerüst jeder Seite (Kopfzeile, Fußzeile mit Link zu Pages CMS)
   components/Katalog.tsx         Suche und Filter (läuft im Browser, react-Komponente)
-  lib/daten.ts                   lädt Einträge, Filter, Vorschaubilder, Videos
-  styles/global.css              Gestaltung (Farben, Abstände, Karten)
+  lib/daten.ts                   lädt Einträge, Filter, Vorschaubilder, Videos; Adresse von Pages CMS
+  styles/global.css              Gestaltung (Vereinsfarben Schwarz/Rot, Abstände, Karten)
   content.config.ts              liest .pages.yml und prüft die Einträge
 ```
 
 Jede Auswahlliste (`type: select`) in `.pages.yml` wird automatisch zu einem Filter.
 Alle übrigen Felder erscheinen im Steckbrief der Detailseite. Wer eine neue Option oder ein neues Feld braucht, ändert nur `.pages.yml`.
+Wird eine Option umbenannt oder gelöscht, muss sie auch in den bestehenden Einträgen geändert werden, sonst bricht der Build ab.
 
 ## Einträge bearbeiten oder hinzufügen
 
-**Im Browser (Pages CMS):** Auf [app.pagescms.org](https://app.pagescms.org) mit GitHub anmelden und das Repository auswählen. Dort gibt es Formulare für alle drei Kategorien und eine Bildverwaltung.
+**Im Browser (Pages CMS):** Über den Link „Einträge bearbeiten (Pages CMS)“ unten auf jeder Seite der Datenbank (oder auf [app.pagescms.org](https://app.pagescms.org)) mit GitHub anmelden. Dort gibt es Formulare für alle drei Kategorien und eine Bildverwaltung. Bilder dürfen höchstens 1 MB groß sein.
 Jede Änderung wird als Commit gespeichert, und die Seite ist etwa eine Minute später aktualisiert.
 
 **Von Hand:** Eine `.md`-Datei anlegen (z. B. `src/content/techniken/o-soto-gari.md`).
@@ -62,4 +63,4 @@ Die Datenbank ist unter `https://vhofgaertner.github.io/jv-nuertingen-datenbank/
 
 - YouTube-Videos werden erst nach einem Klick geladen (über youtube-nocookie.com).
 - Repository und Seite sind öffentlich. Fotos von Mitgliedern, vor allem von Kindern, nur mit Einverständnis verwenden.
-- Große Handyfotos vor dem Hochladen verkleinern (etwa 1600 px reichen), damit das Repository klein bleibt. Die Website erzeugt ohnehin eigene, optimierte Versionen.
+- Große Handyfotos vor dem Hochladen verkleinern (etwa 1600 px reichen), damit das Repository klein bleibt. Pages CMS lehnt Bilder über 1 MB ab. Die Website erzeugt ohnehin eigene, optimierte Versionen.
