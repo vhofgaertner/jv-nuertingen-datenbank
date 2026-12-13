@@ -1,5 +1,6 @@
 ---
 titel: O-soto-gari
+autor: Valentin Hofgärtner
 deutsch: Große Außensichel
 videos:
   - url: https://www.youtube.com/watch?v=c-A_nP7mKAc

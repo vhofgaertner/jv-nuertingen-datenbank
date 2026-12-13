@@ -1,5 +1,6 @@
 ---
 titel: "Test test "
+autor: Valentin Hofgärtner
 kurz: hallooooo
 bild: ../../assets/bilder/logo.png
 videos:

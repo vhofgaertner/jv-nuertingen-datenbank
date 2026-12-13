@@ -1,5 +1,6 @@
 ---
 titel: Bank halten und knacken
+autor: Valentin Hofgärtner
 kurz: Strukturierte Bodenübung zum Übergang aus der Bankposition in einen Haltegriff.
 bild: ../../assets/bilder/bank-uebung.jpg
 videos: []

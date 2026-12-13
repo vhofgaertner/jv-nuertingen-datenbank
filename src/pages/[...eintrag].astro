@@ -133,6 +133,8 @@ const qr = await QRCode.toString(adresse, { type: 'svg', margin: 0, errorCorrect
             </section>
           )
         }
+
+        {d.autor && <p class="autor">Eingetragen von {d.autor}</p>}
       </aside>
     </div>
   </article>

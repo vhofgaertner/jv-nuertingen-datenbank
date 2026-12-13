@@ -1,5 +1,6 @@
 ---
 titel: test übung judo
+autor: Valentin Hofgärtner
 kurz: judo
 bild: ../../assets/bilder/bank-uebung.jpg
 bereich:

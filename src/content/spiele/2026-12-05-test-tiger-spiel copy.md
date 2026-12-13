@@ -1,5 +1,6 @@
 ---
 titel: test tiger spiel
+autor: Valentin Hofgärtner
 bild: ../../assets/bilder/tiger1.jpeg
 videos:
   - url: https://www.youtube.com/watch?v=-o16Y4QpGu8

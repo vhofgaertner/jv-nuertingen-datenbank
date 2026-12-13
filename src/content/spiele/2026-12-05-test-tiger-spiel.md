@@ -1,5 +1,6 @@
 ---
 titel: test tiger spiel
+autor: Valentin Hofgärtner
 kurz: blub
 bild: ../../assets/bilder/tiger1.jpeg
 videos:

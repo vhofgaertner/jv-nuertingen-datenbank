@@ -1,5 +1,6 @@
 ---
 titel: Test kraftübung
+autor: Valentin Hofgärtner
 kurz: kraft
 bereich:
   - Athletik

@@ -1,5 +1,6 @@
 ---
 titel: Verweistest
+autor: Valentin Hofgärtner
 spielform:
   - Fangspiel
 gruppengroesse:

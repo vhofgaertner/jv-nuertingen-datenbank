@@ -1,5 +1,6 @@
 ---
 titel: O-soto-gari
+autor: Valentin Hofgärtner
 videos:
   - url: https://www.youtube.com/watch?v=c-A_nP7mKAc
     titel: Kodokan O-soto-gari Demonstration

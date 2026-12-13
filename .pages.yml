@@ -4,6 +4,7 @@
 #  - Pages CMS (app.pagescms.org) baut daraus die Eingabeformulare.
 #  - Die Website liest dieselbe Datei: Jede Auswahlliste (type: select) wird
 #    automatisch zu einem Filter, alle übrigen Felder erscheinen im Steckbrief.
+#    Ausnahme: Autor (kein Filter, steht klein unter „Passt dazu“).
 #  - Einträge, die nicht zu diesen Feldern passen, lassen den Build mit einer
 #    Fehlermeldung scheitern. So gehen keine Tippfehler online.
 #
@@ -66,6 +67,7 @@ content:
       - &verwandteSpiele { name: verwandteSpiele, label: Passende Spiele, type: reference, options: { collection: spiele, multiple: true } }
       - &verwandteTechniken { name: verwandteTechniken, label: Passende Techniken, type: reference, options: { collection: techniken, multiple: true } }
       - &verwandteUebungen { name: verwandteUebungen, label: Passende Übungen, type: reference, options: { collection: uebungen, multiple: true } }
+      - &autor { name: autor, label: Autor, type: select, required: true, options: { values: [Valentin Hofgärtner] }, description: 'Wer hat den Eintrag erstellt? Fehlt dein Name, melde dich bei Valentin.' }
       - &entwurf { name: entwurf, label: Entwurf (nicht veröffentlichen), type: boolean }
 
   # ──────────────────────────── Techniken ───────────────────────────
@@ -96,6 +98,7 @@ content:
       - *verwandteTechniken
       - *verwandteSpiele
       - *verwandteUebungen
+      - *autor
       - *entwurf
 
   # ───────────────────────────── Übungen ────────────────────────────
@@ -140,4 +143,5 @@ content:
       - *verwandteTechniken
       - *verwandteSpiele
       - *verwandteUebungen
+      - *autor
       - *entwurf

@@ -12,7 +12,7 @@ export const typLabel = (typ: string) => SAMMLUNGEN.find((s) => s.name === typ)?
 export const felderVon = (typ: string) => SAMMLUNGEN.find((s) => s.name === typ)!.fields;
 
 /** Felder mit eigener Darstellung, die nicht im Steckbrief auftauchen (dazu alle Textfelder, siehe textFelder) */
-const SONDERFELDER = new Set(['titel', 'kurz', 'bild', 'videos', 'entwurf', 'body']);
+const SONDERFELDER = new Set(['titel', 'kurz', 'bild', 'videos', 'entwurf', 'body', 'autor']);
 export const steckbriefFelder = (typ: string) =>
   felderVon(typ).filter((f) => !SONDERFELDER.has(f.name) && f.type !== 'reference' && f.type !== 'rich-text');
 /** Zusätzliche Textfelder (rich-text außer body), z. B. Variationsmöglichkeiten: eigener Abschnitt unter der Beschreibung */
@@ -116,7 +116,7 @@ export interface Filter {
 const KARTEN_INFO = ['gruppe', 'untergruppe', 'dauer', 'gruppengroesse', 'material'];
 const MAX_MATERIAL = 2; // weitere als „+3“
 
-const istFilter = (f: Feld) => f.type === 'select';
+const istFilter = (f: Feld) => f.type === 'select' && !SONDERFELDER.has(f.name);
 
 /** Auswahllisten werden Filter. Was in allen Kategorien vorkommt (z. B. Altersgruppe, Niveau),
  *  gilt immer und steht in der Übersicht als Einstellung über den Kategorien. */

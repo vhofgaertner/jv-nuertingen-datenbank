@@ -1,5 +1,6 @@
 ---
 titel: test technik
+autor: Valentin Hofgärtner
 deutsch: wurf
 bild: ../../assets/bilder/babytiger.jpeg
 gruppe: Nage-waza

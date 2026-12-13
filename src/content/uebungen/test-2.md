@@ -1,5 +1,6 @@
 ---
 titel: test 2
+autor: Valentin Hofgärtner
 kurz: j
 variationen: |-
   ## Überschrift 2
