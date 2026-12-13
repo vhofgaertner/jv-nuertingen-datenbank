@@ -55,12 +55,20 @@ export async function alleEintraege(): Promise<Eintrag[]> {
   return cache;
 }
 
+const verweise = (e: Eintrag) =>
+  felderVon(e.collection)
+    .filter((f) => f.type === 'reference')
+    .flatMap((f) => (e.data[f.name] as string[]).map((id) => `${f.options!.collection}/${id}`));
+
+/** „Passt dazu“ gilt in beide Richtungen: eingetragene Verweise zuerst, dann Einträge, die auf diesen verweisen. */
 export async function verwandte(e: Eintrag): Promise<Eintrag[]> {
   const alle = await alleEintraege();
-  return felderVon(e.collection)
-    .filter((f) => f.type === 'reference')
-    .flatMap((f) => (e.data[f.name] as string[]).map((id) => alle.find((x) => x.collection === f.options!.collection && x.id === id)))
+  const schluessel = (x: Eintrag) => `${x.collection}/${x.id}`;
+  const eigene = verweise(e)
+    .map((k) => alle.find((x) => schluessel(x) === k))
     .filter((x): x is Eintrag => Boolean(x));
+  const rueck = alle.filter((x) => x !== e && verweise(x).includes(schluessel(e)));
+  return [...new Set([...eigene, ...rueck])];
 }
 
 /** Wert eines Feldes als Liste von Texten */
