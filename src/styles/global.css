@@ -285,6 +285,8 @@ input.suche:focus { outline: none; border-color: var(--akzent); } /* beim Tippen
   .druck-qr svg { display: block; width: 100%; height: auto; }
   .druck-qr figcaption { font-size: var(--s-beschriftung); color: #444; margin-top: var(--a1); }
   .druck-steckbrief { clear: both; }
+  /* Der Kopfbereich reicht bis unter den QR-Code, damit die Trennlinie nicht durch ihn läuft */
+  .eintrag-kopf::after { content: ''; display: block; clear: both; }
   /* Eckdaten wie am PC nebeneinander; Organisation steht im Ausdruck im eigenen Kasten */
   .eckdaten { display: flex; gap: var(--a2) var(--a5); }
   .eckdaten div { display: flex; }
