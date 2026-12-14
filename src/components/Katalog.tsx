@@ -168,7 +168,10 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
           {/* Handy: Filterknopf, daneben Zurücksetzen (am PC steht Zurücksetzen über den Ergebnissen) */}
           <div className="filterzeile">
             <button type="button" className="filterknopf" aria-expanded={filterOffen} onClick={() => setFilterOffen((o) => !o)}>
-              Filter {anzahlAktiv > 0 && <span className="anzahl">{anzahlAktiv}</span>} {filterOffen ? '▲' : '▼'}
+              {/* Ohne Anzahl gewählter Filter: man könnte sie für die Zahl der Einträge halten. Die gewählten Filter stehen als Chips darunter. */}
+              <span>Filter</span>
+              {/* Gezeichneter Winkel statt ▼-Zeichen: sieht auf allen Geräten gleich aus, dreht sich beim Aufklappen */}
+              <svg className="winkel" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
             </button>
             {(q || anzahlAktiv > 0) && <button type="button" className="link zuruecksetzen" onClick={zuruecksetzen}>Zurücksetzen</button>}
           </div>

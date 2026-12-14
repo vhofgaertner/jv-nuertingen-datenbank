@@ -153,7 +153,9 @@ input.suche:focus { outline: none; border-color: var(--akzent); } /* beim Tippen
   .filterzeile { display: flex; align-items: center; gap: var(--a3); }
   .filterzeile .zuruecksetzen { display: inline; flex: none; }
   .inhalt:not(.ohne-filter) .ergebniskopf .zuruecksetzen { display: none; }
-  .filterknopf { display: block; flex: 1; text-align: left; padding: var(--a2) var(--a3); border: 1px solid var(--linie); background: var(--flaeche); border-radius: var(--radius); font-weight: var(--halbfett); }
+  .filterknopf { display: flex; align-items: center; gap: var(--a2); flex: 1; text-align: left; padding: var(--a2) var(--a3); border: 1px solid var(--linie); background: var(--flaeche); border-radius: var(--radius); font-weight: var(--halbfett); }
+  .winkel { margin-left: auto; transition: transform 0.15s; }
+  .filterknopf[aria-expanded="true"] .winkel { transform: rotate(180deg); }
   /* Einstellung kompakt: ohne Überschriften */
   .einstellung { gap: var(--a2) var(--a4); margin-bottom: var(--a3); }
   .einstellung-name { display: none; }
