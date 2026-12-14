@@ -146,11 +146,8 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
               <div key={f.key} className="einstellung-gruppe" role="group" aria-label={f.label}>
                 <span className="einstellung-name">{f.label}</span>
                 <div className="chips">
-                  <button type="button" className={`chip alle${gewaehlt.length ? '' : ' an'}`} aria-pressed={!gewaehlt.length}
-                    onClick={() => setAuswahl((a) => ({ ...a, [f.key]: [] }))}>
-                    Alle
-                  </button>
-                  {/* Immer alle Optionen zeigen, auch ohne Treffer: die Einstellung soll nicht verschwinden */}
+                  {/* Kein „Alle“-Chip: nichts gewählt heißt alle, wie bei den Filtern in der Seitenleiste.
+                      Immer alle Optionen zeigen, auch ohne Treffer: die Einstellung soll nicht verschwinden */}
                   {(f.optionen.length ? f.optionen : optionenVon(f)).map((o) => {
                     const an = gewaehlt.includes(o);
                     return (
