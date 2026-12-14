@@ -233,26 +233,30 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 /* ───────── Druckansicht (Detailseite): hell, einspaltig, ohne Bedienelemente ───────── */
 @media print {
   :root { --bg: #fff; --flaeche: #fff; --text: #000; --leise: #444; --linie: #bbb; --schatten: none; color-scheme: light; }
+  /* Schriftraster für Papier: dieselben Stufen wie am Bildschirm, in pt passend zu 11pt Text */
+  :root {
+    --s-beschriftung: 8pt; --s-klein: 9.5pt; --s-text: 11pt; --s-gross: 12pt; --s-zwischen: 13pt; --s-titel: 20pt;
+  }
   @page { margin: 1.5cm; }
   /* Feste Schrift, damit der Ausdruck auf Handy und PC möglichst gleich aussieht (Helvetica auf Apple, Arial auf Windows) */
-  body { font: 11pt/1.45 Helvetica, Arial, sans-serif; }
+  body { font: var(--s-text)/1.45 Helvetica, Arial, sans-serif; }
   main { max-width: none; padding: 0; }
   .kopf, .brotkrumen, .verwandt, .video-rahmen { display: none !important; }
   /* Etikett ohne Hintergrundfarbe (Browser drucken Hintergründe meist nicht) */
   .typ { background: none !important; color: #000 !important; border: 1px solid #000; }
-  .eintrag h1 { font-size: 20pt; margin-top: 0.2rem; }
+  .eintrag h1 { margin-top: 0.2rem; }
   /* QR-Code oben rechts neben dem Titel */
   .druck-qr { display: block; float: right; width: 2.6cm; margin: 0 0 0.4rem 1rem; text-align: center; }
   .druck-qr svg { display: block; width: 100%; height: auto; }
-  .druck-qr figcaption { font-size: 7.5pt; color: #444; margin-top: 0.15rem; }
+  .druck-qr figcaption { font-size: var(--s-beschriftung); color: #444; margin-top: 0.15rem; }
   .druck-steckbrief { clear: both; }
-  .lead { font-size: 12pt; color: #333; margin-bottom: 0.8rem; }
+  .lead { margin-bottom: 0.8rem; }
   /* Einspaltig als einfacher Block (kein Flex/Grid: darin teilt Chrome Bilder über zwei Seiten).
      Die Kästen kommen aus .druck-steckbrief oben, die Seitenleiste entfällt. */
   .spalten { display: block; }
   .seite { display: none !important; }
   .druck-steckbrief { display: block; margin-bottom: 0.8rem; }
-  .druck-steckbrief .steckbrief { display: inline-block; vertical-align: top; width: calc(50% - 0.35rem); margin: 0 0.5rem 0.5rem 0; padding: 0.5rem 0.7rem; font-size: 9.5pt; break-inside: avoid; }
+  .druck-steckbrief .steckbrief { display: inline-block; vertical-align: top; width: calc(50% - 0.35rem); margin: 0 0.5rem 0.5rem 0; padding: 0.5rem 0.7rem; break-inside: avoid; }
   .druck-steckbrief .steckbrief:last-child { margin-right: 0; }
   .hauptbild { max-height: 7cm; margin-bottom: 0.8rem; }
   .prosa { max-width: none; }
@@ -261,6 +265,7 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
   .prosa :is(h1, h2, h3, h4) { break-after: avoid; }
   /* Videos: statt Player der Link als Text */
   .video-block { margin: 0.4rem 0; }
+  .video-block figcaption { font-size: var(--s-text); } /* „▶ Video: …“ wie der übrige Text */
   .video-block figcaption a { display: none; }
-  .prosa + p a::after { content: ' – ' attr(href); font-size: 9pt; color: #444; }
+  .prosa + p a::after { content: ' – ' attr(href); font-size: var(--s-klein); color: #444; }
 }
