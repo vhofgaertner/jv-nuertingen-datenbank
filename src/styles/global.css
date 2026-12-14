@@ -185,6 +185,9 @@ input.suche:focus { outline: none; border-color: var(--akzent); } /* beim Tippen
 }
 
 /* Detailseite */
+/* Schmaler als die Übersicht und mittig: die linke Spalte ist genau so breit wie der Text (70 Zeichen),
+   damit Bild, Text und Video an derselben Kante enden und die Seitenleiste nah am Inhalt steht */
+.eintrag { max-width: calc(70ch + 300px + var(--a6)); margin: 0 auto; }
 .brotkrumen { display: flex; align-items: center; gap: var(--a1); color: var(--leise); font-size: var(--s-klein); margin: var(--a1) 0 0; }
 .druck-steckbrief, .druck-qr { display: none; }
 .drucken { margin-left: auto; font-size: var(--s-klein); padding: var(--a1) var(--a2); }
