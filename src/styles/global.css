@@ -162,6 +162,14 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 .brotkrumen a { text-decoration: none; }
 .eintrag h1 { margin: var(--a2) 0 var(--a1); font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.15; }
 .lead { font-size: 1.15rem; color: var(--leise); margin: 0 0 var(--a5); max-width: 60ch; }
+/* Kopfbereich: Etikett, Titel, Kurztext und Eckdaten als geschlossener Block, mit Linie vom Inhalt getrennt */
+.eintrag-kopf { padding-bottom: var(--a4); margin-bottom: var(--a5); border-bottom: 1px solid var(--linie); }
+.eintrag-kopf .lead { margin-bottom: var(--a3); }
+.eintrag-kopf > :last-child { margin-bottom: 0; }
+.eckdaten { display: flex; flex-wrap: wrap; gap: var(--a2) var(--a5); margin: 0; }
+.eckdaten div { display: flex; align-items: baseline; gap: var(--a2); }
+.eckdaten dt { font-weight: 600; font-size: 0.75rem; color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
+.eckdaten dd { margin: 0; font-weight: 500; font-size: 0.92rem; } /* gleich groß wie die Angaben in den Kästen */
 .entwurf { margin-left: var(--a2); font-size: 0.72rem; font-weight: 600; padding: 0.1rem var(--a2); border-radius: 999px; background: #f2c94c; color: #222; }
 .spalten { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: var(--a6); align-items: start; }
 /* Höchstens so hoch, dass im Querformat und am PC noch Text sichtbar bleibt; das Seitenverhältnis bleibt erhalten */
@@ -188,12 +196,13 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
   .autor { order: 2; }
 }
 
-.steckbrief { margin: 0; padding: var(--a4); background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--radius); display: grid; grid-template-columns: auto 1fr; gap: var(--a2) var(--a4); font-size: 0.92rem; }
+.steckbrief { margin: 0; padding: var(--a4); background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--radius); font-size: 0.92rem; }
+.steckbrief h2, .verwandt h2 { margin: 0 0 var(--a2); font-weight: 600; font-size: 0.75rem; color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
+.steckbrief dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: var(--a2) var(--a4); }
 .steckbrief dt { color: var(--leise); }
 .steckbrief dd { margin: 0; font-weight: 500; }
-.verwandt h2 { font-size: 1rem; margin: 0 0 var(--a2); }
 .verwandt ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--a2); }
-.verwandt a { display: flex; gap: var(--a2); align-items: center; text-decoration: none; padding: var(--a2) var(--a3); background: var(--flaeche); border: 1px solid var(--linie); border-radius: 8px; }
+.verwandt a { font-size: 0.92rem; display: flex; gap: var(--a2); align-items: center; text-decoration: none; padding: var(--a2) var(--a3); background: var(--flaeche); border: 1px solid var(--linie); border-radius: 8px; }
 .verwandt a:hover { border-color: var(--akzent); }
 .autor { font-size: 0.85rem; color: var(--leise); }
 .autor p { margin: 0 0 var(--a1); }
@@ -233,7 +242,7 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
   .spalten { display: block; }
   .seite { display: none !important; }
   .druck-steckbrief { display: block; margin-bottom: 0.8rem; }
-  .druck-steckbrief .steckbrief { display: inline-grid; vertical-align: top; width: calc(50% - 0.35rem); margin: 0 0.5rem 0.5rem 0; padding: 0.5rem 0.7rem; font-size: 9.5pt; break-inside: avoid; }
+  .druck-steckbrief .steckbrief { display: inline-block; vertical-align: top; width: calc(50% - 0.35rem); margin: 0 0.5rem 0.5rem 0; padding: 0.5rem 0.7rem; font-size: 9.5pt; break-inside: avoid; }
   .druck-steckbrief .steckbrief:last-child { margin-right: 0; }
   .hauptbild { max-height: 7cm; margin-bottom: 0.8rem; }
   .prosa { max-width: none; }

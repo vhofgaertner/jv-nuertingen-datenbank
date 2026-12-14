@@ -22,9 +22,13 @@ const abschnitte = textFelder(e.collection)
   .filter((f) => typeof d[f.name] === 'string' && d[f.name].trim())
   .map((f) => ({ name: f.name, label: f.label ?? f.name, html: marked.parse(d[f.name], { async: false }) }));
 
-// Oberer Block: die Einstellung aus der Übersicht (Altersgruppe, Niveau) und Planungsangaben, Reihenfolge wie in .pages.yml
-// Reihenfolge im Kasten: erst die Einstellung (Altersgruppe, Niveau), dann Gruppengröße, Dauer, Material – unabhängig von .pages.yml
-const PRAXIS_REIHENFOLGE = [...filterListe().filter((f) => !f.nurFuer).map((f) => f.key), 'gruppengroesse', 'dauer', 'material'];
+// Die Angaben sind nach drei Fragen geordnet:
+//  Für wen?            → Kopfzeile unter dem Titel: die Einstellung aus der Übersicht (Altersgruppe, Niveau)
+//  Was brauche ich?    → Kasten „Organisation“: Gruppengröße, Dauer, Material
+//  Was ist es / trainiert es? → Kasten „Einordnung“: alle übrigen Angaben, Fähigkeiten zuletzt
+// Reihenfolge innerhalb von Kopf und Organisation fest, unabhängig von .pages.yml
+const ALLGEMEIN = filterListe().filter((f) => !f.nurFuer).map((f) => f.key);
+const PRAXIS_REIHENFOLGE = [...ALLGEMEIN, 'gruppengroesse', 'dauer', 'material'];
 const PRAXIS_FELDER = new Set(PRAXIS_REIHENFOLGE);
 const alleSteckbriefFelder = steckbriefFelder(e.collection)
   .map((f) => ({
@@ -41,7 +45,15 @@ const praxisDaten = alleSteckbriefFelder
 // Techniken: der deutsche Name steht unter dem Titel statt im Kasten
 const unterTitel = untertitelFelder(e.collection);
 const untertitel = d.kurz || unterTitel.flatMap((f) => alsListe(d[f.name])).join(' · ');
-const einordnungDaten = alleSteckbriefFelder.filter((f) => !PRAXIS_FELDER.has(f.name) && !unterTitel.some((u) => u.name === f.name));
+const kopfDaten = praxisDaten.filter((f) => ALLGEMEIN.includes(f.name));
+const kastenDaten = praxisDaten.filter((f) => !ALLGEMEIN.includes(f.name));
+const einordnungDaten = alleSteckbriefFelder
+  .filter((f) => !PRAXIS_FELDER.has(f.name) && !unterTitel.some((u) => u.name === f.name))
+  .sort((a, b) => Number(a.name === 'faehigkeiten') - Number(b.name === 'faehigkeiten'));
+const kaesten = [
+  { klasse: 'praxis', titel: 'Organisation', daten: kastenDaten },
+  { klasse: 'einordnung', titel: 'Einordnung', daten: einordnungDaten },
+].filter((k) => k.daten.length);
 
 const passend = await verwandte(e);
 
@@ -54,16 +66,21 @@ const qr = await QRCode.toString(adresse, { type: 'svg', margin: 0, errorCorrect
   <article class="eintrag">
     <p class="brotkrumen"><a href={pfad()} data-typ="">Alle</a> › <a href={pfad(`?typ=${e.collection}`)} data-typ={e.collection}>{typLabel(e.collection)}</a><button type="button" class="knopf drucken">🖨<span class="drucken-text"> Drucken</span></button></p>
     <figure class="druck-qr" aria-hidden="true"><Fragment set:html={qr} /><figcaption>Online ansehen</figcaption></figure>
-    <span class={`typ typ-${e.collection}`}>{typName(e.collection)}</span>
-    {d.entwurf && <span class="entwurf">Entwurf</span>}
-    <h1>{d.titel}</h1>
-    {untertitel && <p class="lead">{untertitel}</p>}
+    <header class="eintrag-kopf">
+      <span class={`typ typ-${e.collection}`}>{typName(e.collection)}</span>
+      {d.entwurf && <span class="entwurf">Entwurf</span>}
+      <h1>{d.titel}</h1>
+      {untertitel && <p class="lead">{untertitel}</p>}
+      {kopfDaten.length > 0 && (
+        <dl class="eckdaten">{kopfDaten.map((f) => <div><dt>{f.label}</dt><dd>{f.wert}</dd></div>)}</dl>
+      )}
+    </header>
 
     {/* Nur beim Drucken: die Kästen oben. Die Seitenleiste wird dort ausgeblendet, damit das Layout ohne Flex/Grid auskommt
         (Chrome teilt darin sonst Bilder über zwei Seiten). */}
     <div class="druck-steckbrief">
-      {[praxisDaten, einordnungDaten].filter((liste) => liste.length).map((liste) => (
-        <dl class="steckbrief">{liste.map((f) => <><dt>{f.label}</dt><dd>{f.wert}</dd></>)}</dl>
+      {kaesten.map((k) => (
+        <section class="steckbrief"><h2>{k.titel}</h2><dl>{k.daten.map((f) => <><dt>{f.label}</dt><dd>{f.wert}</dd></>)}</dl></section>
       ))}
     </div>
 
@@ -105,21 +122,12 @@ const qr = await QRCode.toString(adresse, { type: 'svg', margin: 0, errorCorrect
       </div>
 
       <aside class="seite">
-        {
-          praxisDaten.length > 0 && (
-            <dl class="steckbrief praxis">
-              {praxisDaten.map((f) => <><dt>{f.label}</dt><dd>{f.wert}</dd></>)}
-            </dl>
-          )
-        }
-
-        {
-          einordnungDaten.length > 0 && (
-            <dl class="steckbrief einordnung">
-              {einordnungDaten.map((f) => <><dt>{f.label}</dt><dd>{f.wert}</dd></>)}
-            </dl>
-          )
-        }
+        {kaesten.map((k) => (
+          <section class={`steckbrief ${k.klasse}`}>
+            <h2>{k.titel}</h2>
+            <dl>{k.daten.map((f) => <><dt>{f.label}</dt><dd>{f.wert}</dd></>)}</dl>
+          </section>
+        ))}
 
         {
           passend.length > 0 && (
