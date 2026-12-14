@@ -124,7 +124,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
       <input
         className="suche"
         type="search"
-        placeholder='Suchen … z.B. "osoto"'
+        placeholder="Suchen … z. B. „osoto“"
         value={q}
         onChange={(ev) => setQ(ev.target.value)}
         aria-label="Suche"

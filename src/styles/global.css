@@ -74,7 +74,7 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 
 /* Übersicht */
 .suche { width: 100%; font-size: var(--s-gross); padding: var(--a3) var(--a4); border: 1px solid var(--linie); border-radius: var(--radius); background: var(--flaeche); color: var(--text); box-shadow: var(--schatten); }
-.suche:focus { outline: 2px solid var(--akzent); outline-offset: 1px; }
+input.suche:focus { outline: none; border-color: var(--akzent); } /* beim Tippen nur ein dünner roter Rand statt kräftigem Rahmen */
 /* ×-Knopf im Suchfeld (Chrome, Edge, Safari) in Textfarbe statt Browser-Grau */
 .suche::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; width: 0.9em; height: 0.9em; margin-left: var(--a2); cursor: pointer; background: var(--text);
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 4l8 8M12 4l-8 8' stroke='%23000' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 4l8 8M12 4l-8 8' stroke='%23000' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; }
