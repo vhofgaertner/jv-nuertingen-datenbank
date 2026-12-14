@@ -183,11 +183,14 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 }
 
 /* Detailseite */
-.brotkrumen { display: flex; align-items: center; gap: var(--a1); color: var(--leise); font-size: var(--s-klein); margin: var(--a1) 0 var(--a4); }
+.brotkrumen { display: flex; align-items: center; gap: var(--a1); color: var(--leise); font-size: var(--s-klein); margin: var(--a1) 0 0; }
 .druck-steckbrief, .druck-qr { display: none; }
 .drucken { margin-left: auto; font-size: var(--s-klein); padding: var(--a1) var(--a2); }
 .brotkrumen a { text-decoration: none; }
-.eintrag h1 { margin: var(--a2) 0 var(--a1); font-size: var(--s-titel); line-height: 1.15; }
+.entwurf + h1 { margin-top: var(--a2) !important; } /* Abstand nur, wenn über dem Titel der Entwurf-Hinweis steht */
+/* Kategorie-Etikett über dem Titel nur im Ausdruck: am Bildschirm nennen die Brotkrumen die Kategorie schon */
+@media screen { .eintrag-kopf > .typ { display: none; } .eintrag-kopf > .entwurf { margin-left: 0; } }
+.eintrag h1 { margin: 0 0 var(--a1); font-size: var(--s-titel); line-height: 1.15; }
 .lead { font-size: var(--s-gross); margin: 0 0 var(--a5); max-width: 60ch; }
 /* Kopfbereich: Etikett, Titel, Kurztext und Eckdaten als geschlossener Block, mit Linie vom Inhalt getrennt */
 .eintrag-kopf { padding-bottom: var(--a4); margin-bottom: var(--a5); border-bottom: 1px solid var(--linie); }
@@ -219,6 +222,7 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 @media (max-width: 900px) {
   .spalten { grid-template-columns: 1fr; gap: var(--a4); }
   .lead { font-size: var(--s-text); } /* Kurzbeschreibung auf dem Handy in Textgröße (muss nach der allgemeinen .lead-Regel stehen) */
+  .drucken-text { display: none; } /* Drucken nur als Symbol */
   /* Organisation wandert in den Kopf: alle Eckdaten untereinander als Tabelle, kein Kasten oben */
   .eckdaten { display: grid; grid-template-columns: auto 1fr; gap: var(--a1) var(--a3); align-items: baseline; }
   .eckdaten div, .eckdaten .nur-handy { display: contents; }
