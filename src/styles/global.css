@@ -61,13 +61,22 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 .chip:hover { border-color: var(--leise); }
 .chip.an { background: var(--akzent); border-color: var(--akzent); color: #fff; }
 .anzahl { font-size: 0.75em; opacity: 0.6; margin-left: 0.15em; }
-.knopf { border: 1px solid var(--linie); background: var(--flaeche); border-radius: 8px; padding: var(--a1) var(--a3); }
+.knopf { border: 1px solid var(--linie); background: var(--flaeche); color: var(--text); border-radius: 8px; padding: var(--a1) var(--a3); } /* Text immer in Textfarbe, auch in grauer Umgebung */
+/* Beim Darüberfahren: grauer Rand – gleich für Knöpfe und Chips */
+:is(.knopf, .filterknopf):hover:not(:disabled) { border-color: var(--leise); }
 .knopf:disabled { opacity: 0.5; cursor: default; }
 .link { background: none; border: 0; padding: 0; text-decoration: underline; color: var(--leise); }
+/* Tastaturbedienung: einheitlich roter Fokus-Rahmen (nur bei Tastatur, nicht beim Klicken oder Tippen) */
+:is(a, button, input, select, textarea, [tabindex]):focus-visible { outline: 2px solid var(--akzent); outline-offset: 2px; }
+/* In Behältern, die überstehende Ränder abschneiden, den Rahmen nach innen legen */
+:is(.typen button, .umschalter button, .liste .karte):focus-visible { outline-offset: -2px; }
 
 /* Übersicht */
 .suche { width: 100%; font-size: var(--s-gross); padding: var(--a3) var(--a4); border: 1px solid var(--linie); border-radius: var(--radius); background: var(--flaeche); color: var(--text); box-shadow: var(--schatten); }
 .suche:focus { outline: 2px solid var(--akzent); outline-offset: 1px; }
+/* ×-Knopf im Suchfeld (Chrome, Edge, Safari) in Textfarbe statt Browser-Grau */
+.suche::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; width: 0.9em; height: 0.9em; margin-left: var(--a2); cursor: pointer; background: var(--text);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 4l8 8M12 4l-8 8' stroke='%23000' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 4l8 8M12 4l-8 8' stroke='%23000' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; }
 /* Kategorien als Reiter mit rotem Unterstrich – bewusst anders als die runden Filter-Chips darunter */
 .typen { display: flex; gap: var(--a1); margin: var(--a2) 0 var(--a3); overflow-x: auto; box-shadow: inset 0 -1px var(--linie); }
 .typen button { border: 0; border-bottom: 3px solid transparent; background: none; padding: var(--a2) var(--a4); white-space: nowrap; font-weight: var(--halbfett); color: var(--leise); }
@@ -92,11 +101,9 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 .leer p { margin: 0; }
 /* Hinweis auf Treffer in anderen Kategorien, Klick schaltet um */
 .anderswo { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--a2); margin-top: var(--a3) !important; }
-.anderswo .knopf { color: var(--text); }
-.anderswo .knopf:hover { border-color: var(--akzent); }
 .raster { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: var(--a4); }
 .karte { display: flex; flex-direction: column; height: 100%; text-decoration: none; background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--radius); overflow: hidden; box-shadow: var(--schatten); transition: transform 0.12s, box-shadow 0.12s; }
-.karte:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgb(0 0 0 / 0.1); border-color: var(--akzent); }
+.karte:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgb(0 0 0 / 0.1); } /* nur anheben und Schatten, der Rand bleibt */
 .vorschau { position: relative; aspect-ratio: 3 / 2; overflow: hidden; background: var(--linie); }
 .vorschau img { width: 100%; height: 100%; object-fit: cover; }
 /* Karte ohne Bild: kein Platzhalter, stattdessen farbiger Streifen oben, Etikett vor dem Titel und mehr Zeilen Text */
@@ -143,7 +150,7 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
   .filterzeile { display: flex; align-items: center; gap: var(--a3); }
   .filterzeile .zuruecksetzen { display: inline; flex: none; }
   .inhalt:not(.ohne-filter) .ergebniskopf .zuruecksetzen { display: none; }
-  .filterknopf { display: block; flex: 1; text-align: left; padding: var(--a2) var(--a4); border: 1px solid var(--linie); background: var(--flaeche); border-radius: var(--radius); font-weight: var(--halbfett); }
+  .filterknopf { display: block; flex: 1; text-align: left; padding: var(--a2) var(--a3); border: 1px solid var(--linie); background: var(--flaeche); border-radius: var(--radius); font-weight: var(--halbfett); }
   /* Einstellung kompakt: ohne Überschriften und ohne „Alle“ – nichts gewählt heißt alle, wie bei den übrigen Filtern */
   .einstellung { gap: var(--a2) var(--a4); margin-bottom: var(--a3); }
   .einstellung-name, .einstellung .chip.alle { display: none; }
@@ -214,7 +221,7 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 .steckbrief dd { margin: 0; }
 .verwandt ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--a2); }
 .verwandt a { font-size: var(--s-klein); display: flex; gap: var(--a2); align-items: center; text-decoration: none; padding: var(--a2) var(--a3); background: var(--flaeche); border: 1px solid var(--linie); border-radius: 8px; }
-.verwandt a:hover { border-color: var(--akzent); }
+.verwandt a:hover { border-color: var(--leise); }
 .autor { font-size: var(--s-klein); color: var(--leise); }
 .autor p { margin: 0 0 var(--a1); }
 .autor a { color: inherit; }
