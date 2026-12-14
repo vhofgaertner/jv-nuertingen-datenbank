@@ -42,12 +42,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 :is(h1, h2, h3, h4, h5, h6, b, strong) { font-weight: var(--halbfett); }
 main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7); }
 /* Fußzeile: unauffälliger Link für Trainer zum Bearbeiten */
-.fuss { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a5); border-top: 1px solid var(--linie); font-size: var(--s-beschriftung); color: var(--leise); }
+/* Gleicher Abstand zum Rand wie Kopfzeile und Inhalt: die Linie endet an den Kanten von Suchfeld und Kacheln */
+.fuss { margin: 0 max(var(--a4), calc((100% - 1240px) / 2 + var(--a4))); padding: var(--a4) 0 var(--a5); border-top: 1px solid var(--linie); font-size: var(--s-beschriftung); color: var(--leise); }
 .fuss a { color: inherit; }
 @media print { .fuss { display: none; } }
 
 /* Kopfzeile im Vereins-Look: schwarz mit rotem Streifen, Logo und weißer Schrift.
-   Der Balken geht über die ganze Breite, Logo und Name stehen bündig mit dem Inhalt (1240px wie main und .fuss). */
+   Der Balken geht über die ganze Breite, Logo und Name stehen bündig mit dem Inhalt (1240px wie main). */
 .kopf { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: var(--a4); padding: var(--a2) max(var(--a4), calc((100% - 1240px) / 2 + var(--a4))); background: var(--kopf); color: #fff; border-bottom: 3px solid var(--akzent); }
 .logo { display: flex; align-items: center; gap: var(--a3); font-weight: var(--halbfett); font-size: var(--s-gross); text-decoration: none; }
 .logo img { width: 44px; height: 44px; }
