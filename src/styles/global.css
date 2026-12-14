@@ -51,6 +51,7 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 .logo { display: flex; align-items: center; gap: var(--a3); font-weight: var(--halbfett); font-size: var(--s-gross); letter-spacing: 0.01em; text-decoration: none; }
 .logo img { width: 44px; height: 44px; }
 .logo small { display: block; font-weight: 400; font-size: var(--s-beschriftung); letter-spacing: 0.04em; color: rgb(255 255 255 / 0.7); }
+.logo .nur-handy { display: none; } /* kurze Fassung des Namens, nur auf dem Handy */
 
 
 /* Etiketten, Chips, Knöpfe */
@@ -159,6 +160,15 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
   .filterinhalt.offen { display: block; }
   .raster { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: var(--a3); }
   .karte .text { padding: var(--a2) var(--a2) var(--a3); } /* schmale Kacheln: weniger Rand, mehr Platz für Text */
+  /* Kürzere Kurztexte: in 170px breiten Kacheln wirken 3 bzw. 8 Zeilen wie ein Textblock.
+     5 Zeilen ohne Bild ergeben etwa die Höhe einer Kachel mit Bild. */
+  .kurz { -webkit-line-clamp: 2; }
+  .karte.ohne-bild .kurz { -webkit-line-clamp: 5; }
+  /* Kopfzeile bleibt stehen: ohne Untertitel und mit kleinerem Logo nimmt sie weniger Platz weg */
+  .logo { font-size: var(--s-text); line-height: 1.3; }
+  .logo .nur-pc { display: none; }
+  .logo .nur-handy { display: inline; }
+  .logo img { width: 36px; height: 36px; }
   .typen { margin-top: var(--a1); } /* Reiter näher ans Suchfeld */
   .liste .karte .text { flex-wrap: wrap; row-gap: var(--a1); white-space: normal; }
 }

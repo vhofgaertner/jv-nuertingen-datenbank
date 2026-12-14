@@ -24,7 +24,8 @@ const { titel, beschreibung = 'Spiele, Techniken und Übungen für das Judotrain
       <a class="logo" href={pfad()}>
         {/* Das Logo-Original ist 1024 px groß: verkleinert ausliefern (doppelte Größe für scharfe Handy-Bildschirme) */}
         <Image src={logoBild} alt="" width={88} height={88} format="webp" loading="eager" />
-        <span>Judoverein Nürtingen<small>Datenbank · Spiele, Techniken, Übungen</small></span>
+        {/* Handy: kurze Fassung „JV Nürtingen / Datenbank“, damit rechts später Platz für Sprachwahl und Trainingsplan bleibt */}
+        <span><span class="nur-pc">Judoverein</span><span class="nur-handy">JV</span> Nürtingen<small><span class="nur-pc">Datenbank · Spiele, Techniken, Übungen</span><span class="nur-handy">Datenbank</span></small></span>
       </a>
     </header>
     <main><slot /></main>
