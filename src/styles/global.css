@@ -185,6 +185,7 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 .eintrag-kopf > :last-child { margin-bottom: 0; }
 .eckdaten { display: flex; flex-wrap: wrap; gap: var(--a2) var(--a5); margin: 0; }
 .eckdaten div { display: flex; align-items: baseline; gap: var(--a2); }
+.eckdaten .nur-handy { display: none; }
 .eckdaten dt { font-weight: var(--halbfett); font-size: var(--s-beschriftung); color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
 .eckdaten dd { margin: 0; font-size: var(--s-klein); } /* gleich groß wie die Angaben in den Kästen */
 .entwurf { margin-left: var(--a2); font-size: var(--s-beschriftung); font-weight: var(--halbfett); padding: 0.1rem var(--a2); border-radius: 999px; background: #f2c94c; color: #222; }
@@ -204,12 +205,17 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 .abschnitt { margin-top: var(--a6); } /* z. B. Variationsmöglichkeiten unter der Beschreibung */
 .prosa + .video-block, .prosa + p { margin-top: var(--a5); }
 .seite { display: flex; flex-direction: column; gap: var(--a4); position: sticky; top: 4.5rem; }
-/* Handy: Praxis-Box oben, Einordnung & „Passt dazu“ unten (die rechte Spalte wird dafür aufgelöst) */
+/* Handy: Organisation steht im Kopf, Einordnung & „Passt dazu“ unten (die rechte Spalte wird dafür aufgelöst) */
 @media (max-width: 900px) {
   .spalten { grid-template-columns: 1fr; gap: var(--a4); }
   .lead { font-size: var(--s-text); } /* Kurzbeschreibung auf dem Handy in Textgröße (muss nach der allgemeinen .lead-Regel stehen) */
+  /* Organisation wandert in den Kopf: alle Eckdaten untereinander als Tabelle, kein Kasten oben */
+  .eckdaten { display: grid; grid-template-columns: auto 1fr; gap: var(--a1) var(--a3); align-items: baseline; }
+  .eckdaten div, .eckdaten .nur-handy { display: contents; }
+  .steckbrief.praxis { display: none; }
+  /* Einordnung ohne Kasten: auf dem Handy bekommt nur einen Rahmen, was man anklicken kann (wie „Passt dazu“) */
+  .steckbrief.einordnung { padding: 0; border: 0; border-radius: 0; background: none; }
   .seite { display: contents; }
-  .steckbrief.praxis { order: -1; }
   .steckbrief.einordnung, .verwandt { order: 1; }
   .autor { order: 2; }
 }
@@ -258,6 +264,10 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
   .druck-qr svg { display: block; width: 100%; height: auto; }
   .druck-qr figcaption { font-size: var(--s-beschriftung); color: #444; margin-top: 0.15rem; }
   .druck-steckbrief { clear: both; }
+  /* Eckdaten wie am PC nebeneinander; Organisation steht im Ausdruck im eigenen Kasten */
+  .eckdaten { display: flex; gap: var(--a2) var(--a5); }
+  .eckdaten div { display: flex; }
+  .eckdaten .nur-handy { display: none; }
   .lead { font-size: var(--s-gross); margin-bottom: 0.8rem; } /* Papier ist schmaler als 900px: Handy-Größe hier nicht übernehmen */
   /* Einspaltig als einfacher Block (kein Flex/Grid: darin teilt Chrome Bilder über zwei Seiten).
      Die Kästen kommen aus .druck-steckbrief oben, die Seitenleiste entfällt. */

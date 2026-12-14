@@ -71,8 +71,12 @@ const qr = await QRCode.toString(adresse, { type: 'svg', margin: 0, errorCorrect
       {d.entwurf && <span class="entwurf">Entwurf</span>}
       <h1>{d.titel}</h1>
       {untertitel && <p class="lead">{untertitel}</p>}
-      {kopfDaten.length > 0 && (
-        <dl class="eckdaten">{kopfDaten.map((f) => <div><dt>{f.label}</dt><dd>{f.wert}</dd></div>)}</dl>
+      {/* Auf dem Handy stehen hier auch die Angaben aus „Organisation“ (der Kasten entfällt dort) */}
+      {praxisDaten.length > 0 && (
+        <dl class="eckdaten">
+          {kopfDaten.map((f) => <div><dt>{f.label}</dt><dd>{f.wert}</dd></div>)}
+          {kastenDaten.map((f) => <div class="nur-handy"><dt>{f.label}</dt><dd>{f.wert}</dd></div>)}
+        </dl>
       )}
     </header>
 
