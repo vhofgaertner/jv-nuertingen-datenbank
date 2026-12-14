@@ -46,11 +46,12 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 .fuss a { color: inherit; }
 @media print { .fuss { display: none; } }
 
-/* Kopfzeile im Vereins-Look: schwarz mit rotem Streifen, Logo und weißer Schrift */
-.kopf { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: var(--a4); padding: var(--a2) var(--a4); background: var(--kopf); color: #fff; border-bottom: 3px solid var(--akzent); }
-.logo { display: flex; align-items: center; gap: var(--a3); font-weight: var(--halbfett); font-size: var(--s-gross); letter-spacing: 0.01em; text-decoration: none; }
+/* Kopfzeile im Vereins-Look: schwarz mit rotem Streifen, Logo und weißer Schrift.
+   Der Balken geht über die ganze Breite, Logo und Name stehen bündig mit dem Inhalt (1240px wie main und .fuss). */
+.kopf { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: var(--a4); padding: var(--a2) max(var(--a4), calc((100% - 1240px) / 2 + var(--a4))); background: var(--kopf); color: #fff; border-bottom: 3px solid var(--akzent); }
+.logo { display: flex; align-items: center; gap: var(--a3); font-weight: var(--halbfett); font-size: var(--s-gross); text-decoration: none; }
 .logo img { width: 44px; height: 44px; }
-.logo small { display: block; font-weight: 400; font-size: var(--s-beschriftung); letter-spacing: 0.04em; color: rgb(255 255 255 / 0.7); }
+.logo small { display: block; font-weight: 400; font-size: var(--s-beschriftung); color: rgb(255 255 255 / 0.7); }
 .logo .nur-handy { display: none; } /* kurze Fassung des Namens, nur auf dem Handy */
 
 
