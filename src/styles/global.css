@@ -94,6 +94,8 @@ input.suche:focus { outline: none; border-color: var(--akzent); } /* beim Tippen
 .inhalt.ohne-filter { grid-template-columns: 1fr; } /* „Alle“: keine Seitenleiste, Ergebnisse volle Breite */
 .filter[hidden] { display: none; }
 .filter { position: sticky; top: 4.5rem; max-height: calc(100vh - 5.5rem); overflow-y: auto; padding-top: var(--a2); } /* erste Überschrift auf einer Linie mit „22 Einträge“ */
+/* Die scrollbare Leiste schneidet Überstehendes ab: innen 4px Platz für den Fokus-Rahmen, außen wieder ausgeglichen */
+.filter { padding-inline: var(--a1); margin-inline: calc(-1 * var(--a1)); }
 .filter fieldset { border: 0; margin: 0 0 var(--a4); padding: 0; }
 .filter legend { font-weight: var(--halbfett); font-size: var(--s-beschriftung); margin-bottom: var(--a2); color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
 .filterknopf, .filterzeile .zuruecksetzen { display: none; }
