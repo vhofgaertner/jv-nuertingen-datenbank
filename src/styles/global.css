@@ -170,6 +170,8 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
   .logo .nur-handy { display: inline; }
   .logo img { width: 36px; height: 36px; }
   .typen { margin-top: var(--a1); } /* Reiter näher ans Suchfeld */
+  /* Liste in einer Kategorie: alle Etiketten wären gleich, der Reiter nennt die Kategorie schon */
+  .raster.liste.in-kategorie .karte h3 .typ { display: none; }
   .liste .karte .text { flex-wrap: wrap; row-gap: var(--a1); white-space: normal; }
 }
 @media (max-width: 480px) {

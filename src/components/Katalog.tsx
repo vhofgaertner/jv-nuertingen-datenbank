@@ -246,7 +246,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
               )}
             </div>
           ) : (
-            <ul className={`raster${ansicht === 'liste' ? ' liste' : ''}`}>
+            <ul className={`raster${ansicht === 'liste' ? ' liste' : ''}${typ ? ' in-kategorie' : ''}`}>
               {treffer.map((e) => (
                 <li key={`${e.typ}/${e.id}`}>
                   {/* Ohne Bild kein Platzhalter: die Karte zeigt dafür mehr Text und oben einen Streifen in der Farbe der Kategorie */}
