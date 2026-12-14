@@ -142,7 +142,7 @@ input.suche:focus { outline: none; border-color: var(--akzent); } /* beim Tippen
 .liste .karte:hover { transform: none; box-shadow: none; background: var(--bg); border-color: transparent; }
 .liste .vorschau { display: none; }
 .liste .karte .text { flex-direction: row; align-items: center; gap: var(--a3); padding: var(--a2) var(--a4); min-width: 0; white-space: nowrap; }
-.liste .karte h3 { display: flex; align-items: center; gap: var(--a2); flex: none; font-size: var(--s-text); }
+.liste .karte h3 { display: flex; align-items: center; gap: var(--a2); flex: none; font-size: var(--s-text); font-weight: 400; } /* in der Liste steht nur der Titel, halbfett wäre zu kräftig */
 .liste .karte h3 .typ { display: inline-block; order: -1; min-width: 4.2rem; text-align: center; }
 .liste .details, .liste .kurz, .liste .meta { display: none; }
 
