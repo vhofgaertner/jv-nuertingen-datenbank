@@ -117,6 +117,8 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 
 @media (max-width: 800px) {
   .inhalt { grid-template-columns: 1fr; gap: 0.6rem; }
+  /* Suchfeld schmaler; Schrift nicht unter 16px, sonst zoomt das iPhone beim Antippen hinein */
+  .suche { font-size: 1rem; padding: 0.5rem 0.8rem; }
   .filter { position: static; max-height: none; }
   /* Zurücksetzen neben dem Filterknopf statt über den Ergebnissen (in „Alle“ gibt es keine Filterleiste, dort bleibt er oben) */
   .filterzeile { display: flex; align-items: center; gap: 0.8rem; }
