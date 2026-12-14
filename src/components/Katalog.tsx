@@ -21,7 +21,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
   const [filterOffen, setFilterOffen] = useState(false); // nur auf dem Handy relevant
   const [ansicht, setAnsicht] = useState<'kacheln' | 'liste'>('kacheln');
 
-  // Allgemeine Filter (in allen Kategorien, z. B. Altersgruppe, Niveau) sind eine Einstellung oben auf der Seite,
+  // Allgemeine Filter (in allen Kategorien, z. B. Altersgruppe, Niveau) sind eine Einstellung unter den Kategorien,
   // die übrigen stehen in der Seitenleiste
   const allgemein = useMemo(() => filter.filter((f) => !f.nurFuer), [filter]);
   const istAllgemein = (key: string) => allgemein.some((f) => f.key === key);
@@ -63,7 +63,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
   const hatFilter = sichtbar.some((f) => f.nurFuer); // Seitenleiste nur, wenn die Kategorie eigene Filter hat
 
   // Treffer: alle Suchwörter UND alle Filter (innerhalb eines Filters reicht eine Option)
-  const { treffer, zaehler } = useMemo(() => {
+  const { treffer, zaehler, anderswo } = useMemo(() => {
     const woerter = q.split(/\s+/).map(norm).filter(Boolean);
     const passt = (e: KatalogEintrag, ausser?: string) =>
       sichtbar.every((f) => f.key === ausser || !auswahl[f.key]?.length || auswahl[f.key].some((w) => e.werte[f.key]?.includes(w)));
@@ -79,8 +79,16 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
       const z: Record<string, number> = (zaehler[f.key] = {});
       for (const x of basis) if (passt(x.e, f.key)) for (const w of x.e.werte[f.key] ?? []) z[w] = (z[w] ?? 0) + 1;
     }
-    return { treffer, zaehler };
-  }, [index, q, typ, auswahl, sichtbar]);
+    // Treffer in den anderen Kategorien, für den Hinweis, wenn hier nichts gefunden wird.
+    // Gezählt wie nach dem Umschalten: Suche und Einstellung bleiben, die Filter der Seitenleiste entfallen.
+    const anderswo: Record<string, number> = {};
+    if (typ && !treffer.length)
+      for (const x of index)
+        if (x.e.typ !== typ && woerter.every((w) => x.text.includes(w)) &&
+            allgemein.every((f) => !auswahl[f.key]?.length || auswahl[f.key].some((w) => x.e.werte[f.key]?.includes(w))))
+          anderswo[x.e.typ] = (anderswo[x.e.typ] ?? 0) + 1;
+    return { treffer, zaehler, anderswo };
+  }, [index, q, typ, auswahl, sichtbar, allgemein]);
 
   const umschalten = (key: string, wert: string) =>
     setAuswahl((a) => {
@@ -122,6 +130,14 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
         aria-label="Suche"
       />
 
+      <nav className="typen" aria-label="Kategorie">
+        {[{ key: null, label: 'Alle' }, ...typen].map((t) => (
+          <button key={t.label} type="button" className={typ === t.key ? 'an' : ''} aria-pressed={typ === t.key} onClick={() => typWaehlen(t.key)}>
+            {t.label} <span className="anzahl">{t.key ? eintraege.filter((e) => e.typ === t.key).length : eintraege.length}</span>
+          </button>
+        ))}
+      </nav>
+
       {allgemein.length > 0 && (
         <div className="einstellung">
           {allgemein.map((f) => {
@@ -149,14 +165,6 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
           })}
         </div>
       )}
-
-      <nav className="typen" aria-label="Kategorie">
-        {[{ key: null, label: 'Alle' }, ...typen].map((t) => (
-          <button key={t.label} type="button" className={typ === t.key ? 'an' : ''} onClick={() => typWaehlen(t.key)}>
-            {t.label} <span className="anzahl">{t.key ? eintraege.filter((e) => e.typ === t.key).length : eintraege.length}</span>
-          </button>
-        ))}
-      </nav>
 
       <div className={`inhalt${hatFilter ? '' : ' ohne-filter'}`}>
         <aside className="filter" hidden={!hatFilter}>
@@ -220,7 +228,22 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
           </div>
 
           {treffer.length === 0 ? (
-            <p className="leer">Nichts gefunden. Weniger Filter oder ein anderes Suchwort probieren.</p>
+            <div className="leer">
+              {typ && Object.keys(anderswo).length > 0 ? (
+                <>
+                  <p>Nichts in {typen.find((t) => t.key === typ)?.label}.</p>
+                  <p className="anderswo">
+                    {typen.filter((t) => anderswo[t.key]).map((t) => (
+                      <button key={t.key} type="button" className="knopf" onClick={() => typWaehlen(t.key)}>
+                        {anderswo[t.key]} Treffer in {t.label} →
+                      </button>
+                    ))}
+                  </p>
+                </>
+              ) : (
+                <p>Nichts gefunden. Weniger Filter oder ein anderes Suchwort probieren.</p>
+              )}
+            </div>
           ) : (
             <ul className={`raster${ansicht === 'liste' ? ' liste' : ''}`}>
               {treffer.map((e) => (
