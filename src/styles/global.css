@@ -13,6 +13,15 @@
   --a5: 1.5rem;  /* 24px */
   --a6: 2rem;    /* 32px */
   --a7: 3rem;    /* 48px */
+  /* Schriftraster: alle Schriftgrößen kommen aus diesen Stufen, dazu nur zwei Stärken (normal, halbfett).
+     Ausnahmen: Symbole (▶), Anzahl in em und die Druckansicht (pt). */
+  --s-beschriftung: 0.75rem;  /* 12px: Beschriftungen in Großbuchstaben, Etiketten, Kleingedrucktes */
+  --s-klein: 0.875rem;        /* 14px: Angaben, Kurztexte, Brotkrumen, Bildunterschriften */
+  --s-text: 1rem;             /* 16px: Fließtext, Kachel-Titel */
+  --s-gross: 1.125rem;        /* 18px: Kurztext unter dem Titel, Überschrift 3, Suchfeld, Logo */
+  --s-zwischen: 1.25rem;      /* 20px: Zwischenüberschriften */
+  --s-titel: clamp(1.75rem, 4vw, 2.5rem); /* 28–40px: Seitentitel */
+  --halbfett: 600;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -30,24 +39,25 @@ body { margin: 0; font: 16px/1.55 system-ui, -apple-system, 'Segoe UI', Roboto, 
 a { color: inherit; }
 img { max-width: 100%; height: auto; display: block; }
 button { font: inherit; color: inherit; cursor: pointer; }
+:is(h1, h2, h3, h4, h5, h6, b, strong) { font-weight: var(--halbfett); }
 main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7); }
 /* Fußzeile: unauffälliger Link für Trainer zum Bearbeiten */
-.fuss { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a5); border-top: 1px solid var(--linie); font-size: 0.8rem; color: var(--leise); }
+.fuss { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a5); border-top: 1px solid var(--linie); font-size: var(--s-beschriftung); color: var(--leise); }
 .fuss a { color: inherit; }
 @media print { .fuss { display: none; } }
 
 /* Kopfzeile im Vereins-Look: schwarz mit rotem Streifen, Logo und weißer Schrift */
 .kopf { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: var(--a4); padding: var(--a2) var(--a4); background: var(--kopf); color: #fff; border-bottom: 3px solid var(--akzent); }
-.logo { display: flex; align-items: center; gap: var(--a3); font-weight: 700; font-size: 1.15rem; letter-spacing: 0.01em; text-decoration: none; }
+.logo { display: flex; align-items: center; gap: var(--a3); font-weight: var(--halbfett); font-size: var(--s-gross); letter-spacing: 0.01em; text-decoration: none; }
 .logo img { width: 44px; height: 44px; }
-.logo small { display: block; font-weight: 400; font-size: 0.78rem; letter-spacing: 0.04em; color: rgb(255 255 255 / 0.7); }
+.logo small { display: block; font-weight: 400; font-size: var(--s-beschriftung); letter-spacing: 0.04em; color: rgb(255 255 255 / 0.7); }
 
 
 /* Etiketten, Chips, Knöpfe */
-.typ { display: inline-block; font-size: 0.72rem; font-weight: 600; padding: 0.1rem var(--a2); border-radius: 999px; color: #fff; background: var(--leise); }
+.typ { display: inline-block; font-size: var(--s-beschriftung); font-weight: var(--halbfett); padding: 0.1rem var(--a2); border-radius: 999px; color: #fff; background: var(--leise); }
 .typ-spiele { background: var(--spiele); } .typ-techniken { background: var(--techniken); } .typ-uebungen { background: var(--uebungen); }
 .chips, .tagliste { display: flex; flex-wrap: wrap; gap: var(--a1); }
-.chip { border: 1px solid var(--linie); background: var(--flaeche); border-radius: 999px; padding: var(--a1) var(--a3); font-size: 0.85rem; text-decoration: none; }
+.chip { border: 1px solid var(--linie); background: var(--flaeche); border-radius: 999px; padding: var(--a1) var(--a3); font-size: var(--s-klein); text-decoration: none; }
 .chip:hover { border-color: var(--leise); }
 .chip.an { background: var(--akzent); border-color: var(--akzent); color: #fff; }
 .anzahl { font-size: 0.75em; opacity: 0.6; margin-left: 0.15em; }
@@ -56,24 +66,24 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 .link { background: none; border: 0; padding: 0; text-decoration: underline; color: var(--leise); }
 
 /* Übersicht */
-.suche { width: 100%; font-size: 1.1rem; padding: var(--a3) var(--a4); border: 1px solid var(--linie); border-radius: var(--radius); background: var(--flaeche); color: var(--text); box-shadow: var(--schatten); }
+.suche { width: 100%; font-size: var(--s-gross); padding: var(--a3) var(--a4); border: 1px solid var(--linie); border-radius: var(--radius); background: var(--flaeche); color: var(--text); box-shadow: var(--schatten); }
 .suche:focus { outline: 2px solid var(--akzent); outline-offset: 1px; }
 /* Kategorien als Reiter mit rotem Unterstrich – bewusst anders als die runden Filter-Chips darunter */
 .typen { display: flex; gap: var(--a1); margin: var(--a2) 0 var(--a3); overflow-x: auto; box-shadow: inset 0 -1px var(--linie); }
-.typen button { border: 0; border-bottom: 3px solid transparent; background: none; padding: var(--a2) var(--a4); white-space: nowrap; font-weight: 600; color: var(--leise); }
+.typen button { border: 0; border-bottom: 3px solid transparent; background: none; padding: var(--a2) var(--a4); white-space: nowrap; font-weight: var(--halbfett); color: var(--leise); }
 .typen button:hover { color: var(--text); }
 .typen button.an { color: var(--text); border-bottom-color: var(--akzent); }
 /* Einstellung unter den Kategorien (Altersgruppe, Niveau): gilt für alle Kategorien und wird gemerkt */
 .einstellung { display: flex; flex-wrap: wrap; gap: var(--a2) var(--a5); margin-bottom: var(--a4); }
 .einstellung-gruppe { display: flex; flex-wrap: wrap; align-items: center; gap: var(--a2); }
-.einstellung-name { font-weight: 600; font-size: 0.8rem; color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
+.einstellung-name { font-weight: var(--halbfett); font-size: var(--s-beschriftung); color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
 .einstellung .chip.ohne:not(.an) { opacity: 0.5; } /* keine Treffer mit den übrigen Filtern */
 .inhalt { display: grid; grid-template-columns: 250px 1fr; gap: var(--a5); align-items: start; }
 .inhalt.ohne-filter { grid-template-columns: 1fr; } /* „Alle“: keine Seitenleiste, Ergebnisse volle Breite */
 .filter[hidden] { display: none; }
 .filter { position: sticky; top: 4.5rem; max-height: calc(100vh - 5.5rem); overflow-y: auto; }
 .filter fieldset { border: 0; margin: 0 0 var(--a4); padding: 0; }
-.filter legend { font-weight: 600; font-size: 0.8rem; margin-bottom: var(--a2); color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
+.filter legend { font-weight: var(--halbfett); font-size: var(--s-beschriftung); margin-bottom: var(--a2); color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
 .filterknopf, .filterzeile .zuruecksetzen { display: none; }
 .chips.aktiv { display: none; } /* nur auf dem Handy bei zugeklappten Filtern */
 .ergebniskopf { display: flex; justify-content: space-between; align-items: center; gap: var(--a2); margin-bottom: var(--a3); color: var(--leise); }
@@ -97,10 +107,10 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 .karte.ohne-bild .kurz { -webkit-line-clamp: 8; }
 .vorschau .typ { position: absolute; top: var(--a2); left: var(--a2); }
 .karte .text { display: flex; flex-direction: column; gap: var(--a1); flex: 1; padding: var(--a3) var(--a3) var(--a4); }
-.karte h3 { margin: 0; font-size: 1.05rem; line-height: 1.3; }
+.karte h3 { margin: 0; font-size: var(--s-text); line-height: 1.3; }
 .karte p { margin: 0; }
-.details, .meta { font-size: 0.8rem; color: var(--leise); }
-.kurz { font-size: 0.9rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.details, .meta { font-size: var(--s-beschriftung); color: var(--leise); }
+.kurz { font-size: var(--s-klein); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .meta { margin-top: auto !important; padding-top: var(--a2); }
 .karte h3 .typ { display: none; } /* Etikett im Titel nur in der Listenansicht */
 .video-klein { margin-left: var(--a1); font-size: 0.65rem; color: var(--leise); vertical-align: 0.15em; } /* ▶ hinter dem Titel = Eintrag hat Video */
@@ -120,20 +130,20 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 .liste .karte:hover { transform: none; box-shadow: none; background: var(--bg); border-color: transparent; }
 .liste .vorschau { display: none; }
 .liste .karte .text { flex-direction: row; align-items: center; gap: var(--a3); padding: var(--a2) var(--a4); min-width: 0; white-space: nowrap; }
-.liste .karte h3 { display: flex; align-items: center; gap: var(--a2); flex: none; font-size: 0.95rem; }
+.liste .karte h3 { display: flex; align-items: center; gap: var(--a2); flex: none; font-size: var(--s-text); }
 .liste .karte h3 .typ { display: inline-block; order: -1; min-width: 4.2rem; text-align: center; }
 .liste .details, .liste .kurz, .liste .meta { display: none; }
 
 @media (max-width: 800px) {
   .inhalt { grid-template-columns: 1fr; gap: var(--a2); }
   /* Suchfeld schmaler; Schrift nicht unter 16px, sonst zoomt das iPhone beim Antippen hinein */
-  .suche { font-size: 1rem; padding: var(--a2) var(--a3); }
+  .suche { font-size: var(--s-text); padding: var(--a2) var(--a3); }
   .filter { position: static; max-height: none; }
   /* Zurücksetzen neben dem Filterknopf statt über den Ergebnissen (in „Alle“ gibt es keine Filterleiste, dort bleibt er oben) */
   .filterzeile { display: flex; align-items: center; gap: var(--a3); }
   .filterzeile .zuruecksetzen { display: inline; flex: none; }
   .inhalt:not(.ohne-filter) .ergebniskopf .zuruecksetzen { display: none; }
-  .filterknopf { display: block; flex: 1; text-align: left; padding: var(--a2) var(--a4); border: 1px solid var(--linie); background: var(--flaeche); border-radius: var(--radius); font-weight: 600; }
+  .filterknopf { display: block; flex: 1; text-align: left; padding: var(--a2) var(--a4); border: 1px solid var(--linie); background: var(--flaeche); border-radius: var(--radius); font-weight: var(--halbfett); }
   /* Einstellung kompakt: ohne Überschriften und ohne „Alle“ – nichts gewählt heißt alle, wie bei den übrigen Filtern */
   .einstellung { gap: var(--a2) var(--a4); margin-bottom: var(--a3); }
   .einstellung-name, .einstellung .chip.alle { display: none; }
@@ -147,39 +157,39 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 }
 @media (max-width: 480px) {
   /* Ergebniszeile bleibt einzeilig: kleinere Schrift, Würfel ohne Text */
-  .ergebniskopf { font-size: 0.9rem; }
+  .ergebniskopf { font-size: var(--s-klein); }
   .aktionen { gap: var(--a2); }
   .zufall-text { display: none; }
   .typen { gap: 0; }
   /* Größere Schrift, die mit der Bildschirmbreite mitwächst; weniger Innenabstand, Reiter teilen sich die Zeile */
-  .typen button { flex: 1; padding: var(--a2) var(--a1); font-size: min(0.95rem, 3.9vw); }
+  .typen button { flex: 1; padding: var(--a2) var(--a1); font-size: min(var(--s-text), 3.9vw); }
 }
 
 /* Detailseite */
-.brotkrumen { display: flex; align-items: center; gap: var(--a1); color: var(--leise); font-size: 0.9rem; margin: var(--a1) 0 var(--a4); }
+.brotkrumen { display: flex; align-items: center; gap: var(--a1); color: var(--leise); font-size: var(--s-klein); margin: var(--a1) 0 var(--a4); }
 .druck-steckbrief, .druck-qr { display: none; }
-.drucken { margin-left: auto; font-size: 0.85rem; padding: var(--a1) var(--a2); }
+.drucken { margin-left: auto; font-size: var(--s-klein); padding: var(--a1) var(--a2); }
 .brotkrumen a { text-decoration: none; }
-.eintrag h1 { margin: var(--a2) 0 var(--a1); font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.15; }
-.lead { font-size: 1.15rem; color: var(--leise); margin: 0 0 var(--a5); max-width: 60ch; }
+.eintrag h1 { margin: var(--a2) 0 var(--a1); font-size: var(--s-titel); line-height: 1.15; }
+.lead { font-size: var(--s-gross); margin: 0 0 var(--a5); max-width: 60ch; }
 /* Kopfbereich: Etikett, Titel, Kurztext und Eckdaten als geschlossener Block, mit Linie vom Inhalt getrennt */
 .eintrag-kopf { padding-bottom: var(--a4); margin-bottom: var(--a5); border-bottom: 1px solid var(--linie); }
 .eintrag-kopf .lead { margin-bottom: var(--a3); }
 .eintrag-kopf > :last-child { margin-bottom: 0; }
 .eckdaten { display: flex; flex-wrap: wrap; gap: var(--a2) var(--a5); margin: 0; }
 .eckdaten div { display: flex; align-items: baseline; gap: var(--a2); }
-.eckdaten dt { font-weight: 600; font-size: 0.75rem; color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
-.eckdaten dd { margin: 0; font-weight: 500; font-size: 0.92rem; } /* gleich groß wie die Angaben in den Kästen */
-.entwurf { margin-left: var(--a2); font-size: 0.72rem; font-weight: 600; padding: 0.1rem var(--a2); border-radius: 999px; background: #f2c94c; color: #222; }
+.eckdaten dt { font-weight: var(--halbfett); font-size: var(--s-beschriftung); color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
+.eckdaten dd { margin: 0; font-size: var(--s-klein); } /* gleich groß wie die Angaben in den Kästen */
+.entwurf { margin-left: var(--a2); font-size: var(--s-beschriftung); font-weight: var(--halbfett); padding: 0.1rem var(--a2); border-radius: 999px; background: #f2c94c; color: #222; }
 .spalten { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: var(--a6); align-items: start; }
 /* Höchstens so hoch, dass im Querformat und am PC noch Text sichtbar bleibt; das Seitenverhältnis bleibt erhalten */
 .hauptbild { width: auto; max-width: 100%; max-height: min(65vh, 520px); border-radius: var(--radius); margin-bottom: var(--a4); }
 .prosa { max-width: 70ch; }
 .prosa :is(h1, h2, h3, h4, h5, h6) { line-height: 1.3; }
 /* Überschriften im Fließtext. H1 ist der Seitentitel, eine H1 im Text wird deshalb wie H2 dargestellt. */
-.prosa :is(h1, h2) { font-size: 1.3rem; margin: var(--a6) 0 var(--a2); }
-.prosa h3 { font-size: 1.1rem; margin: var(--a5) 0 var(--a2); }
-.prosa :is(h4, h5, h6) { font-size: 1rem; margin: var(--a4) 0 var(--a1); }
+.prosa :is(h1, h2) { font-size: var(--s-zwischen); margin: var(--a6) 0 var(--a2); }
+.prosa h3 { font-size: var(--s-gross); margin: var(--a5) 0 var(--a2); }
+.prosa :is(h4, h5, h6) { font-size: var(--s-text); margin: var(--a4) 0 var(--a1); }
 .prosa img { max-width: min(100%, 480px); max-height: min(360px, 50vh); width: auto; height: auto; border-radius: 8px; margin: var(--a4) 0; } /* Bilder aus der Beschreibung */
 .prosa > :first-child { margin-top: 0; }
 .prosa a { color: var(--akzent-text); }
@@ -196,15 +206,15 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
   .autor { order: 2; }
 }
 
-.steckbrief { margin: 0; padding: var(--a4); background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--radius); font-size: 0.92rem; }
-.steckbrief h2, .verwandt h2 { margin: 0 0 var(--a2); font-weight: 600; font-size: 0.75rem; color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
+.steckbrief { margin: 0; padding: var(--a4); background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--radius); font-size: var(--s-klein); }
+.steckbrief h2, .verwandt h2 { margin: 0 0 var(--a2); font-weight: var(--halbfett); font-size: var(--s-beschriftung); color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
 .steckbrief dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: var(--a2) var(--a4); }
 .steckbrief dt { color: var(--leise); }
-.steckbrief dd { margin: 0; font-weight: 500; }
+.steckbrief dd { margin: 0; }
 .verwandt ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--a2); }
-.verwandt a { font-size: 0.92rem; display: flex; gap: var(--a2); align-items: center; text-decoration: none; padding: var(--a2) var(--a3); background: var(--flaeche); border: 1px solid var(--linie); border-radius: 8px; }
+.verwandt a { font-size: var(--s-klein); display: flex; gap: var(--a2); align-items: center; text-decoration: none; padding: var(--a2) var(--a3); background: var(--flaeche); border: 1px solid var(--linie); border-radius: 8px; }
 .verwandt a:hover { border-color: var(--akzent); }
-.autor { font-size: 0.85rem; color: var(--leise); }
+.autor { font-size: var(--s-klein); color: var(--leise); }
 .autor p { margin: 0 0 var(--a1); }
 .autor a { color: inherit; }
 
@@ -215,10 +225,10 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
 .video-rahmen iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .video-laden { position: absolute; inset: 0; width: 100%; border: 0; background: linear-gradient(135deg, #1c1f26, #2c2f38); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--a2); padding: var(--a4); text-align: center; }
 .video-laden b { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 50%; background: var(--akzent); font-size: 1.3rem; padding-left: 0.2rem; } /* Dreieck optisch mittig */
-.video-laden small { opacity: 0.65; font-size: 0.78rem; }
+.video-laden small { opacity: 0.65; font-size: var(--s-beschriftung); }
 .nur-druck { display: none; }
 @media print { .nur-druck { display: inline; color: #000; } }
-.video-block figcaption { font-size: 0.85rem; color: var(--leise); margin-top: var(--a1); }
+.video-block figcaption { font-size: var(--s-klein); color: var(--leise); margin-top: var(--a1); }
 
 /* ───────── Druckansicht (Detailseite): hell, einspaltig, ohne Bedienelemente ───────── */
 @media print {
