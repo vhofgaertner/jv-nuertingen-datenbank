@@ -214,15 +214,16 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
   .eckdaten div, .eckdaten .nur-handy { display: contents; }
   .steckbrief.praxis { display: none; }
   /* Einordnung ohne Kasten: auf dem Handy bekommt nur einen Rahmen, was man anklicken kann (wie „Passt dazu“) */
-  .steckbrief.einordnung { padding: 0; border: 0; border-radius: 0; background: none; }
+  .steckbrief.einordnung dl { padding: 0; border: 0; border-radius: 0; background: none; }
   .seite { display: contents; }
   .steckbrief.einordnung, .verwandt { order: 1; }
   .autor { order: 2; }
 }
 
-.steckbrief { margin: 0; padding: var(--a4); background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--radius); font-size: var(--s-klein); }
+/* Überschrift über dem Kasten, links bündig wie „Passt dazu“; der Rahmen umschließt nur die Angaben */
+.steckbrief { margin: 0; font-size: var(--s-klein); }
 .steckbrief h2, .verwandt h2 { margin: 0 0 var(--a2); font-weight: var(--halbfett); font-size: var(--s-beschriftung); color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
-.steckbrief dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: var(--a2) var(--a4); }
+.steckbrief dl { margin: 0; padding: var(--a4); background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--radius); display: grid; grid-template-columns: auto 1fr; gap: var(--a2) var(--a4); }
 .steckbrief dt { color: var(--leise); }
 .steckbrief dd { margin: 0; }
 .verwandt ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--a2); }
@@ -274,7 +275,8 @@ main { max-width: 1240px; margin: 0 auto; padding: var(--a4) var(--a4) var(--a7)
   .spalten { display: block; }
   .seite { display: none !important; }
   .druck-steckbrief { display: block; margin-bottom: 0.8rem; }
-  .druck-steckbrief .steckbrief { display: inline-block; vertical-align: top; width: calc(50% - 0.35rem); margin: 0 0.5rem 0.5rem 0; padding: 0.5rem 0.7rem; break-inside: avoid; }
+  .druck-steckbrief .steckbrief { display: inline-block; vertical-align: top; width: calc(50% - 0.35rem); margin: 0 0.5rem 0.5rem 0; break-inside: avoid; }
+  .druck-steckbrief .steckbrief dl { padding: 0.5rem 0.7rem; }
   .druck-steckbrief .steckbrief:last-child { margin-right: 0; }
   .hauptbild { max-height: 7cm; margin-bottom: 0.8rem; }
   .prosa { max-width: none; }
