@@ -93,7 +93,7 @@ input.suche:focus { outline: none; border-color: var(--akzent); } /* beim Tippen
 .inhalt { display: grid; grid-template-columns: 250px 1fr; gap: var(--a5); align-items: start; }
 .inhalt.ohne-filter { grid-template-columns: 1fr; } /* „Alle“: keine Seitenleiste, Ergebnisse volle Breite */
 .filter[hidden] { display: none; }
-.filter { position: sticky; top: 4.5rem; max-height: calc(100vh - 5.5rem); overflow-y: auto; }
+.filter { position: sticky; top: 4.5rem; max-height: calc(100vh - 5.5rem); overflow-y: auto; padding-top: var(--a2); } /* erste Überschrift auf einer Linie mit „22 Einträge“ */
 .filter fieldset { border: 0; margin: 0 0 var(--a4); padding: 0; }
 .filter legend { font-weight: var(--halbfett); font-size: var(--s-beschriftung); margin-bottom: var(--a2); color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
 .filterknopf, .filterzeile .zuruecksetzen { display: none; }
@@ -148,7 +148,7 @@ input.suche:focus { outline: none; border-color: var(--akzent); } /* beim Tippen
   .inhalt { grid-template-columns: 1fr; gap: var(--a2); }
   /* Suchfeld schmaler; Schrift nicht unter 16px, sonst zoomt das iPhone beim Antippen hinein */
   .suche { font-size: var(--s-text); padding: var(--a2) var(--a3); }
-  .filter { position: static; max-height: none; }
+  .filter { position: static; max-height: none; padding-top: 0; }
   /* Zurücksetzen neben dem Filterknopf statt über den Ergebnissen (in „Alle“ gibt es keine Filterleiste, dort bleibt er oben) */
   .filterzeile { display: flex; align-items: center; gap: var(--a3); }
   .filterzeile .zuruecksetzen { display: inline; flex: none; }
