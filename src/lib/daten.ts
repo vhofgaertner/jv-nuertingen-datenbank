@@ -175,7 +175,8 @@ export async function fuerKatalog(e: Eintrag): Promise<KatalogEintrag> {
     typ: e.collection,
     typName: typName(e.collection),
     titel: d.titel.trim(),
-    kurz: hatKurz ? d.kurz || anriss(e.body) : details.join(' · '),
+    // Ohne Kurzbeschreibungsfeld (Techniken) stehen die Angaben (deutscher Name) auf der Karte; fehlen sie, der Anfang der Beschreibung
+    kurz: hatKurz ? d.kurz || anriss(e.body) : details.join(' · ') || anriss(e.body),
     link: eintragLink(e),
     vorschau,
     hatVideo: d.videos.length > 0,
