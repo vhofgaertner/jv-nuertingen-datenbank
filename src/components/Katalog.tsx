@@ -168,9 +168,13 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
 
       <div className={`inhalt${hatFilter ? '' : ' ohne-filter'}`}>
         <aside className="filter" hidden={!hatFilter}>
-          <button type="button" className="filterknopf" aria-expanded={filterOffen} onClick={() => setFilterOffen((o) => !o)}>
-            Filter {anzahlAktiv > 0 && <span className="anzahl">{anzahlAktiv}</span>} {filterOffen ? '▲' : '▼'}
-          </button>
+          {/* Handy: Filterknopf, daneben Zurücksetzen (am PC steht Zurücksetzen über den Ergebnissen) */}
+          <div className="filterzeile">
+            <button type="button" className="filterknopf" aria-expanded={filterOffen} onClick={() => setFilterOffen((o) => !o)}>
+              Filter {anzahlAktiv > 0 && <span className="anzahl">{anzahlAktiv}</span>} {filterOffen ? '▲' : '▼'}
+            </button>
+            {(q || anzahlAktiv > 0) && <button type="button" className="link zuruecksetzen" onClick={zuruecksetzen}>Zurücksetzen</button>}
+          </div>
           {/* Handy, Filter zugeklappt: gewählte Filter trotzdem zeigen, mit × zum Entfernen */}
           {!filterOffen && anzahlAktiv > 0 && (
             <div className="chips aktiv">
@@ -210,7 +214,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
             <span>{treffer.length} {treffer.length === 1 ? 'Eintrag' : 'Einträge'}</span>
             <span className="aktionen">
               {/* Platz immer freihalten, damit die Zeile nicht springt, wenn der Knopf erscheint */}
-              <button type="button" className="link" onClick={zuruecksetzen} style={{ visibility: q || anzahlAktiv > 0 ? 'visible' : 'hidden' }}>Zurücksetzen</button>
+              <button type="button" className="link zuruecksetzen" onClick={zuruecksetzen} style={{ visibility: q || anzahlAktiv > 0 ? 'visible' : 'hidden' }}>Zurücksetzen</button>
               <span className="umschalter" role="group" aria-label="Ansicht">
                 <button type="button" className={ansicht === 'kacheln' ? 'an' : ''} aria-pressed={ansicht === 'kacheln'} onClick={() => ansichtWaehlen('kacheln')} title="Kachelansicht">
                   <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z" /></svg>

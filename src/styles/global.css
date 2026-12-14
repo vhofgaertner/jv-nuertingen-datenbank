@@ -65,7 +65,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 .filter { position: sticky; top: 4.5rem; max-height: calc(100vh - 5.5rem); overflow-y: auto; }
 .filter fieldset { border: 0; margin: 0 0 1rem; padding: 0; }
 .filter legend { font-weight: 600; font-size: 0.8rem; margin-bottom: 0.35rem; color: var(--leise); text-transform: uppercase; letter-spacing: 0.04em; }
-.filterknopf { display: none; }
+.filterknopf, .filterzeile .zuruecksetzen { display: none; }
 .chips.aktiv { display: none; } /* nur auf dem Handy bei zugeklappten Filtern */
 .ergebniskopf { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.8rem; color: var(--leise); }
 .aktionen { display: flex; gap: 0.8rem; align-items: center; }
@@ -118,7 +118,11 @@ main { max-width: 1240px; margin: 0 auto; padding: 1rem 1rem 3rem; }
 @media (max-width: 800px) {
   .inhalt { grid-template-columns: 1fr; gap: 0.6rem; }
   .filter { position: static; max-height: none; }
-  .filterknopf { display: block; width: 100%; text-align: left; padding: 0.55rem 0.9rem; border: 1px solid var(--linie); background: var(--flaeche); border-radius: var(--radius); font-weight: 600; }
+  /* Zurücksetzen neben dem Filterknopf statt über den Ergebnissen (in „Alle“ gibt es keine Filterleiste, dort bleibt er oben) */
+  .filterzeile { display: flex; align-items: center; gap: 0.8rem; }
+  .filterzeile .zuruecksetzen { display: inline; flex: none; }
+  .inhalt:not(.ohne-filter) .ergebniskopf .zuruecksetzen { display: none; }
+  .filterknopf { display: block; flex: 1; text-align: left; padding: 0.55rem 0.9rem; border: 1px solid var(--linie); background: var(--flaeche); border-radius: var(--radius); font-weight: 600; }
   /* Einstellung kompakt: ohne Überschriften und ohne „Alle“ – nichts gewählt heißt alle, wie bei den übrigen Filtern */
   .einstellung { gap: 0.4rem 0.9rem; margin-bottom: 0.7rem; }
   .einstellung-name, .einstellung .chip.alle { display: none; }
