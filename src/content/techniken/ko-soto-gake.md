@@ -1,0 +1,17 @@
+---
+titel: Ko-soto-gake
+autor: Valentin Hofgärtner
+deutsch: Kleiner Außenhaken
+videos:
+  - url: https://www.youtube.com/watch?v=8b6kY4s4zH4
+    titel: Demonstration von Ko-soto-gake des Kodokan
+gruppe: Nage-waza
+untergruppe: Ashi-waza
+alter:
+  - Kinder
+  - Jugendliche
+  - Erwachsene
+niveau:
+  - Fortgeschrittene
+entwurf: false
+---

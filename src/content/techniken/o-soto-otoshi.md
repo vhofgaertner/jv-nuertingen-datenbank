@@ -1,0 +1,16 @@
+---
+titel: O-soto-otoshi
+autor: Valentin Hofgärtner
+deutsch: Großer Außen-Fallwurf
+videos:
+  - url: https://www.youtube.com/watch?v=2DsVvDw7b8g
+    titel: Demonstration von O-soto-otoshi des Kodokan
+gruppe: Nage-waza
+untergruppe: Ashi-waza
+alter:
+  - Jugendliche
+  - Erwachsene
+niveau:
+  - Fortgeschrittene
+entwurf: false
+---
