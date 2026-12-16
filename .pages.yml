@@ -103,7 +103,7 @@ content:
         label: Technikgruppe
         type: select
         required: true
-        options: { values: [Nage-waza, Katame-waza, Ukemi] }
+        options: { values: [Nage-waza, Katame-waza, Ukemi, Kumi-kata] }
       - name: untergruppe
         label: Untergruppe
         type: select
