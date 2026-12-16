@@ -113,7 +113,7 @@ content:
         label: Art
         type: select
         description: 'Grundform = eine der Kodokan-Techniken. Variante = abgewandelte Form mit eigenem Namen (z. B. Mollai-Abtaucher). Konter = Antwort auf einen Angriff (z. B. O-soto-gaeshi, Hubschrauber). Mehrfachauswahl möglich.'
-        options: { multiple: true, values: [Grundform, Variante, Konter, Kombination, Umdreher, Befreiung] }
+        options: { multiple: true, values: [Grundform, Variante, Konter, Kombination/Finte, Umdreher, Angriff zw. den Beinen, Befreiung] }
       - *alter
       - *niveau
       - *bild
@@ -152,7 +152,7 @@ content:
         label: Judo-Übungsform
         type: select
         description: 'Nur für Judo-Übungen. Bei Athletik leer lassen.'
-        options: { multiple: true, values: [Vorübung, Tandoku-renshu, Uchi-komi, Nage-komi, Kumi-Kata, Angriff zw. den Beinen, Randori] }
+        options: { multiple: true, values: [Vorübung, Tandoku-renshu, Uchi-komi, Nage-komi, Kumi-Kata, Randori] }
       # Nur für Athletik-Übungen. Judo-Übungen lassen das Feld leer.
       - name: koerperbereich
         label: Athletik-Körperbereich

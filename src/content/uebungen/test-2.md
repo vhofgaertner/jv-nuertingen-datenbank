@@ -16,7 +16,6 @@ bereich:
   - Cool-Down
 trainingsform:
   - Vorübung
-  - Angriff zw. den Beinen
 alter:
   - Kinder
 niveau:
