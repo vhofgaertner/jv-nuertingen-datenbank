@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Bergsturm
 videos:
   - url: https://www.youtube.com/watch?v=MGlyKmSuzdc
-    titel: Demonstration von Yama-arashi des Kodokan
+    titel: Kodokan Yama-arashi Demonstration
 gruppe: Nage-waza
 untergruppe: Te-waza
 alter:

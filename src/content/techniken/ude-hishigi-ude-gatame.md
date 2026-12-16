@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Arm-Armhebel
 videos:
   - url: https://www.youtube.com/watch?v=SBf0aTma1VI
-    titel: Demonstration von Ude-hishigi-ude-gatame des Kodokan
+    titel: Kodokan Ude-hishigi-ude-gatame Demonstration
 gruppe: Katame-waza
 untergruppe: Kansetsu-waza
 alter:

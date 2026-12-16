@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Umfassen und Trennen
 videos:
   - url: https://www.youtube.com/watch?v=Hr0cOMGBDYo
-    titel: Demonstration von Daki-wakare des Kodokan
+    titel: Kodokan Daki-wakare Demonstration
 gruppe: Nage-waza
 untergruppe: Yoko-sutemi-waza
 alter:

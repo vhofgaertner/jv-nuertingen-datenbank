@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Schwebezug
 videos:
   - url: https://www.youtube.com/watch?v=6H5tmncOY4Q
-    titel: Demonstration von Uki-otoshi des Kodokan
+    titel: Kodokan Uki-otoshi Demonstration
 gruppe: Nage-waza
 untergruppe: Te-waza
 alter:

@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Stoß-Würger
 videos:
   - url: https://www.youtube.com/watch?v=dKKpnD3eLcY
-    titel: Demonstration von Tsukkomi-jime des Kodokan
+    titel: Kodokan Tsukkomi-jime Demonstration
 gruppe: Katame-waza
 untergruppe: Shime-waza
 alter:

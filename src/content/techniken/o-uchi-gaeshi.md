@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Konter gegen die große Innensichel
 videos:
   - url: https://www.youtube.com/watch?v=dCyZTXyjIXE
-    titel: Demonstration von O-uchi-gaeshi des Kodokan
+    titel: Kodokan O-uchi-gaeshi Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
 alter:

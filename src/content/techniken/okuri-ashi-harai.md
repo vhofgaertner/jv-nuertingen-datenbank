@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Doppelter Fußfeger
 videos:
   - url: https://www.youtube.com/watch?v=nw1ZdRjrdRI
-    titel: Demonstration von Okuri-ashi-harai des Kodokan
+    titel: Kodokan Okuri-ashi-harai Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
 alter:

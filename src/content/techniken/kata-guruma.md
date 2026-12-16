@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Schulterrad
 videos:
   - url: https://www.youtube.com/watch?v=cnHRhSy8yi4
-    titel: Demonstration von Kata-guruma des Kodokan
+    titel: Kodokan Kata-guruma Demonstration
 gruppe: Nage-waza
 untergruppe: Te-waza
 alter:

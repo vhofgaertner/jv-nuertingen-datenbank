@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Umgekehrter Kreuzwürger
 videos:
   - url: https://www.youtube.com/watch?v=t3tQriIPdlI
-    titel: Demonstration von Gyaku-juji-jime des Kodokan
+    titel: Kodokan Gyaku-juji-jime Demonstration
 gruppe: Katame-waza
 untergruppe: Shime-waza
 alter:

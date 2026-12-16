@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Rumpf-Würger
 videos:
   - url: https://www.youtube.com/watch?v=D_0fFcoIbvY
-    titel: Demonstration von Do-jime des Kodokan
+    titel: Kodokan Do-jime Demonstration
 gruppe: Katame-waza
 untergruppe: Shime-waza
 alter:

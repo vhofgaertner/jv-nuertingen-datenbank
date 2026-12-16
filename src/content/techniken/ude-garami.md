@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Armbeugehebel
 videos:
   - url: https://www.youtube.com/watch?v=AIlTvZb4RlE
-    titel: Demonstration von Ude-garami des Kodokan
+    titel: Kodokan Ude-garami Demonstration
 gruppe: Katame-waza
 untergruppe: Kansetsu-waza
 alter:

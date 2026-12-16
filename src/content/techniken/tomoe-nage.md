@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Kopfwurf
 videos:
   - url: https://www.youtube.com/watch?v=880WbHvHv6A
-    titel: Demonstration von Tomoe-nage des Kodokan
+    titel: Kodokan Tomoe-nage Demonstration
 gruppe: Nage-waza
 untergruppe: Ma-sutemi-waza
 alter:

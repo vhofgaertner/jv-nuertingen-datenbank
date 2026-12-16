@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Hebezug-Fußfeger
 videos:
   - url: https://www.youtube.com/watch?v=gGPXvWL8VbE
-    titel: Demonstration von Harai-tsurikomi-ashi des Kodokan
+    titel: Kodokan Harai-tsurikomi-ashi Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
 alter:

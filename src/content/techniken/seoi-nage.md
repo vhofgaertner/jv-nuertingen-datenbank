@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Schulterwurf
 videos:
   - url: https://www.youtube.com/watch?v=zIq0xI0ogxk
-    titel: Demonstration von Seoi-nage des Kodokan
+    titel: Kodokan Seoi-nage Demonstration
 gruppe: Nage-waza
 untergruppe: Te-waza
 alter:

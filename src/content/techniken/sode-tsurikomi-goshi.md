@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Ärmel-Hebezug-Hüftwurf
 videos:
   - url: https://www.youtube.com/watch?v=QsmAxpmYLOI
-    titel: Demonstration von Sode-tsurikomi-goshi des Kodokan
+    titel: Kodokan Sode-tsurikomi-goshi Demonstration
 gruppe: Nage-waza
 untergruppe: Koshi-waza
 alter:

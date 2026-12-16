@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Kleine Innensichel
 videos:
   - url: https://www.youtube.com/watch?v=3Jb3tZvr9Ng
-    titel: Demonstration von Ko-uchi-gari des Kodokan
+    titel: Kodokan Ko-uchi-gari Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
 alter:

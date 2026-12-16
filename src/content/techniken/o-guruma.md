@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Großes Rad
 videos:
   - url: https://www.youtube.com/watch?v=SnZciTAY9vc
-    titel: Demonstration von O-guruma des Kodokan
+    titel: Kodokan O-guruma Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
 alter:

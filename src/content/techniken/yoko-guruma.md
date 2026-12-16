@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Seitenrad
 videos:
   - url: https://www.youtube.com/watch?v=MehP6I5cY2c
-    titel: Demonstration von Yoko-guruma des Kodokan
+    titel: Kodokan Yoko-guruma Demonstration
 gruppe: Nage-waza
 untergruppe: Yoko-sutemi-waza
 alter:

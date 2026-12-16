@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Beinhebel
 videos:
   - url: https://www.youtube.com/watch?v=BWWb0GoAtZw
-    titel: Demonstration von Ashi-garami des Kodokan
+    titel: Kodokan Ashi-garami Demonstration
 gruppe: Katame-waza
 untergruppe: Kansetsu-waza
 alter:

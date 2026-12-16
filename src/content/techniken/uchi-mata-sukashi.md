@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Ausweichen vor dem Innenschenkelwurf
 videos:
   - url: https://www.youtube.com/watch?v=V-RS3uhtVWM
-    titel: Demonstration von Uchi-mata-sukashi des Kodokan
+    titel: Kodokan Uchi-mata-sukashi Demonstration
 gruppe: Nage-waza
 untergruppe: Te-waza
 alter:

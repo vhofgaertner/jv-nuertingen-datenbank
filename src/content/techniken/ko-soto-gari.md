@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Kleine Außensichel
 videos:
   - url: https://www.youtube.com/watch?v=jeQ541ScLB4
-    titel: Demonstration von Ko-soto-gari des Kodokan
+    titel: Kodokan Ko-soto-gari Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
 alter:

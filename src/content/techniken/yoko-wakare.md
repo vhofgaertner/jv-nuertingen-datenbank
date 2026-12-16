@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Seitliches Trennen
 videos:
   - url: https://www.youtube.com/watch?v=bp1tscHlePI
-    titel: Demonstration von Yoko-wakare des Kodokan
+    titel: Kodokan Yoko-wakare Demonstration
 gruppe: Nage-waza
 untergruppe: Yoko-sutemi-waza
 alter:

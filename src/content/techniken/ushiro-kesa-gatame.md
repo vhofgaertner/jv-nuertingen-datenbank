@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Umgekehrter Schärpen-Haltegriff
 videos:
   - url: https://www.youtube.com/watch?v=SBapox2M2dE
-    titel: Demonstration von Ushiro-kesa-gatame des Kodokan
+    titel: Kodokan Ushiro-kesa-gatame Demonstration
 gruppe: Katame-waza
 untergruppe: Osaekomi-waza
 alter:

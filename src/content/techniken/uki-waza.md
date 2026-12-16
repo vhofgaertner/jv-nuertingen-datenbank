@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Schwebewurf
 videos:
   - url: https://www.youtube.com/watch?v=weVOpJ63gII
-    titel: Demonstration von Uki-waza des Kodokan
+    titel: Kodokan Uki-waza Demonstration
 gruppe: Nage-waza
 untergruppe: Yoko-sutemi-waza
 alter:

@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Hebezug-Hüftwurf
 videos:
   - url: https://www.youtube.com/watch?v=McfzA0yRVt4
-    titel: Demonstration von Tsurikomi-goshi des Kodokan
+    titel: Kodokan Tsurikomi-goshi Demonstration
 gruppe: Nage-waza
 untergruppe: Koshi-waza
 alter:

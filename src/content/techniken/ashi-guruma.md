@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Beinrad
 videos:
   - url: https://www.youtube.com/watch?v=ROeayhvom9U
-    titel: Demonstration von Ashi-guruma des Kodokan
+    titel: Kodokan Ashi-guruma Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
 alter:

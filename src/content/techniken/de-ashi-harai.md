@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Fußfeger
 videos:
   - url: https://www.youtube.com/watch?v=4BUUvqxi_Kk
-    titel: Demonstration von De-ashi-harai des Kodokan
+    titel: Kodokan De-ashi-harai Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
 alter:

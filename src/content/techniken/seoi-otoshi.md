@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Schulter-Fallwurf
 videos:
   - url: https://www.youtube.com/watch?v=vu1TMVNnq34
-    titel: Demonstration von Seoi-otoshi des Kodokan
+    titel: Kodokan Seoi-otoshi Demonstration
 gruppe: Nage-waza
 untergruppe: Te-waza
 alter:

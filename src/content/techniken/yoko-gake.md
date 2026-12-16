@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Seitenhaken
 videos:
   - url: https://www.youtube.com/watch?v=tP1Sj1uDfSo
-    titel: Demonstration von Yoko-gake des Kodokan
+    titel: Kodokan Yoko-gake Demonstration
 gruppe: Nage-waza
 untergruppe: Yoko-sutemi-waza
 alter:

@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Schwalbenkonter
 videos:
   - url: https://www.youtube.com/watch?v=GwweWqqFB5g
-    titel: Demonstration von Tsubame-gaeshi des Kodokan
+    titel: Kodokan Tsubame-gaeshi Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
 alter:

@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Spring-Einrollwurf
 videos:
   - url: https://www.youtube.com/watch?v=6CRBGLGz9j8
-    titel: Demonstration von Hane-makikomi des Kodokan
+    titel: Kodokan Hane-makikomi Demonstration
 gruppe: Nage-waza
 untergruppe: Yoko-sutemi-waza
 alter:

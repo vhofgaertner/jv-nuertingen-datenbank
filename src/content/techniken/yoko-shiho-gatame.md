@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Seitlicher Vierer-Haltegriff
 videos:
   - url: https://www.youtube.com/watch?v=TT7XJVSEQxA
-    titel: Demonstration von Yoko-shiho-gatame des Kodokan
+    titel: Kodokan Yoko-shiho-gatame Demonstration
 gruppe: Katame-waza
 untergruppe: Osaekomi-waza
 alter:

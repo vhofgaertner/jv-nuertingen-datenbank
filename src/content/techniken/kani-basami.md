@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Krebsschere
 videos:
   - url: https://www.youtube.com/watch?v=OR-HGHnarYc
-    titel: Demonstration von Kani-basami des Kodokan
+    titel: Kodokan Kani-basami Demonstration
 gruppe: Nage-waza
 untergruppe: Yoko-sutemi-waza
 alter:

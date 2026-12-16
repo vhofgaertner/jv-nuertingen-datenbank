@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Reissack-Umkehrwurf
 videos:
   - url: https://www.youtube.com/watch?v=TmTWgrmViZc
-    titel: Demonstration von Tawara-gaeshi des Kodokan
+    titel: Kodokan Tawara-gaeshi Demonstration
 gruppe: Nage-waza
 untergruppe: Ma-sutemi-waza
 alter:

@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Innenschenkelwurf
 videos:
   - url: https://www.youtube.com/watch?v=iUpSu5J-bgw
-    titel: Demonstration von Uchi-mata des Kodokan
+    titel: Kodokan Uchi-mata Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
 alter:

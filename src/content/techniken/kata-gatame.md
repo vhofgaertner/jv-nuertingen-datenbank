@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Schulter-Haltegriff
 videos:
   - url: https://www.youtube.com/watch?v=zQR3IOXxO_Q
-    titel: Demonstration von Kata-gatame des Kodokan
+    titel: Kodokan Kata-gatame Demonstration
 gruppe: Katame-waza
 untergruppe: Osaekomi-waza
 alter:

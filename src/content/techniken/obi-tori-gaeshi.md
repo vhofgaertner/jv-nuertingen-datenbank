@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Gürtelgriff-Umkehrwurf
 videos:
   - url: https://www.youtube.com/watch?v=bpc82SrunUU
-    titel: Demonstration von Obi-tori-gaeshi des Kodokan
+    titel: Kodokan Obi-tori-gaeshi Demonstration
 gruppe: Nage-waza
 untergruppe: Te-waza
 alter:

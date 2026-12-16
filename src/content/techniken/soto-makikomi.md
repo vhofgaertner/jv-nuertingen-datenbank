@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Außen-Einrollwurf
 videos:
   - url: https://www.youtube.com/watch?v=bWG9O1BVKtQ
-    titel: Demonstration von Soto-makikomi des Kodokan
+    titel: Kodokan Soto-makikomi Demonstration
 gruppe: Nage-waza
 untergruppe: Yoko-sutemi-waza
 alter:

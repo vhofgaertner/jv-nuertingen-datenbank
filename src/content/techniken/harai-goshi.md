@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Hüftfeger
 videos:
   - url: https://www.youtube.com/watch?v=qTo8HlAAkOo
-    titel: Demonstration von Harai-goshi des Kodokan
+    titel: Kodokan Harai-goshi Demonstration
 gruppe: Nage-waza
 untergruppe: Koshi-waza
 alter:

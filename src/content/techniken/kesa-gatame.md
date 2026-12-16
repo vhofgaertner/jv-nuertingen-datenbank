@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Schärpen-Haltegriff
 videos:
   - url: https://www.youtube.com/watch?v=NDaQuJOFBYk
-    titel: Demonstration von Kesa-gatame des Kodokan
+    titel: Kodokan Kesa-gatame Demonstration
 gruppe: Katame-waza
 untergruppe: Osaekomi-waza
 alter:

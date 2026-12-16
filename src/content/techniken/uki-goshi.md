@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Hüftschwung
 videos:
   - url: https://www.youtube.com/watch?v=bPKwtB4lyOQ
-    titel: Demonstration von Uki-goshi des Kodokan
+    titel: Kodokan Uki-goshi Demonstration
 gruppe: Nage-waza
 untergruppe: Koshi-waza
 alter:

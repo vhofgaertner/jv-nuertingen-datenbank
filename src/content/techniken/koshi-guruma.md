@@ -4,7 +4,7 @@ autor: Valentin Hofgärtner
 deutsch: Hüftrad
 videos:
   - url: https://www.youtube.com/watch?v=SU7Id6uVJ44
-    titel: Demonstration von Koshi-guruma des Kodokan
+    titel: Kodokan Koshi-guruma Demonstration
 gruppe: Nage-waza
 untergruppe: Koshi-waza
 alter:
