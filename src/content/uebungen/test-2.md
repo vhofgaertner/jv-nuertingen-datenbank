@@ -16,7 +16,6 @@ bereich:
   - Cool-Down
 trainingsform:
   - Vorübung
-  - Kombinationen/Finten
   - Angriff zw. den Beinen
 alter:
   - Kinder

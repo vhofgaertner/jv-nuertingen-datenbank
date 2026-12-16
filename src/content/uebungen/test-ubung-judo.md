@@ -14,7 +14,6 @@ trainingsform:
   - Uchi-komi
   - Nage-komi
   - Kumi-Kata
-  - Kombinationen/Finten
   - Angriff zw. den Beinen
   - Randori
 alter:
