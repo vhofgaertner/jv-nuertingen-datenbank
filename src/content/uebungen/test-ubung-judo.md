@@ -15,9 +15,6 @@ trainingsform:
   - Nage-komi
   - Kumi-Kata
   - Kombinationen/Finten
-  - Blocken/Konter
-  - Befreiung
-  - Umdreher
   - Angriff zw. den Beinen
   - Randori
 alter:
