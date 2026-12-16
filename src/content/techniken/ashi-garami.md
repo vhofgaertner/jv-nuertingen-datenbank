@@ -7,6 +7,8 @@ videos:
     titel: Kodokan Ashi-garami Demonstration
 gruppe: Katame-waza
 untergruppe: Kansetsu-waza
+art:
+  - Grundform
 alter:
   - Erwachsene
 niveau:

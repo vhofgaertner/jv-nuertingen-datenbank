@@ -7,6 +7,9 @@ videos:
     titel: Kodokan Utsuri-goshi Demonstration
 gruppe: Nage-waza
 untergruppe: Koshi-waza
+art:
+  - Grundform
+  - Konter
 alter:
   - Jugendliche
   - Erwachsene

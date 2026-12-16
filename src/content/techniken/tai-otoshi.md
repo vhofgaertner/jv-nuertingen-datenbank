@@ -7,6 +7,8 @@ videos:
     titel: Kodokan Tai-otoshi Demonstration
 gruppe: Nage-waza
 untergruppe: Te-waza
+art:
+  - Grundform
 alter:
   - Kinder
   - Jugendliche

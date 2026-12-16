@@ -16,7 +16,9 @@
 #  So muss niemand an der Beschreibung vorbeiscrollen, um die Pflichtfelder zu finden.
 #
 #  Einordnungsregel:
-#  - Technik  = die Grundform einer benannten Technik (O-goshi, Mae-ukemi, Kesa-gatame, ...)
+#  - Technik  = alles mit eigenem Namen, das man als Technik beibringt: Kodokan-Grundformen
+#               (O-goshi, Mae-ukemi, Kesa-gatame, ...), Varianten, Konter, Umdreher, Befreiungen.
+#               Feld „Art“ sagt, was davon. Beteiligte Grundtechniken unter „Passende Techniken“ verlinken.
 #  - Übung    = alles, womit man etwas trainiert (Vorübungen, Liegestützen)
 #  - Spiel    = hat Spielidee, Regeln oder Sieger (Fangspiel, Raufspiel, ...)
 # ─────────────────────────────────────────────────────────────────────────────
@@ -106,6 +108,12 @@ content:
         label: Untergruppe
         type: select
         options: { values: [Te-waza, Koshi-waza, Ashi-waza, Ma-sutemi-waza, Yoko-sutemi-waza, Osaekomi-waza, Shime-waza, Kansetsu-waza] }
+      # Wie die Technik entsteht. Die Technikgruppe sagt dagegen, was am Ende passiert (Wurf oder Bodentechnik).
+      - name: art
+        label: Art
+        type: select
+        description: 'Grundform = eine der Kodokan-Techniken. Variante = abgewandelte Form mit eigenem Namen (z. B. Mollai-Abtaucher). Konter = Antwort auf einen Angriff (z. B. O-soto-gaeshi, Hubschrauber). Mehrfachauswahl möglich.'
+        options: { multiple: true, values: [Grundform, Variante, Konter, Kombination, Umdreher, Befreiung] }
       - *alter
       - *niveau
       - *bild

@@ -7,6 +7,8 @@ videos:
     titel: Kodokan O-uchi-gari Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
+art:
+  - Grundform
 alter:
   - Kinder
   - Jugendliche

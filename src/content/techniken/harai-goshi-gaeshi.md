@@ -7,6 +7,9 @@ videos:
     titel: Kodokan Harai-goshi-gaeshi Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
+art:
+  - Grundform
+  - Konter
 alter:
   - Jugendliche
   - Erwachsene

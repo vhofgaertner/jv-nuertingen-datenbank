@@ -15,7 +15,7 @@ niveau:
 verwandteSpiele:
   - src/content/spiele/schildkroete-umdrehen.md
 verwandteTechniken:
-  - src/content/techniken/test-technik.md
+  - src/content/techniken/o-soto-gari.md
 entwurf: false
 faehigkeiten: []
 verwandteUebungen: []

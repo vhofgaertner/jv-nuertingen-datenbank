@@ -7,6 +7,8 @@ videos:
     titel: Kodokan Kata-guruma Demonstration
 gruppe: Nage-waza
 untergruppe: Te-waza
+art:
+  - Grundform
 alter:
   - Kinder
   - Jugendliche

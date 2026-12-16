@@ -7,6 +7,8 @@ videos:
     titel: Kodokan Tomoe-nage Demonstration
 gruppe: Nage-waza
 untergruppe: Ma-sutemi-waza
+art:
+  - Grundform
 alter:
   - Jugendliche
   - Erwachsene

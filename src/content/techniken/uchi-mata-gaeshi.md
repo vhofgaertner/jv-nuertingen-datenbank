@@ -7,6 +7,9 @@ videos:
     titel: Kodokan Uchi-mata-gaeshi Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
+art:
+  - Grundform
+  - Konter
 alter:
   - Jugendliche
   - Erwachsene

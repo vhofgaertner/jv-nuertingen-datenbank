@@ -7,6 +7,8 @@ videos:
     titel: Kodokan Okuri-eri-jime Demonstration
 gruppe: Katame-waza
 untergruppe: Shime-waza
+art:
+  - Grundform
 alter:
   - Jugendliche
   - Erwachsene

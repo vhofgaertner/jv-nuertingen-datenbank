@@ -7,6 +7,8 @@ videos:
     titel: Kodokan Uki-otoshi Demonstration
 gruppe: Nage-waza
 untergruppe: Te-waza
+art:
+  - Grundform
 alter:
   - Jugendliche
   - Erwachsene

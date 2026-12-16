@@ -7,6 +7,9 @@ videos:
     titel: Kodokan Uchi-mata-sukashi Demonstration
 gruppe: Nage-waza
 untergruppe: Te-waza
+art:
+  - Grundform
+  - Konter
 alter:
   - Jugendliche
   - Erwachsene

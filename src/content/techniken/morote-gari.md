@@ -7,6 +7,8 @@ videos:
     titel: Kodokan Morote-gari Demonstration
 gruppe: Nage-waza
 untergruppe: Te-waza
+art:
+  - Grundform
 alter:
   - Jugendliche
   - Erwachsene

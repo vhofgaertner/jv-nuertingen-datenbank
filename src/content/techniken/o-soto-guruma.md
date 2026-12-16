@@ -7,6 +7,8 @@ videos:
     titel: Kodokan O-soto-guruma Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
+art:
+  - Grundform
 alter:
   - Jugendliche
   - Erwachsene

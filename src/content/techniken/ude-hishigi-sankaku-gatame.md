@@ -7,6 +7,8 @@ videos:
     titel: Kodokan Ude-hishigi-sankaku-gatame Demonstration
 gruppe: Katame-waza
 untergruppe: Kansetsu-waza
+art:
+  - Grundform
 alter:
   - Jugendliche
   - Erwachsene

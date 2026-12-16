@@ -7,6 +7,8 @@ videos:
     titel: Kodokan Hadaka-jime Demonstration
 gruppe: Katame-waza
 untergruppe: Shime-waza
+art:
+  - Grundform
 alter:
   - Jugendliche
   - Erwachsene

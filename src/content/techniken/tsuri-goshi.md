@@ -7,6 +7,8 @@ videos:
     titel: Kodokan Tsuri-goshi Demonstration
 gruppe: Nage-waza
 untergruppe: Koshi-waza
+art:
+  - Grundform
 alter:
   - Kinder
   - Jugendliche

@@ -7,6 +7,8 @@ videos:
     titel: Kodokan De-ashi-harai Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
+art:
+  - Grundform
 alter:
   - Kinder
   - Jugendliche

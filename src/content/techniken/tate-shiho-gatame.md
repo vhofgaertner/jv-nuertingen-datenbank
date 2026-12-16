@@ -7,6 +7,8 @@ videos:
     titel: Kodokan Tate-shiho-gatame Demonstration
 gruppe: Katame-waza
 untergruppe: Osaekomi-waza
+art:
+  - Grundform
 alter:
   - Kinder
   - Jugendliche

@@ -7,6 +7,8 @@ videos:
     titel: Kodokan Uki-waza Demonstration
 gruppe: Nage-waza
 untergruppe: Yoko-sutemi-waza
+art:
+  - Grundform
 alter:
   - Jugendliche
   - Erwachsene

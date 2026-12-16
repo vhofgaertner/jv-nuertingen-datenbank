@@ -7,6 +7,8 @@ videos:
     titel: Kodokan Do-jime Demonstration
 gruppe: Katame-waza
 untergruppe: Shime-waza
+art:
+  - Grundform
 alter:
   - Erwachsene
 niveau:

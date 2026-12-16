@@ -7,6 +7,8 @@ videos:
     titel: Kodokan O-soto-otoshi Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
+art:
+  - Grundform
 alter:
   - Jugendliche
   - Erwachsene

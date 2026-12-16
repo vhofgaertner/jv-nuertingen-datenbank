@@ -7,6 +7,8 @@ videos:
     titel: Kodokan Ushiro-kesa-gatame Demonstration
 gruppe: Katame-waza
 untergruppe: Osaekomi-waza
+art:
+  - Grundform
 alter:
   - Kinder
   - Jugendliche

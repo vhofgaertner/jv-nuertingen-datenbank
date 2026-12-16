@@ -7,6 +7,8 @@ videos:
     titel: Kodokan Sasae-tsurikomi-ashi Demonstration
 gruppe: Nage-waza
 untergruppe: Ashi-waza
+art:
+  - Grundform
 alter:
   - Kinder
   - Jugendliche
