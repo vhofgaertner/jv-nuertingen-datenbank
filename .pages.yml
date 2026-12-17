@@ -57,7 +57,7 @@ content:
         label: Spielform
         type: select
         required: true
-        options: { multiple: true, values: [Fangen, Kämpfen, Ball, Staffel, Kooperation, Entspannung, Reaktion, Bewegungsgeschichte, Sonstiges] }
+        options: { multiple: true, values: [Fangen, Kämpfen, Ball, Staffel, Kooperation, Entspannung, Reaktion, Fallschule, Bewegungsgeschichte, Sonstiges] }
       - &gruppengroesse { name: gruppengroesse, label: Gruppengröße, type: select, options: { multiple: true, values: [alleine, zu zweit, Kleingruppe, Großgruppe] }, required: true }
       - &faehigkeiten
         name: faehigkeiten
