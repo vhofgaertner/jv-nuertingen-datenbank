@@ -36,7 +36,11 @@ function regel(f: Feld): z.ZodType {
     case 'reference': r = z.string().transform((s) => s.replace(/^.*\//, '').replace(/\.md$/, '')); break;
     default: r = z.string(); // string, text, image
   }
-  if (mehrfach(f)) return z.array(r).default([]); // damit astro immer saubere liste bekommt, auch wenn bei Auswahlmöglichkeiten oder freien Einträgen nichts ausgewählt/eingetragen wurde
+  if (mehrfach(f))
+    // Pflichtfeld: mindestens ein Wert. Sonst leere Liste als Vorgabe, damit Astro immer eine saubere Liste bekommt
+    return f.required
+      ? z.array(r, { error: `„${f.label ?? f.name}“ ist ein Pflichtfeld` }).min(1, `„${f.label ?? f.name}“ ist ein Pflichtfeld: mindestens eine Angabe auswählen`)
+      : z.array(r).default([]);
   return f.required ? r : r.optional().nullable();
 }
 

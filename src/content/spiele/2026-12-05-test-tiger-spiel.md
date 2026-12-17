@@ -15,7 +15,10 @@ niveau:
 verwandteSpiele:
   - src/content/spiele/schildkroete-umdrehen.md
 entwurf: false
-gruppengroesse: []
+spielform:
+  - Sonstiges
+gruppengroesse:
+  - Großgruppe
 verwandteTechniken: []
 verwandteUebungen: []
 ---

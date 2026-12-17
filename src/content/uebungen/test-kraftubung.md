@@ -21,12 +21,14 @@ koerperbereich:
   - Ganzkörper
 alter:
   - Kinder
+niveau:
+  - Einsteiger
+  - Fortgeschrittene
 gruppengroesse:
   - alleine
 dauer: 2
 entwurf: false
 trainingsform: []
-niveau: []
 verwandteTechniken: []
 verwandteSpiele: []
 verwandteUebungen: []
