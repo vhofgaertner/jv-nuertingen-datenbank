@@ -1,5 +1,5 @@
 ---
-titel: Spiel von 2. E-mail erstellt
+titel: test Spiel von 2. E-mail erstellt
 autor: Valentin Hofgärtner
 kurz: Mal schauen ob das klappt.
 spielform:

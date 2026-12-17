@@ -1,5 +1,5 @@
 ---
-titel: neuer Test für Quelle
+titel: Test für Quelle
 spielform:
   - Kämpfen
 gruppengroesse:
