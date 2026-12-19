@@ -3,7 +3,6 @@ titel: Das Förderband
 kurz: Mehrere Kinder liegen nebeneinander und rollen in dieselbe Richtung. Ein Kind liegt quer obendrauf und wird transportiert.
 spielform:
   - Kooperation
-  - Bewegungsgeschichte
 gruppengroesse:
   - Kleingruppe
 faehigkeiten:

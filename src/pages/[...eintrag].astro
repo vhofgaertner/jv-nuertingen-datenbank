@@ -24,7 +24,7 @@ const abschnitte = textFelder(e.collection)
 
 // Die Angaben sind nach drei Fragen geordnet:
 //  Für wen?            → Kopfzeile unter dem Titel: die Einstellung aus der Übersicht (Altersgruppe, Niveau)
-//  Was brauche ich?    → Kasten „Organisation“: Gruppengröße, Dauer, Material
+//  Was brauche ich?    → Kasten „Organisation“: Durchführung (gruppengroesse), Dauer, Material
 //  Was ist es / trainiert es? → Kasten „Einordnung“: alle übrigen Angaben, Fähigkeiten zuletzt
 // Reihenfolge innerhalb von Kopf und Organisation fest, unabhängig von .pages.yml
 const ALLGEMEIN = filterListe().filter((f) => !f.nurFuer).map((f) => f.key);

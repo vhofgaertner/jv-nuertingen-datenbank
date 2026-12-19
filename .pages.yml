@@ -57,8 +57,8 @@ content:
         label: Spielform
         type: select
         required: true
-        options: { multiple: true, values: [Fangen, Kämpfen, Ball, Staffel, Kooperation, Entspannung, Reaktion, Fallschule, Bewegungsgeschichte, Sonstiges] }
-      - &gruppengroesse { name: gruppengroesse, label: Gruppengröße, type: select, options: { multiple: true, values: [alleine, zu zweit, Kleingruppe, Großgruppe] }, required: true }
+        options: { multiple: true, values: [Fangen, Kämpfen, Ball, Staffel, Kooperation, Entspannung, Reaktion, Fallschule, Bewegungsgeschichte, Kennenlernen/Auflockerung, Sonstiges] }
+      - &gruppengroesse { name: gruppengroesse, label: Durchführung, type: select, options: { multiple: true, values: [alleine, zu zweit, Kleingruppe, Großgruppe] }, description: 'Wie viele üben oder spielen zusammen? Nicht gemeint ist die Größe der Trainingsgruppe: Eine Partnerübung ist "zu zweit", auch wenn viele Paare gleichzeitig üben. Kleingruppe = ca. 3–8, Großgruppe = alle zusammen. Mehrere nur wählen, wenn es wirklich in verschiedenen Größen funktioniert.', required: true }
       - &faehigkeiten
         name: faehigkeiten
         label: Fähigkeiten

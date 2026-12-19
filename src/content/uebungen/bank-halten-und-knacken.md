@@ -28,7 +28,7 @@ verwandteUebungen: []
 entwurf: false
 ---
 
-## Aufbau & Durchführung
+## Aufbau & Ablauf
 
 Uke startet in der Bankposition. Tori arbeitet nacheinander zwei standardisierte Eingänge zum Umdrehen ab (z. B. über Kragen- und Gürtelgriff von der Seite), bevor in ein freies **Boden-Randori** gewechselt wird.
 
