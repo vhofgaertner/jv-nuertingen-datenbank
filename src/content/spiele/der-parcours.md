@@ -5,7 +5,6 @@ spielform:
   - Staffel
 gruppengroesse:
   - Kleingruppe
-  - Großgruppe
 faehigkeiten:
   - Schnelligkeit
   - Koordination

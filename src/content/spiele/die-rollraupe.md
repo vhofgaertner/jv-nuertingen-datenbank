@@ -5,13 +5,13 @@ spielform:
   - Kooperation
 gruppengroesse:
   - Kleingruppe
-  - Großgruppe
 faehigkeiten:
   - Koordination
 alter:
   - Kinder
 niveau:
   - Einsteiger
+  - Fortgeschrittene
 verwandteSpiele:
   - das-foerderband
 autor: Valentin Hofgärtner

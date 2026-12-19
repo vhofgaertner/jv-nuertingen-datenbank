@@ -11,14 +11,12 @@ faehigkeiten:
   - Koordination
   - Taktik
 alter:
-  - Kinder
   - Jugendliche
 niveau:
   - Einsteiger
   - Fortgeschrittene
 material:
   - 2 Weichbodenmatten
-variationen: "- Verschiedene Hilfsmittel zur Verfügung stellen."
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---

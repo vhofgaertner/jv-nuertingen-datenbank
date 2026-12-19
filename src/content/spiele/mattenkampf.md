@@ -19,7 +19,7 @@ material:
   - Weichbodenmatte
 variationen: "- **Jeder gegen jeden:** Alle Kinder sind auf der Matte. Wer als Letzter übrig bleibt, gewinnt."
 verwandteSpiele:
-  - felderkampf
+  - partnerduelle-am-platz
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---

@@ -21,5 +21,5 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 
 - Alle laufen durcheinander.
 - Der Trainer ruft eine Zahl in einer beliebigen Sprache.
-- TN finden sich in Gruppen in dieser Größe zusammen.
+- TN finden sich in Gruppen in der Größe der Zahl zusammen.
 - Jede Gruppe nennt eine Sehenswürdigkeit aus einem Land, in dem die Sprache gesprochen wird.

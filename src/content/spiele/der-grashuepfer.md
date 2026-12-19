@@ -5,10 +5,13 @@ spielform:
   - Kämpfen
   - Fallschule
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Koordination
   - Kraft
+  - Ausdauer
+  - Taktik
 alter:
   - Kinder
 niveau:
@@ -23,8 +26,9 @@ quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 - Alle hüpfen in der Hocke kreuz und quer über die Matte.
 - Treffen zwei aufeinander, legen sie die Handflächen aneinander.
 - Beide versuchen, den anderen durch Schieben nach hinten umzuwerfen.
-- Wer umfällt, rollt nach hinten ab und hüpft weiter.
+- Wer umfällt, macht eine Fallschule rückwärts und hüpft weiter.
 
 ## Hinweise
 
 - Nur mit den Handflächen schieben, nicht schlagen.
+- Der Trick ist nicht unbedingt der stärkere zu sein, sondern es kann auch sinnvoll sein, nachzugeben.

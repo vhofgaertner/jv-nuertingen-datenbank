@@ -12,14 +12,15 @@ faehigkeiten:
 alter:
   - Kinder
   - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene
 variationen: |-
   - Andere Startpositionen, z. B. Bauchlage oder Hocke.
   - Andere Fortbewegungsarten, z. B. krabbeln oder robben.
+  - Der Verlierer fängt.
 autor: Valentin Hofgärtner
-quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 

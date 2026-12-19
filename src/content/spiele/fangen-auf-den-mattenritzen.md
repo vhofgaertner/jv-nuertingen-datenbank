@@ -4,6 +4,7 @@ kurz: Fangspiel, bei dem alle nur auf den Linien zwischen den Matten laufen dür
 spielform:
   - Fangen
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Schnelligkeit
@@ -19,7 +20,7 @@ variationen: |-
   - **Pac-Man:** Der Fänger klappt die Arme wie ein Maul auf und zu.
   - Wer gefangen wird, bleibt an der nächsten Mattenkreuzung stehen und blockiert sie.
 autor: Valentin Hofgärtner
-quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024); ergänzt aus der DJB-Spielesammlung, https://juniorteam.dokume.net/#/spielesammlung
+quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---
 ## Ablauf
 

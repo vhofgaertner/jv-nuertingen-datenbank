@@ -10,6 +10,7 @@ faehigkeiten:
   - Koordination
 alter:
   - Kinder
+  - Jugendliche
 niveau:
   - Einsteiger
   - Fortgeschrittene
@@ -24,7 +25,3 @@ quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 - Die Musik stoppt: Jeder sucht sich so schnell wie möglich einen Partner.
 - Der Trainer sagt eine Aufgabe an, z. B. den Partner im Haltegriff festhalten oder den Partner werfen.
 - Danach geht die Musik wieder an, und die Reise geht weiter.
-
-## Hinweise
-
-- Die Aufgaben an das Können der Gruppe anpassen.

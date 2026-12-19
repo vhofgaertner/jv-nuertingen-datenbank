@@ -21,8 +21,4 @@ quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 - Mehrere Kinder liegen dicht nebeneinander auf der Matte: Das ist das Förderband.
 - Ein Kind legt sich quer über sie.
 - Das Förderband rollt gemeinsam in eine Richtung und transportiert das obere Kind.
-- Danach kommt das nächste Kind nach oben.
-
-## Hinweise
-
-- Langsam und gleichzeitig rollen, damit das obere Kind nicht herunterfällt.
+- Ist es am Ende des Förderbandes angekommen, kommt das nächste Kind nach oben.

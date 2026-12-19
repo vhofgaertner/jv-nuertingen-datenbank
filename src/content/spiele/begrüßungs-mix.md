@@ -1,5 +1,5 @@
 ---
-titel: Begrüßen mal ganz anders
+titel: Begrüßungs-Mix
 kurz: Alle gehen durch den Raum und begrüßen sich auf immer neue, ungewöhnliche Arten.
 spielform:
   - Kennenlernen/Auflockerung
@@ -10,6 +10,7 @@ faehigkeiten:
   - Konzentration
 alter:
   - Kinder
+  - Jugendliche
 niveau:
   - Einsteiger
   - Fortgeschrittene
@@ -18,7 +19,12 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 
-- Alle bewegen sich frei durch den Raum.
+- Durcheinander laufen
 - Der Trainer sagt an, wie sich die Kinder begrüßen, z. B.:
   - sich durch die Beine hindurch die Hand geben
   - den Namen des anderen rückwärts aussprechen
+  - verbeugen
+  - gleichzeitig hochspringen und abklatschen
+  - in die Hocke gehen, gegenseitig umstoßen und Fallschule
+  - links antäuschen, rechts vorbeilaufen
+  - Arme einhacken und gemeinsam im Kreis drehen

@@ -20,8 +20,9 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 
-- Immer zwei Kinder bilden ein Paar.
-- Der Blindenhund krabbelt auf allen vieren. Sein Gürtelknoten ist auf dem Rücken, der Gürtel dient als Leine.
+- zu zweit zusammen
+- Ein Kind ist ein "Blindenhund" krabbelt auf allen vieren. 
+- verwende die Judogürtel als "Leine".
 - Der Partner schließt die Augen und hält sich an der Leine fest.
 - Der Blindenhund führt ihn über die Matte und achtet darauf, dass niemand zusammenstößt.
 - Nach einiger Zeit die Rollen tauschen.

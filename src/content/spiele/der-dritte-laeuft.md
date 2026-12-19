@@ -11,21 +11,23 @@ faehigkeiten:
   - Konzentration
 alter:
   - Kinder
+  - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene
 variationen: |-
-  - **Einfach:** Das aufgesprungene Kind wird als Nächstes gejagt.
   - **Mit Rollentausch:** Das aufgesprungene Kind übernimmt das Fangen.
+  - "Schlagspiel" (nur bei Erwachsenen und wenn alle ausdrücklich zugestimmt haben): statt normales Fangen mit dem gefalteten Gürtel fangen
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 
-- Ein Kind fängt, ein zweites läuft vor ihm weg. Die anderen legen sich zu zweit nebeneinander und bilden so einen großen Kreis.
-- Wird es dem weglaufenden Kind zu eng, legt es sich an eine Seite eines Paares und ist in Sicherheit.
-- Drei sind aber einer zu viel: Wer ganz außen auf der gegenüberliegenden Seite liegt, muss aufspringen und loslaufen.
+- Ein TN fängt, ein zweiter läuft vor ihm weg. Die anderen legen sich über die Matte verteilt zu zweit nebeneinander.
+- Wird es dem weglaufenden zu eng, legt er sich an eine Seite eines Paares und ist in Sicherheit.
+- Drei sind aber einer zu viel: Wer ganz außen auf der gegenüberliegenden Seite liegt, muss aufspringen und abhauen.
 
 ## Hinweise
 
-- Um die Köpfe der liegenden Kinder herumlaufen, nie darüberspringen.
+- Um die Köpfe der liegenden Personen herumlaufen, nie darüberspringen.

@@ -15,7 +15,7 @@ niveau:
   - Fortgeschrittene
 variationen: "- Zum Befreien einen Wurf machen, z. B. O-soto-otoshi oder O-goshi."
 verwandteSpiele:
-  - klofangen
+  - klofange
   - judo-versteinern
 verwandteTechniken:
   - o-soto-otoshi

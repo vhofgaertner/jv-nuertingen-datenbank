@@ -1,9 +1,10 @@
 ---
-titel: Klofangen
+titel: Klofange
 kurz: Wer gefangen wird, wird zum Klo und wartet in der Kniebeuge, bis ein anderes Kind die Spülung drückt und ihn befreit.
 spielform:
   - Fangen
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Schnelligkeit
@@ -18,6 +19,7 @@ niveau:
 variationen: |-
   - **O-goshi statt Spülen:** Zum Befreien wirft das rettende Kind das Klo mit O-goshi.
   - **Durchkrabbeln:** Zum Befreien krabbelt das rettende Kind dem Klo durch die Beine.
+  - Bewegungsform ändern (z.B. hüpfen, ...)
 verwandteTechniken:
   - o-goshi
 autor: Valentin Hofgärtner

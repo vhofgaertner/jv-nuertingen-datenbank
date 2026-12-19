@@ -18,7 +18,7 @@ niveau:
 variationen: |-
   - **Mit Fallübung:** Versteinerte machen sich als Päckchen klein. Zum Erlösen macht ein anderes Kind eine Rückwärtsfallübung über sie.
 verwandteSpiele:
-  - klofangen
+  - klofange
   - zauberwald
 verwandteTechniken:
   - o-goshi
