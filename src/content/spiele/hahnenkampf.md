@@ -15,8 +15,12 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+variationen: |-
+  - Das Standbein wechseln.
+  - Mit zusammengebundenen Füßen.
+  - Mit geschlossenen Augen.
 autor: Valentin Hofgärtner
-quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
+quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024); ergänzt aus der DJB-Spielesammlung, https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 
@@ -27,3 +31,4 @@ quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ## Hinweise
 
 - Nur schieben, nicht rammen.
+- Alle müssen die Fallschule beherrschen.

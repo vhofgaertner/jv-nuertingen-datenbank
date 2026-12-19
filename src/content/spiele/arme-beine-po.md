@@ -1,0 +1,29 @@
+---
+titel: Arme, Beine, Po
+kurz: Gruppen finden sich auf Zuruf zusammen und dürfen die Matte nur mit einer bestimmten Anzahl von Körperteilen berühren.
+spielform:
+  - Kooperation
+  - Reaktion
+gruppengroesse:
+  - Kleingruppe
+  - Großgruppe
+faehigkeiten:
+  - Koordination
+  - Konzentration
+alter:
+  - Kinder
+  - Jugendliche
+niveau:
+  - Einsteiger
+  - Fortgeschrittene
+variationen: "- Die langsamste Gruppe macht eine kleine Zusatzaufgabe, z. B. Liegestütze oder Hampelmänner."
+autor: Valentin Hofgärtner
+quelle: https://juniorteam.dokume.net/#/spielesammlung
+---
+## Ablauf
+
+- Alle laufen durcheinander.
+- Der Trainer ruft eine Zahl. Die Kinder bilden schnell Gruppen in genau dieser Größe.
+- Dann sagt er an, welche Körperteile die Matte berühren dürfen, z. B. für drei Kinder: 2 Beine, 1 Kopf und 4 Hände.
+- Jede Gruppe sucht eine Lösung und hält die Position mindestens 10 Sekunden.
+- Danach laufen alle weiter, und es folgt eine neue Zahl.
