@@ -139,7 +139,7 @@ export interface KatalogEintrag {
   details: string[];
   meta: string[];
   suchtext: string;
-  namen: string; // Titel und alternative Namen: Treffer darin stehen in der Suche oben
+  namen: string; // Titel, alternative und deutsche Namen: Treffer darin stehen in der Suche oben
 }
 export interface Filter {
   key: string;
@@ -216,7 +216,7 @@ export async function fuerKatalog(e: Eintrag): Promise<KatalogEintrag> {
     werte,
     details: hatKurz ? details : [],
     meta: info,
-    namen: [d.titel, ...alsListe(d.alternativeNamen)].join(' '),
+    namen: [d.titel, ...alsListe(d.alternativeNamen), ...alsListe(d.deutsch)].join(' '),
     suchtext: [d.titel, d.kurz ?? '', ...Object.values(werte).flat(), ...steckbriefFelder(e.collection).flatMap((f) => alsListe(d[f.name])), klartext(e.body), ...textFelder(e.collection).map((f) => klartext(d[f.name] ?? ''))].join(' '),
   };
 }
