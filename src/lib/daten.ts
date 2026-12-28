@@ -40,6 +40,21 @@ export function bild(wert: string, eintrag: string): ImageMetadata {
   return datei.default;
 }
 
+// ---------- Links im Text auf andere Einträge ----------
+/** „/uebungen/purzelbaum/“, „../purzelbaum/“ oder die volle Adresse der Website → „uebungen/purzelbaum“. Andere Links: null */
+export function linkZiel(href: string, sammlung: string): string | null {
+  let url: URL;
+  try { url = new URL(href, `https://eintrag.invalid/${sammlung}/x/`); } catch { return null; }
+  const eigene = ['eintrag.invalid', 'localhost', new URL(import.meta.env.SITE ?? 'http://localhost').hostname];
+  if (!eigene.includes(url.hostname) && !url.pathname.startsWith('/jv-nuertingen-datenbank/')) return null;
+  const m = decodeURIComponent(url.pathname).match(/\/([^/]+)\/([^/]+?)(?:\.md)?\/?$/);
+  return m && SAMMLUNGEN.some((s) => s.name === m[1]) ? `${m[1]}/${m[2]}` : null;
+}
+const textLinks = (e: Eintrag): string[] =>
+  [e.body ?? '', ...textFelder(e.collection).map((f) => e.data[f.name] ?? '')]
+    .flatMap((md) => [...md.matchAll(/(?<!!)\[[^\]]*\]\(<?([^)\s>]+)/g)].map((m) => linkZiel(m[1], e.collection)))
+    .filter((z): z is string => Boolean(z));
+
 // ---------- Einträge ----------
 let cache: Eintrag[] | undefined;
 export async function alleEintraege(): Promise<Eintrag[]> {
@@ -55,6 +70,10 @@ export async function alleEintraege(): Promise<Eintrag[]> {
         if (!ids.has(`${f.options!.collection}/${ziel}`))
           throw new Error(`Eintrag „${e.collection}/${e.id}“: ${f.label ?? f.name} verweist auf „${ziel}“, den es nicht gibt`);
 
+  for (const e of alle)
+    for (const ziel of textLinks(e))
+      if (!ids.has(ziel)) throw new Error(`Eintrag „${e.collection}/${e.id}“: Ein Link im Text führt zu „${ziel}“, den es nicht gibt`);
+
   cache = alle.filter(sichtbar).sort((a, b) => a.data.titel.localeCompare(b.data.titel, 'de'));
   return cache;
 }
@@ -64,21 +83,33 @@ const verweise = (e: Eintrag) =>
     .filter((f) => f.type === 'reference')
     .flatMap((f) => (e.data[f.name] as string[]).map((id) => `${f.options!.collection}/${id}`));
 
-/** „Passt dazu“ gilt in beide Richtungen: eingetragene Verweise zuerst, dann Einträge, die auf diesen verweisen. */
+/** „Passt dazu“ gilt in beide Richtungen: eingetragene Verweise zuerst, dann Einträge, die auf diesen verweisen (auch per Link im Text).
+ *  Was im eigenen Text schon verlinkt ist, wird nicht wiederholt. */
 export async function verwandte(e: Eintrag): Promise<Eintrag[]> {
   const alle = await alleEintraege();
   const schluessel = (x: Eintrag) => `${x.collection}/${x.id}`;
   const eigene = verweise(e)
     .map((k) => alle.find((x) => schluessel(x) === k))
     .filter((x): x is Eintrag => Boolean(x));
-  const rueck = alle.filter((x) => x !== e && verweise(x).includes(schluessel(e)));
-  return [...new Set([...eigene, ...rueck])];
+  const rueck = alle.filter((x) => x !== e && [...verweise(x), ...textLinks(x)].includes(schluessel(e)));
+  const imText = textLinks(e);
+  return [...new Set([...eigene, ...rueck])].filter((x) => !imText.includes(schluessel(x)));
 }
 
 /** Wert eines Feldes als Liste von Texten */
 export function alsListe(wert: unknown): string[] {
   if (wert === undefined || wert === null || wert === '') return [];
   return Array.isArray(wert) ? wert.map(String) : [String(wert)];
+}
+
+/** Material, das nicht immer nötig ist, steht in Klammern oder beginnt mit „evtl.“, „teilweise“, „ggf.“ oder „optional“ */
+export function materialTeilen(werte: string[]): { noetig: string[]; optional: string[] } {
+  const noetig: string[] = [], optional: string[] = [];
+  for (const w of werte.map((x) => x.trim())) {
+    const m = w.match(/^\(([^()]*)\)$/) ?? w.match(/^(?:evtl\.?|eventuell|teilweise|ggf\.?|optional:?)\s+(.+)$/i);
+    m ? optional.push(m[1]) : noetig.push(w);
+  }
+  return { noetig, optional };
 }
 
 /** Fasst Auswahllisten zusammen, wenn alle verfügbaren Optionen gewählt sind */
@@ -108,6 +139,7 @@ export interface KatalogEintrag {
   details: string[];
   meta: string[];
   suchtext: string;
+  namen: string; // Titel und alternative Namen: Treffer darin stehen in der Suche oben
 }
 export interface Filter {
   key: string;
@@ -164,7 +196,8 @@ export async function fuerKatalog(e: Eintrag): Promise<KatalogEintrag> {
   const hatKurz = felder.some((f) => f.name === 'kurz');
   const details = steckbriefFelder(e.collection).filter((f) => f.type === 'string' && !f.list).flatMap((f) => alsListe(d[f.name]));
   const info = KARTEN_INFO.filter((n) => felder.some((f) => f.name === n)).flatMap((n) => {
-    const w = alsListe(d[n]);
+    // Material auf der Karte: nur, was man immer braucht
+    const w = n === 'material' ? materialTeilen(alsListe(d[n])).noetig : alsListe(d[n]);
     if (!w.length) return [];
     if (n === 'dauer') return [`${w[0]} Min.`];
     if (n === 'material' && w.length > MAX_MATERIAL) return [`${w.slice(0, MAX_MATERIAL).join(', ')} +${w.length - MAX_MATERIAL}`];
@@ -183,6 +216,7 @@ export async function fuerKatalog(e: Eintrag): Promise<KatalogEintrag> {
     werte,
     details: hatKurz ? details : [],
     meta: info,
+    namen: [d.titel, ...alsListe(d.alternativeNamen)].join(' '),
     suchtext: [d.titel, d.kurz ?? '', ...Object.values(werte).flat(), ...steckbriefFelder(e.collection).flatMap((f) => alsListe(d[f.name])), klartext(e.body), ...textFelder(e.collection).map((f) => klartext(d[f.name] ?? ''))].join(' '),
   };
 }

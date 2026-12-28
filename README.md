@@ -33,7 +33,7 @@ Jede Änderung wird als Commit gespeichert, und die Seite ist etwa eine Minute s
 Am einfachsten kopierst du einen Beispiel-Eintrag. Bilder legst du in `src/assets/bilder/`.
 Das Titelbild trägst du als `bild: ../../assets/bilder/o-soto-gari.jpg` ein. Weitere Bilder
 fügst du im Text als `![Beschreibung](../../assets/bilder/griff.jpg)` ein. Verweise auf andere
-Einträge schreibst du als Dateiname ohne `.md`.
+Einträge schreibst du als Dateiname ohne `.md`, Links im Text als `[Purzelbaum](/uebungen/purzelbaum/)`.
 
 Bei einem Wert, der nicht in `.pages.yml` steht, oder einem Verweis ins Leere bricht der Build
 mit einer Fehlermeldung ab. Die alte Seite bleibt dann online.

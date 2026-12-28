@@ -57,7 +57,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
     localStorage.setItem('einstellung', JSON.stringify(Object.fromEntries(allgemein.map((f) => [f.key, auswahl[f.key] ?? []]))));
   }, [q, typ, auswahl, bereit]);
 
-  const index = useMemo(() => eintraege.map((e) => ({ e, text: norm(e.suchtext), titel: norm(e.titel) })), [eintraege]);
+  const index = useMemo(() => eintraege.map((e) => ({ e, text: norm(e.suchtext), namen: norm(e.namen) })), [eintraege]);
   // Filtergruppen ohne Treffer (z. B. Judo-Übungsform, wenn nur Athletik gewählt ist) blendet die Seitenleiste von selbst aus
   const sichtbar = useMemo(() => filter.filter((f) => !f.nurFuer || f.nurFuer === typ), [filter, typ]);
   const hatFilter = sichtbar.some((f) => f.nurFuer); // Seitenleiste nur, wenn die Kategorie eigene Filter hat
@@ -68,10 +68,10 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
     const passt = (e: KatalogEintrag, ausser?: string) =>
       sichtbar.every((f) => f.key === ausser || !auswahl[f.key]?.length || auswahl[f.key].some((w) => e.werte[f.key]?.includes(w)));
     const basis = index.filter((x) => (!typ || x.e.typ === typ) && woerter.every((w) => x.text.includes(w)));
-    const imTitel = (x: (typeof index)[number]) => (woerter.length && woerter.every((w) => x.titel.includes(w)) ? 0 : 1);
+    const imNamen = (x: (typeof index)[number]) => (woerter.length && woerter.every((w) => x.namen.includes(w)) ? 0 : 1);
     const treffer = basis
       .filter((x) => passt(x.e))
-      .sort((a, b) => imTitel(a) - imTitel(b) || a.e.titel.localeCompare(b.e.titel, 'de'))
+      .sort((a, b) => imNamen(a) - imNamen(b) || a.e.titel.localeCompare(b.e.titel, 'de'))
       .map((x) => x.e);
     // Anzahl je Option, wenn man sie zusätzlich wählen würde
     const zaehler: Record<string, Record<string, number>> = {};

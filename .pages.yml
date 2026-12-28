@@ -52,6 +52,7 @@ content:
     view: { primary: titel, fields: [titel, spielform], sort: [titel] } # Tabellenansicht im Pages CMS: eine Zeile pro Markdown-Datei
     fields:
       - &titel { name: titel, label: Titel, type: string, required: true }
+      - &alternativeNamen { name: alternativeNamen, label: Alternative Namen, type: string, list: true, description: 'Optional. Unter welchen Namen ist es noch bekannt? Ein Name pro Zeile. Die Suche findet den Eintrag dann auch darüber.' }
       - &kurz { name: kurz, label: Kurzbeschreibung, type: text, description: 'Optional. 1–2 Sätze für die Karte in der Übersicht. Leer lassen: Dann steht dort der Anfang der Beschreibung.' }
       - name: spielform
         label: Spielform
@@ -68,9 +69,9 @@ content:
       - &alter { name: alter, label: Altersgruppe, type: select, default: [Kinder, Jugendliche, Erwachsene], options: { multiple: true, values: [Kinder, Jugendliche, Erwachsene] }, description: 'Standardmäßig sind alle ausgewählt – unpassende per × entfernen. Kinder ca. bis u11. Jugendliche ca. bis Anfang/Mitte u18.', required: true }
       - &niveau { name: niveau, label: Niveau, type: select, default: [Einsteiger, Fortgeschrittene], options: { multiple: true, values: [Einsteiger, Fortgeschrittene] }, description: 'Standardmäßig sind beide ausgewählt – unpassende per × entfernen.', required: true }
       - &dauer { name: dauer, label: Dauer, type: number, description: 'in Minuten' }
-      - &material { name: material, label: Material, type: string, list: true }
+      - &material { name: material, label: Material, type: string, list: true, description: 'Ein Gegenstand pro Zeile. Was man nicht immer braucht, in Klammern schreiben, z. B. (Bälle). Es steht dann getrennt unter „Optional“.' }
       - &bild { name: bild, label: Titelbild, type: image, description: 'Erscheint oben auf der Detailseite und als Vorschaubild in der Übersicht. Weitere Bilder fügst du direkt in die Beschreibung ein. Bitte Bilder vor dem Hochladen verkleinern (max. 1MB, besser 500KB).' }
-      - &body { name: body, label: Beschreibung, type: rich-text, options: { media: true }, description: 'Überschriften als "Überschrift 2", Unterpunkte darin als "Überschrift 3". "Überschrift 4" nur, wenn man innerhalb davon noch eine Ebene brauchst (sie ist gleich groß wie der Text). "Überschrift 1" nicht verwenden, das ist der Seitentitel.' }
+      - &body { name: body, label: Beschreibung, type: rich-text, options: { media: true }, description: 'Überschriften als "Überschrift 2", Unterpunkte darin als "Überschrift 3". "Überschrift 4" nur, wenn man innerhalb davon noch eine Ebene brauchst (sie ist gleich groß wie der Text). "Überschrift 1" nicht verwenden, das ist der Seitentitel. Sammlungen: Punkte in der Form "**Name:** Beschreibung" (Name fett) klappt die Website in langen Listen automatisch ein. Hat etwas einen eigenen Eintrag, nur den Namen schreiben und mit dessen Adresse verlinken, z. B. /uebungen/purzelbaum/.' }
       # Weitere Textfelder (type: rich-text) erscheinen auf der Detailseite unter der Beschreibung, mit ihrem label als Überschrift.
       - &variationen { name: variationen, label: Variationsmöglichkeiten, type: rich-text, options: { media: false }, description: 'Abwandlungen, leichtere oder schwerere Varianten. Die Überschrift setzt die Website automatisch. In diesem Feld nur "Überschrift 3" und "Überschrift 4" verwenden.' }
       - &videos
@@ -137,6 +138,7 @@ content:
     view: { primary: titel, fields: [titel, bereich], sort: [titel] }
     fields:
       - *titel
+      - *alternativeNamen
       - *kurz
       # WO / WAS wird trainiert
       - name: bereich

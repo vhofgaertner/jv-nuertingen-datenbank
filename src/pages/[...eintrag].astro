@@ -5,8 +5,10 @@ import { Image } from 'astro:assets';
 import { marked } from 'marked';
 import QRCode from 'qrcode';
 import Seite from '../layouts/Seite.astro';
+import Prosa from '../components/Prosa.astro';
+import { linksAnpassen } from '../lib/prosa';
 import {
-  alleEintraege, verwandte, steckbriefFelder, textFelder, filterListe, alsListe, kurzWerte, bild, pfad, eintragLink, typName, typLabel, youtubeEmbed, anriss, untertitelFelder, type Eintrag,
+  alleEintraege, verwandte, steckbriefFelder, textFelder, filterListe, alsListe, kurzWerte, bild, pfad, eintragLink, typName, typLabel, youtubeEmbed, anriss, materialTeilen, untertitelFelder, type Eintrag,
 } from '../lib/daten';
 
 export async function getStaticPaths() {
@@ -18,9 +20,9 @@ const d = e.data;
 const { Content } = await render(e);
 const titelbild = d.bild ? bild(d.bild, e.id) : null;
 // Weitere Textfelder (z. B. Variationsmöglichkeiten): Pages CMS speichert sie als Markdown im Dateikopf
-const abschnitte = textFelder(e.collection)
+const abschnitte = await Promise.all(textFelder(e.collection)
   .filter((f) => typeof d[f.name] === 'string' && d[f.name].trim())
-  .map((f) => ({ name: f.name, label: f.label ?? f.name, html: marked.parse(d[f.name], { async: false }) }));
+  .map(async (f) => ({ name: f.name, label: f.label ?? f.name, html: await linksAnpassen(marked.parse(d[f.name], { async: false }), e) })));
 
 // Die Angaben sind nach drei Fragen geordnet:
 //  Für wen?            → Kopfzeile unter dem Titel: die Einstellung aus der Übersicht (Altersgruppe, Niveau)
@@ -31,10 +33,17 @@ const ALLGEMEIN = filterListe().filter((f) => !f.nurFuer).map((f) => f.key);
 const PRAXIS_REIHENFOLGE = [...ALLGEMEIN, 'gruppengroesse', 'dauer', 'material'];
 const PRAXIS_FELDER = new Set(PRAXIS_REIHENFOLGE);
 const alleSteckbriefFelder = steckbriefFelder(e.collection)
+  .flatMap((f) => {
+    if (f.name !== 'material') return [f];
+    // Optionales Material bekommt eine eigene Zeile
+    const { noetig, optional } = materialTeilen(alsListe(d.material));
+    if (!noetig.length) return [{ ...f, text: optional.length ? `${optional.join(', ')} (optional)` : '' }];
+    return [{ ...f, text: noetig.join(', ') }, { ...f, label: 'Optional', text: optional.join(', ') }];
+  })
   .map((f) => ({
     name: f.name,
     label: f.label ?? f.name,
-    wert: f.name === 'dauer' && d[f.name]
+    wert: 'text' in f ? (f.text as string) : f.name === 'dauer' && d[f.name]
       ? `${d[f.name]} Min.`
       : kurzWerte(f, alsListe(d[f.name])).join(', '),
   }))
@@ -92,7 +101,7 @@ const qr = await QRCode.toString(adresse, { type: 'svg', margin: 0, errorCorrect
       <div>
         {titelbild && <Image src={titelbild} alt={d.titel} widths={[480, 800, 1200]} sizes="(max-width: 900px) 100vw, 860px" class="hauptbild" />}
 
-        <div class="prosa"><Content /></div>
+        <Prosa e={e}><Content /></Prosa>
 
         {abschnitte.map((a) => (
           <section class={`prosa abschnitt abschnitt-${a.name}`}>

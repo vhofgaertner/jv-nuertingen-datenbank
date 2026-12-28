@@ -1,0 +1,28 @@
+---
+/** Beschreibung eines Eintrags: Links auf andere Einträge anpassen, lange Sammlungen einklappen (siehe lib/prosa.ts) */
+import type { Eintrag } from '../lib/daten';
+import { linksAnpassen, sammlungEinklappen } from '../lib/prosa';
+const { e } = Astro.props as { e: Eintrag };
+const { html, eingeklappt } = sammlungEinklappen(await linksAnpassen(await Astro.slots.render('default'), e));
+---
+
+<div class="prosa">
+  {eingeklappt && <button type="button" class="knopf alle-aufklappen" hidden>Alle Beschreibungen anzeigen</button>}
+  <Fragment set:html={html} />
+</div>
+
+<script>
+  const liste = [...document.querySelectorAll<HTMLDetailsElement>('details.punkt')];
+  const knopf = document.querySelector<HTMLButtonElement>('.alle-aufklappen');
+  if (knopf) {
+    const alleOffen = () => liste.every((d) => d.open);
+    const beschriften = () => (knopf.textContent = alleOffen() ? 'Alle Beschreibungen ausblenden' : 'Alle Beschreibungen anzeigen');
+    knopf.hidden = false;
+    knopf.addEventListener('click', () => { const auf = !alleOffen(); liste.forEach((d) => (d.open = auf)); });
+    liste.forEach((d) => d.addEventListener('toggle', beschriften));
+    // Gedruckt wird immer alles, danach der vorherige Zustand wiederhergestellt
+    let zu: HTMLDetailsElement[] = [];
+    addEventListener('beforeprint', () => { zu = liste.filter((d) => !d.open); zu.forEach((d) => (d.open = true)); });
+    addEventListener('afterprint', () => { zu.forEach((d) => (d.open = false)); zu = []; });
+  }
+</script>

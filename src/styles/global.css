@@ -226,6 +226,29 @@ input.suche:focus { outline: none; border-color: var(--akzent); } /* beim Tippen
 .prosa > :first-child { margin-top: 0; }
 .prosa a { color: var(--akzent-text); }
 .prosa :is(h1, h2) { padding-left: var(--a3); border-left: 3px solid var(--akzent); } /* roter Strich wie die Kopfzeile */
+/* Alle Listen mit gleichem Abstand zwischen den Punkten, auch die aufklappbaren (dort steckt er in der anklickbaren Zeile) */
+.prosa { --punkt: 2px; } /* Feinabstand über und unter jedem Punkt */
+.prosa li { padding: var(--punkt) 0; }
+.prosa :is(h1, h2, h3, h4, h5, h6) + :is(ul, ol, p) { margin-top: 0; } /* Liste rückt an ihre Überschrift */
+.prosa :is(h1, h2) + h3 { margin-top: var(--a3); } /* Unterüberschrift direkt unter einer Überschrift */
+.prosa h3 + h4 { margin-top: var(--a2); }
+.prosa p:has(+ :is(ul, ol)) { margin-bottom: 0; } /* … und an den Satz, der sie einleitet */
+.prosa p + :is(ul, ol) { margin-top: var(--a1); }
+.prosa li.klapp { padding: 0; }
+.prosa li > p { margin: 0; }
+.prosa li > p + p { margin-top: var(--a2); }
+.prosa li :is(ul, ol) { margin: 0; }
+/* Sammlungen: Beschreibungen eingeklappt, Punkte mit eigener Seite als Link */
+.alle-aufklappen { font-size: var(--s-klein); margin-bottom: var(--a4); }
+.prosa > .alle-aufklappen + * { margin-top: 0; }
+.prosa .punkt summary { cursor: pointer; padding: var(--punkt) 0; list-style: none; }
+.prosa .punkt summary::-webkit-details-marker { display: none; }
+/* Winkel nach unten/oben, gezeichnet statt ▸: Das Dreieck steht auf der Website schon für Videos */
+.prosa .punkt summary::after { content: ''; display: inline-block; width: 0.45em; height: 0.45em; margin-left: var(--a2); border: solid var(--leise); border-width: 0 2px 2px 0; transform: translateY(-0.2em) rotate(45deg); }
+.prosa .punkt[open] summary::after { transform: translateY(0.05em) rotate(225deg); }
+.prosa .punkt > div { padding-bottom: var(--a1); }
+.prosa .punkt p { margin: 0; }
+.prosa .verweis a { font-weight: var(--halbfett); }
 .abschnitt { margin-top: var(--a6); } /* z. B. Variationsmöglichkeiten unter der Beschreibung */
 .prosa + .video-block, .prosa + p { margin-top: var(--a5); }
 .seite { display: flex; flex-direction: column; gap: var(--a4); position: sticky; top: 4.5rem; }
@@ -282,7 +305,8 @@ input.suche:focus { outline: none; border-color: var(--akzent); } /* beim Tippen
   /* Feste Schrift, damit der Ausdruck auf Handy und PC möglichst gleich aussieht (Helvetica auf Apple, Arial auf Windows) */
   body { font: var(--s-text)/1.45 Helvetica, Arial, sans-serif; }
   main { max-width: none; padding: 0; }
-  .kopf, .brotkrumen, .verwandt, .video-rahmen { display: none !important; }
+  .kopf, .brotkrumen, .verwandt, .video-rahmen, .alle-aufklappen { display: none !important; }
+  .prosa .punkt summary::after { content: none !important; }
   /* Etikett ohne Hintergrundfarbe (Browser drucken Hintergründe meist nicht) */
   .typ { background: none !important; color: #000 !important; border: 1px solid #000; }
   .eintrag h1 { margin-top: var(--a1); }
@@ -308,6 +332,8 @@ input.suche:focus { outline: none; border-color: var(--akzent); } /* beim Tippen
   .druck-steckbrief .steckbrief dl { flex: 1; padding: var(--a2) var(--a3); }
   .hauptbild { max-height: 7cm; margin-bottom: var(--a3); }
   .prosa { max-width: none; }
+  .prosa li, .prosa .punkt summary { padding: 1pt 0; } /* Papier sparen */
+  .prosa li.klapp, .prosa .punkt > div { padding: 0; }
   .prosa img { max-height: 6cm; max-width: 9cm; }
   img, figure, p:has(> img) { break-inside: avoid; }
   .prosa :is(h1, h2, h3, h4) { break-after: avoid; }
