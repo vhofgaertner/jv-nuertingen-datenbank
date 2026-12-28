@@ -1,6 +1,5 @@
 ---
-titel: Test Kumi-kata
-autor: Valentin Hofgärtner
+titel: "Test: Technik mit allen Auswahlmöglichkeiten"
 gruppe: Kumi-kata
 art:
   - Grundform
@@ -17,5 +16,6 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
-entwurf: false
+autor: Valentin Hofgärtner
 ---
+Dieser Eintrag ist nur ein Test. Bei jeder Mehrfachauswahl ist alles angekreuzt.
