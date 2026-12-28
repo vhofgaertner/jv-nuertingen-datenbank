@@ -4,6 +4,7 @@ kurz: "Kennenlernen mit einer „Gebrauchsanweisung“: Jeder füllt einen Zette
 spielform:
   - Kennenlernen/Auflockerung
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 alter:
   - Jugendliche

@@ -3,12 +3,12 @@ titel: Die Mausefalle
 kurz: Die Maus erkundet die Mausefalle, einen Partner im Vierfüßlerstand. Schnappt die Falle zu, muss sich die Maus befreien.
 spielform:
   - Kämpfen
-  - Bewegungsgeschichte
 gruppengroesse:
   - zu zweit
 faehigkeiten:
   - Kraft
   - Beweglichkeit
+  - Koordination
 alter:
   - Kinder
 niveau:

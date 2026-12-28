@@ -1,11 +1,10 @@
 ---
-titel: Ich packe in meinen Koffer (aktiv)
-kurz: "Sport-Challenge für zu Hause: Jeder nominiert den Nächsten und hängt eine neue Übung an."
+titel: Ich packe in meinen Koffer
+kurz: "Jeder hängt eine neue Übung an bis einer einen Fehler macht."
 spielform:
   - Sonstiges
 gruppengroesse:
   - Kleingruppe
-  - Großgruppe
 faehigkeiten:
   - Kraft
 alter:
@@ -15,17 +14,11 @@ niveau:
   - Einsteiger
   - Fortgeschrittene
 autor: Valentin Hofgärtner
-quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 
-- Einer nominiert einen anderen für eine Sportaufgabe, z. B. 5 Liegestütze.
-- Der Nominierte hat 24 Stunden Zeit, sie zu erfüllen.
-- Danach ergänzt er eine weitere Aufgabe und nominiert den Nächsten.
-- Dieser macht alle bisherigen Aufgaben. So wird die Liste immer länger.
-
-## Hinweise
-
-- Für zu Hause gedacht: Die Gruppe bleibt in Kontakt und in Bewegung.
-- Alle Aufgaben müssen machbar sein.
-- Bei sehr vielen Aufgaben kürzen, z. B. nur die letzten acht machen.
+- Alle stehen/sitzen im Kreis.
+- Einer fängt mit einer Übung an, z.B. 5 Liegestütze.
+- Der nächste muss diese Übung nachmachen und hängt eine weitere hintendran.
+- Das geht immer so weiter, bis eine Person einen Fehler macht.
+- Der Verlierer fängt dann von vorner an.

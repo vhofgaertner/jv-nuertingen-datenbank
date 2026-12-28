@@ -12,11 +12,13 @@ faehigkeiten:
   - Koordination
 alter:
   - Kinder
+  - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene
 material:
-  - 2–3 weiche Bälle
+  - 2–3 Softbälle
 variationen: |-
   - Auch die Hasen haben einen Ball, mit dem sie Würfe abblocken können.
 autor: Valentin Hofgärtner

@@ -1,5 +1,7 @@
 ---
 titel: Kartenjagd
+alternativeNamen:
+  - Memory-Staffel
 kurz: Die Teams laufen als Staffel zu verdeckten Karten und versuchen, zuerst alle Karten ihres Werts zu finden.
 spielform:
   - Staffel
@@ -24,6 +26,8 @@ variationen: |-
   - **Kürzer:** Falsche Karten bleiben offen liegen.
   - **Für kleine oder jüngere Gruppen:** Einige Karten weglassen, die zu keinem Team gehören.
   - **Memory:** Jedes Kind darf zwei Karten umdrehen und behält Paare. Auch hier können falsche Karten offen liegen bleiben.
+verwandteSpiele:
+  - der-parcours
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
@@ -34,7 +38,3 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 - Die übrigen Karten liegen gemischt und verdeckt am anderen Ende der Halle.
 - Immer ein Kind pro Team läuft hin und dreht eine Karte um. Passt sie zum Team, nimmt es sie mit, sonst dreht es sie wieder um.
 - Es gewinnt das Team, das zuerst alle seine Karten hat.
-
-## Hinweise
-
-- Die Kartenzahl an die Gruppe anpassen und das Spiel nicht zu lang werden lassen.

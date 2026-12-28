@@ -27,7 +27,4 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 - Zwei Mannschaften spielen auf den Knien gegeneinander.
 - Der Luftballon soll ins gegnerische Tor.
 - Gespielt wird nur mit Händen und Kopf.
-
-## Hinweise
-
-- Den Ballon nicht werfen.
+- Der Ballon darf nicht getragen werden.

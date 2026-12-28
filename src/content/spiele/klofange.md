@@ -1,5 +1,8 @@
 ---
 titel: Klofange
+alternativeNamen:
+  - Judo versteinern
+  - Zauberwald
 kurz: Wer gefangen wird, wird zum Klo und wartet in der Kniebeuge, bis ein anderes Kind die Spülung drückt und ihn befreit.
 spielform:
   - Fangen
@@ -13,15 +16,15 @@ faehigkeiten:
 alter:
   - Kinder
   - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene
 variationen: |-
-  - **O-goshi statt Spülen:** Zum Befreien wirft das rettende Kind das Klo mit O-goshi.
-  - **Durchkrabbeln:** Zum Befreien krabbelt das rettende Kind dem Klo durch die Beine.
+  - **Judowurf:** Zum Befreien wirft das befreiende Kind das gefangene mit einer Judotechnik.
+  - **Durchkrabbeln:** Zum Befreien krabbelt das rettende Kind dem gefangenen durch die Beine. (für Kinder: die Fänger sind Zauberer, die Gefangenen sind Bäume im Zauberwald und stellen sich deswegen breitbeinig mit den Armen nach oben gestreckt hin)
+  - **Mit Fallübung:** Gefangene machen sich als Päckchen klein. Zum Erlösen macht ein anderes Kind eine Rückwärtsfallübung über sie.
   - Bewegungsform ändern (z.B. hüpfen, ...)
-verwandteTechniken:
-  - o-goshi
 autor: Valentin Hofgärtner
 ---
 ## Ablauf

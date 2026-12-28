@@ -1,5 +1,7 @@
 ---
 titel: Henne und Habicht
+alternativeNamen: 
+  - Küken fangen
 kurz: Der Habicht will das Küken am Ende der Schlange berühren. Die Henne an der Spitze stellt sich ihm in den Weg.
 spielform:
   - Fangen
@@ -12,10 +14,13 @@ faehigkeiten:
   - Koordination
 alter:
   - Kinder
+  - Jugendliche
 niveau:
   - Einsteiger
   - Fortgeschrittene
-variationen: "- **Ohne Habicht:** Die Henne an der Spitze versucht selbst, das Küken am Ende der Schlange zu berühren."
+variationen: |-
+  - Der Habicht ist kein Kind außerhalb der Schlange, sondern das vorderste Kind der Schlange.
+  - Statt einer Schlange gibt es zwei Schlangen. Das vorderste Kind ist jeweils der Habicht und versucht das Küken der anderen Schlange zu fangen.
 verwandteSpiele:
   - kueken-fangen
 autor: Valentin Hofgärtner

@@ -1,36 +1,36 @@
 ---
 titel: Tic-Tac-Toe
-kurz: "Drei gewinnt im Laufschritt: Beide spielen gleichzeitig und holen ihre Steine von der anderen Mattenseite."
+kurz: "Drei gewinnt als Staffelspiel (oder zu zweit)."
 spielform:
-  - Sonstiges
+  - Staffel
 gruppengroesse:
   - zu zweit
+  - Kleingruppe
 faehigkeiten:
   - Schnelligkeit
   - Ausdauer
   - Taktik
 alter:
   - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene
 material:
-  - Spielfeld mit 3 × 3 Feldern
-  - mindestens 5 Karten oder Spielsteine pro Spieler in zwei Farben
+  - Spielfeld mit 3 × 3 Feldern (z.B. Reifen/Hütchen als Markierung)
+  - pro Team 3 Spielsteine (z.B. Gürtel, ...)
 variationen: |-
-  - **Weniger Steine:** Mit nur drei oder vier Steinen spielen und liegende Steine umlegen. Zwischen zwei Zügen muss man trotzdem laufen.
-  - **Mit Übung:** Für jeden geholten Stein eine Übung machen, z. B. 5 Liegestütze.
+  - Andere **Gangarten**, um zum Spielfeld zu gelangen.
+  - **Verhinderung** der **Sicht**, damit man sich nicht schon vorher einen Plan zurecht legen kann.
+  - kleiner **Parcours** auf dem Weg, z.B. eine Hürde.
+  - **Vier gewinnt** statt Tic-Tac-Toe
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 
-- Das Spielfeld mit neun Feldern liegt auf der einen Seite der Matte, die Spielsteine auf der anderen.
-- Beide Spieler laufen gleichzeitig, holen jeweils einen Stein und legen ihn ins Spielfeld.
+- Das Spielfeld mit neun Feldern (3 x 3) liegt auf der einen Seite der Matte, der Startpunkt ist auf der anderen Mattenseite.
+- Die erste Person in jedem Team startet am Startpunkt mit einem Spielstein, läuft damit Spielfeld und plaziert in einem Feld.
+- Danach läuft man zurück und die nächste Person des Teams läuft los.
+- Sind bereits alle drei Spielsteine eines Teams gelegt, aber es gibt noch keinen Gewinner, wird ein bereits gelegter Stein umgelegt.
 - Es gewinnt, wer zuerst drei eigene Steine in einer Reihe, Spalte oder Diagonale hat.
-
-## Hinweise
-
-- Die Spieler sollten etwa gleich schnell sein.
-- Trainiert neben dem Laufen auch schnelle Entscheidungen.
-- Geht auch gut draußen, z. B. mit Eltern oder Geschwistern.

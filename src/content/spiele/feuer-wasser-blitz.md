@@ -1,9 +1,10 @@
 ---
-titel: Feuer, Wasser, Blitz
-kurz: Auf Zuruf müssen alle so schnell wie möglich den passenden sicheren Ort erreichen oder sich hinlegen.
+titel: Feuer, Wasser, Sturm
+kurz: Auf Zuruf müssen alle so schnell wie möglich den passenden sicheren Ort erreichen.
 spielform:
   - Reaktion
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Schnelligkeit
@@ -17,16 +18,19 @@ niveau:
 material:
   - Weichbodenmatte
   - Erhöhungen, z. B. Kästen oder Bänke
-variationen: "- Weitere Katastrophen mit eigenen Bewegungen ergänzen."
 verwandteSpiele:
-  - mcdonalds-spiel
+  - burger-pommes-spiel
+variationen: |-
+  - der letzte scheidet aus oder muss eine extra Aufgabe machen
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 
-- Alle laufen durcheinander, bis der Trainer ein Kommando ruft:
-  - **Feuer:** auf die Weichbodenmatte retten
-  - **Wasser:** auf eine Erhöhung retten
-  - **Blitz:** flach auf den Bauch legen
-- Das langsamste Kind scheidet aus.
+- Alle laufen durcheinander, bis der Trainer ein Kommando ruft, z.B.:
+  - **Feuer:** in eine vereinbarte Ecke/Ausgang laufen
+  - **Wasser:** auf eine Erhöhung retten (Sprossenwand/Weichbodenmatte/Bank)
+  - **Sturm:** man muss sich irgendwo festhalten (z.B. andere Kinder)
+  - **Blitz:** tief in die Hocke gehen, damit man nicht vom Blitz getroffen wird
+  - **Eis:** wie eine Statue erstarren
+  - **Regenbogen:** mit den Händen und Füßen den Boden berühren und einen Buckel machen

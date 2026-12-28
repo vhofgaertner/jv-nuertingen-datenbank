@@ -21,6 +21,8 @@ material:
 variationen: |-
   - Gefangene werden zu Zaubergehilfen.
   - Alle müssen in die gegenüberliegende Ecke fliehen.
+verwandteSpiele: 
+  - kommando-spiel
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---

@@ -4,6 +4,7 @@ kurz: Handball auf der Matte mit Kastenteilen als Toren. Die Zone um jedes Tor d
 spielform:
   - Ball
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Taktik
@@ -11,6 +12,7 @@ faehigkeiten:
   - Koordination
 alter:
   - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene

@@ -17,7 +17,8 @@ niveau:
   - Fortgeschrittene
 variationen: "- Wer einen Fehler macht, scheidet aus."
 verwandteSpiele:
-  - mcdonalds-spiel
+  - burger-pommes-spiel
+  - feuer-wasser-blitz
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---

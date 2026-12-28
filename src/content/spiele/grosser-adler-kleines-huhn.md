@@ -12,6 +12,10 @@ alter:
   - Kinder
 niveau:
   - Einsteiger
+verwandteSpiele:
+  - feuer-wasser-blitz
+  - kommando-spiel
+  - burger-pommes-spiel
 verwandteTechniken:
   - ushiro-ukemi
 autor: Valentin Hofgärtner
@@ -26,4 +30,4 @@ quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 
 ## Hinweise
 
-- Beim Abkippen das Kinn zur Brust nehmen, damit der Kopf nicht auf die Matte schlägt.
+- Beim Abkippen das Kinn zur Brust nehmen, damit der Kopf nicht auf die Matte schlägt. ("Goldstück einklemmen")

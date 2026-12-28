@@ -1,5 +1,7 @@
 ---
 titel: Der Dritte läuft
+alternativeNamen:
+  - Schlagspiel
 kurz: Der Gejagte rettet sich, indem er sich neben ein Paar legt. Dann muss das dritte Kind dieser Gruppe los.
 spielform:
   - Fangen

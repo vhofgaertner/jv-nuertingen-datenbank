@@ -16,6 +16,8 @@ niveau:
 material:
   - Gürtel
 autor: Valentin Hofgärtner
+verwandteSpiele:
+  - der-roboter
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
