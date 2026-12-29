@@ -8,8 +8,6 @@ gruppengroesse:
 faehigkeiten:
   - Kraft
   - Koordination
-trainingsform:
-  - Vorübung
 alter:
   - Kinder
 niveau:

@@ -7,8 +7,6 @@ gruppengroesse:
   - alleine
 faehigkeiten:
   - Koordination
-trainingsform:
-  - Vorübung
 alter:
   - Kinder
 niveau:
