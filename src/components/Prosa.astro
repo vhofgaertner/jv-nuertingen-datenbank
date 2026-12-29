@@ -20,9 +20,6 @@ const { html, eingeklappt } = sammlungEinklappen(await linksAnpassen(await Astro
     knopf.hidden = false;
     knopf.addEventListener('click', () => { const auf = !alleOffen(); liste.forEach((d) => (d.open = auf)); });
     liste.forEach((d) => d.addEventListener('toggle', beschriften));
-    // Gedruckt wird immer alles, danach der vorherige Zustand wiederhergestellt
-    let zu: HTMLDetailsElement[] = [];
-    addEventListener('beforeprint', () => { zu = liste.filter((d) => !d.open); zu.forEach((d) => (d.open = true)); });
-    addEventListener('afterprint', () => { zu.forEach((d) => (d.open = false)); zu = []; });
+    // Gedruckt wird, was gerade aufgeklappt ist
   }
 </script>
