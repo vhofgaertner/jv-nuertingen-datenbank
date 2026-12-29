@@ -9,6 +9,7 @@ faehigkeiten:
   - Kraft
   - Koordination
   - Taktik
+  - Schnelligkeit
 alter:
   - Kinder
   - Jugendliche
@@ -36,6 +37,7 @@ autor: Valentin Hofgärtner
 - **Rücken berühren:** Beide starten ohne Griff. Wer berührt zuerst den Rücken des anderen?
   - Schwerer: ganz hinter den Partner kommen.
   - Noch schwerer: hinter den Partner kommen und ihn ausheben.
+  - Variante: anstatt den Rücken zu berühren muss ein Stück Stoff/Gürtel geklaut werden, den beide Partner hinten im Gürtel stecken haben.
 - **Tauziehen mit dem Gürtel:** Die Partner stehen sich an einer Linie gegenüber, z. B. an einer Mattenritze, und halten je ein Ende des Gürtels. Wer den anderen über die Linie zieht, gewinnt. Den Gürtel nicht plötzlich loslassen, sonst fällt der Partner nach hinten.
 
 ## Duelle am Boden

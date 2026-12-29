@@ -4,6 +4,7 @@ kurz: Der Trainer erzählt ein Pferderennen, und die Kinder machen zu bestimmten
 spielform:
   - Bewegungsgeschichte
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Konzentration
@@ -17,7 +18,6 @@ variationen: |-
   - Eine eigene Geschichte erfinden, auch zusammen mit den Kindern.
   - Neue Signalwörter mit passenden Bewegungen einbauen.
 autor: Valentin Hofgärtner
-quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 

@@ -8,6 +8,7 @@ gruppengroesse:
 faehigkeiten:
   - Koordination
   - Konzentration
+  - Kraft
 alter:
   - Kinder
   - Jugendliche

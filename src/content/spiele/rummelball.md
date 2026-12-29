@@ -13,6 +13,7 @@ faehigkeiten:
   - Ausdauer
 alter:
   - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene

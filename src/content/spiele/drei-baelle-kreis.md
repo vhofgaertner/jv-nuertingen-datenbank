@@ -1,5 +1,7 @@
 ---
-titel: Zirkeltraining
+titel: Drei-Bälle-Kreis
+alternativeNamen:
+  - Bälle-Chaos
 kurz: Im Kreis wandern nach und nach bis zu drei Bälle gleichzeitig, jeder in seiner eigenen festen Reihenfolge.
 spielform:
   - Ball
@@ -11,6 +13,7 @@ faehigkeiten:
   - Koordination
 alter:
   - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene

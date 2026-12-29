@@ -4,6 +4,7 @@ kurz: Ein Team versucht, sich den Ball zehnmal zuzuspielen, das andere will ihn 
 spielform:
   - Ball
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Taktik

@@ -19,8 +19,9 @@ material:
   - weicher Ball
   - 2 Tore
 variationen: |-
-  - Verschiedene Bälle.
-  - Verschieden große Tore.
+  - Mehrere Bälle.
+  - Mehr (verschieden große) Tore.
+  - Beide Teams dürfen auf alle Tore spielen.
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
@@ -29,9 +30,4 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 - Zwei Mannschaften spielen auf zwei Tore.
 - Jeder Spieler darf den Ball nur einmal hintereinander berühren und nicht festhalten, ähnlich wie beim Volleyball.
 - Erlaubt sind alle Körperteile und jede Spielweise.
-- Wer gegen die Regel verstößt, bekommt 20 Sekunden Zeitstrafe.
-
-## Hinweise
-
-- Einen weichen Ball nehmen, damit sich alle trauen, Schüsse abzublocken.
-- Da niemand dribbeln kann, haben ältere oder geübte Ballspieler kaum einen Vorteil.
+- Wer gegen die Regel verstößt, muss an den Rand und z.B. 10 Liegestützen machen.

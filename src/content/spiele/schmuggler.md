@@ -11,12 +11,17 @@ faehigkeiten:
   - Koordination
 alter:
   - Kinder
+  - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene
 material:
   - viele Gürtel oder andere kleine Gegenstände
-variationen: "- Die Gürtel in ein umgedrehtes Kastenteil legen. Wer den Kasten berührt, ist sicher vor den Wachleuten."
+variationen: |-
+  - Die Gürtel in ein umgedrehtes Kastenteil legen. Wer den Kasten berührt, ist sicher vor den Wachleuten.
+  - Man kann auch auf dem Rückweg abgeschlagen werden.
+  - Als abgeschlagen zählt nur, wer auf dem Boden liegt oder hochgehoben wurde.
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---

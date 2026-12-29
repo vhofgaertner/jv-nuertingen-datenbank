@@ -4,6 +4,7 @@ kurz: Wer sich rechtzeitig hinsetzt, kann nicht gefangen werden. Danach geht es 
 spielform:
   - Fangen
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Schnelligkeit

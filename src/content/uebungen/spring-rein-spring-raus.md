@@ -1,8 +1,8 @@
 ---
 titel: Spring rein, spring raus
 kurz: Alle hüpfen im Kreis auf der Stelle und springen auf Zuruf nach innen oder außen.
-spielform:
-  - Reaktion
+bereich:
+  - Aufwärmen
 gruppengroesse:
   - Kleingruppe
   - Großgruppe
@@ -12,10 +12,17 @@ faehigkeiten:
   - Koordination
 alter:
   - Kinder
+  - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene
-variationen: "- Weitere Kommandos ergänzen, z. B. links, rechts, hoch und runter."
+variationen: |-
+  - Weitere Kommandos ergänzen, z. B. links, rechts, hoch und runter.
+  - Es gilt immer das Gegenteil des Kommandos.
+  - Wer in die falsche Richtung springt, macht eine kleine Zusatzaufgabe.
+verwandteUebungen:
+  - skippings-auf-zuruf
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---

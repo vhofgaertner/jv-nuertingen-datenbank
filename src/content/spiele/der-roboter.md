@@ -14,6 +14,8 @@ niveau:
   - Einsteiger
   - Fortgeschrittene
 autor: Valentin Hofgärtner
+variationen: |-
+  - Steuern über sprachliche Kommandos.
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---
 ## Ablauf

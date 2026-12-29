@@ -3,10 +3,12 @@ titel: Schlangenklau
 alternativeNamen:
   - Schwänzchenfangen
   - Wäscheklammernklau
+  - Gürtelklau
 kurz: Jeder steckt sich eine "Schlange" hinten in den Gürtel und versucht, möglichst viele Schlangen der anderen zu klauen.
 spielform:
   - Fangen
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Schnelligkeit
