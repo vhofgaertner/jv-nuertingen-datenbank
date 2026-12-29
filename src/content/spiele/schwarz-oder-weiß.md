@@ -2,10 +2,11 @@
 titel: Schwarz oder weiß
 alternativeNamen:
   - jetzt oder nie
+  - Fangen mit Schnick-Schnack-Schnuck
   - Schere-Stein-Papier
   - rot oder blau
   - Kopf oder Zahl
-kurz: Zwei Personen sitzen Rücken an Rücken und hören eine Geschichte. Beim eigenen Signalwort heißt es loslaufen, bevor man gefangen wird.
+kurz: Zwei Partner sitzen Rücken an Rücken und hören eine Geschichte. Beim eigenen Signalwort heißt es loslaufen, bevor man gefangen wird.
 spielform:
   - Reaktion
   - Fangen
@@ -23,11 +24,12 @@ niveau:
   - Einsteiger
   - Fortgeschrittene
 variationen: |-
-  - andere Ausgangspositionen
+  - Andere Ausgangspositionen, z. B. Bauchlage oder Hocke.
+  - Andere Fortbewegungsarten, z. B. krabbeln oder robben.
   - das eigene Wort bedeutet "fangen" statt "abhauen"
   - Andere Signalwörter nehmen, z.B. "jetzt" und "nie" oder "hell" und "dunkel" oder "Milch" und "Kakao" oder "rot" und "blau".
   - Nur bei zusätzlichem Signal (z.B. Heben der Hand) darf das Kommando ausgeführt werden.
-  - Anstatt der Signalwörter spielen die TN Schere-Stein-Papier, der Gewinner fängt/haut ab.
+  - **Schnick, Schnack, Schnuck:** Statt der Geschichte stehen sich beide mit etwa 1 m Abstand gegenüber und spielen Schere-Stein-Papier. Der Verlierer rennt sofort weg, der Gewinner fängt, oder umgekehrt.
   - Anstatt der Signalwörter wird eine Münze geworfen (Kopf/Zahl).
   ## Beispielgeschichte (schwarz/weiß)
   Als Paul nach dem Aufwachen aus dem Fenster schaute, freute er sich, denn es schien die gelbe Sonne auf die **weiße** Straße, doch dann zogen **schwarze** Wolken auf. Es begann zu regnen. Deshalb rannte Paul heute den ganzen Weg zur Schule. Während der ersten Unterrichtsstunde, Paul hatte Deutschunterricht, hörte der Regen allerdings auch schon wieder auf und die Sonne schielte hinter den, nun nicht mehr **schwarzen**, sondern eher **weißen** Wolken hervor. In der Pause spielte er mit seinen Freunden auf dem Schulhof Fußball.
@@ -45,9 +47,9 @@ autor: Valentin Hofgärtner
 ---
 ## Ablauf
 
-- Zwei Personen sitzen in der Mattenmitte Rücken an Rücken, die Hände auf den Knien.
-- Eine Person reagiert auf das Wort "schwarz", die andere auf "weiß".
+- Zwei Partner sitzen in der Mattenmitte Rücken an Rücken, die Hände auf den Knien.
+- Ein Partner reagiert auf das Wort "schwarz", der andere auf "weiß".
 - Der Trainer erzählt eine Geschichte, in der beide Wörter öfter vorkommen oder ruft einfach nur die Wörter.
 - Fällt das eigene Wort, läuft man los und versucht, das Ende der Matte zu erreichen.
-- Die andere Person versucht, sie zu fangen.
+- Der andere versucht, ihn zu fangen.
 

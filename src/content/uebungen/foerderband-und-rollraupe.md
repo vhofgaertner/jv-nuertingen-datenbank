@@ -14,19 +14,20 @@ niveau:
   - Fortgeschrittene
 verwandteUebungen:
   - baumstaemme
-  - zwillingsbaumstamm
 autor: Valentin Hofgärtner
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---
+## Ablauf
+
 Bei beiden Übungen liegen mehrere Kinder dicht nebeneinander auf der Matte.
 
-## Förderband: Die Reihe rollt
+### Förderband: Die Reihe rollt
 
 - Ein Kind legt sich quer über die anderen.
 - Das Förderband rollt gemeinsam in eine Richtung und transportiert das obere Kind.
 - Ist es am Ende des Förderbandes angekommen, kommt das nächste Kind nach oben.
 
-## Rollraupe: Ein Kind rollt
+### Rollraupe: Ein Kind rollt
 
 - Alle liegen auf dem Bauch.
 - Das Kind am Anfang der Reihe rollt quer über alle anderen und legt sich am Ende dazu.

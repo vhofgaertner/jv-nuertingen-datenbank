@@ -12,7 +12,7 @@ gruppengroesse:
   - Großgruppe
 faehigkeiten:
   - Schnelligkeit
-  - Koordination
+  - Ausdauer
   - Taktik
 alter:
   - Kinder

@@ -11,6 +11,7 @@ faehigkeiten:
   - Koordination
 alter:
   - Kinder
+  - Jugendliche
 niveau:
   - Einsteiger
   - Fortgeschrittene

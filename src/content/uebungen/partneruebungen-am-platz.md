@@ -1,6 +1,6 @@
 ---
 titel: Partnerübungen am Platz
-kurz: Sammlung von Kraft- und Gleichgewichtsübungen zu zweit, für die man keinen Laufweg braucht
+kurz: Sammlung von Kraft- und Gleichgewichtsübungen zu zweit, für die man keinen Laufweg braucht.
 bereich:
   - Aufwärmen
 gruppengroesse:
@@ -43,11 +43,9 @@ autor: Valentin Hofgärtner
 ### Geschicklichkeit und Gleichgewicht
 
 - **Gemeinsam aufstehen:** Rücken an Rücken sitzen, die Arme einhaken und zusammen aufstehen, ohne die Hände aufzusetzen.
-- **Drüber und drunter:** Ein Partner ist in der Bankposition. Der andere springt über ihn und krabbelt unter ihm hindurch.
-- **Flieger:** Ein Partner liegt auf dem Rücken und setzt die Füße an die Hüfte des anderen. Er hebt ihn hoch, bis er waagerecht schwebt, erst mit und dann ohne Hände.
+- **Drüber und drunter:** Ein Partner ist in der Bankposition. Der andere bewegt sich mehrmals hintereinander über ihn und unter ihm hindurch.
+  - **Springen:** über den Partner springen und unter ihm hindurchkrabbeln.
+  - **Rollen:** quer über seinen Rücken und dann unter ihm hindurch rollen. Schneller geht es, wenn man sich am Revers des Partners festhält und sich nach dem Rollen gleich unter ihn zieht.
+  - **Mit Fallschule:** über seinen Rücken Vorwärtsfallschule statt rollen, dann auf dem Rücken unter ihm hindurch.
+- **Flieger:** Ein Partner liegt auf dem Rücken und setzt die Füße an die Hüfte des anderen. Er hebt ihn hoch, bis der Obere waagerecht schwebt, erst mit und dann ohne Hände. Der Obere muss Körperspannung halten.
 - **Handstand mit Hilfe:** Ein Partner schwingt in den Handstand, der andere hält ihn an den Oberschenkeln.
-
-## Hinweise
-
-- Beim Flieger und beim Klettern genug Abstand zu anderen Paaren halten.
-- Wer hebt oder trägt, hält den Rücken gerade.

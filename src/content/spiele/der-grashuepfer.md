@@ -10,12 +10,12 @@ gruppengroesse:
 faehigkeiten:
   - Koordination
   - Kraft
-  - Ausdauer
   - Taktik
 alter:
   - Kinder
 niveau:
   - Einsteiger
+  - Fortgeschrittene
 verwandteTechniken:
   - ushiro-ukemi
 autor: Valentin Hofgärtner

@@ -17,14 +17,16 @@ niveau:
   - Fortgeschrittene
 material:
   - Reifen oder umgedrehte Matten als Bau
+verwandteSpiele:
+  - goldener-hirsch
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 
 - Zwei Kinder sind Wölfe, mindestens eines ist der Judohase. Alle übrigen sind normale Häschen.
-- Im Feld gibt es einen Bau für den Judohaseny, den die Wölfe nicht betreten dürfen.
+- Im Feld gibt es einen Bau für den Judohasen, den die Wölfe nicht betreten dürfen.
 - Die Wölfe jagen die Häschen. Wer erwischt wird, geht in die Hocke und wartet auf Hilfe.
 - Der Judohase flitzt aus dem Bau und tippt wartende Häschen an, damit sie weiterlaufen können.
-- Außerhalb des Baus können die Wölfe auch Judohasen fangen. Dann wird er zu einem normalen Hase und kann nicht mehr befreien.
+- Außerhalb des Baus können die Wölfe auch den Judohasen fangen. Dann wird er zu einem normalen Häschen und kann niemanden mehr befreien.
 - Schluss ist, wenn kein Judohase mehr übrig ist oder den Wölfen die Puste ausgeht.

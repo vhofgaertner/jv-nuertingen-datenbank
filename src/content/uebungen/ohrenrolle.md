@@ -12,10 +12,15 @@ trainingsform:
   - Vorübung
 alter:
   - Kinder
+  - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
 verwandteTechniken:
   - zenpo-kaiten-ukemi
+verwandteUebungen:
+  - purzelbaum
+  - fallschule-mit-partner-in-der-bank
 autor: Valentin Hofgärtner
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---

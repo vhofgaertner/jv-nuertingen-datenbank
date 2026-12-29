@@ -19,7 +19,7 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 
-- Durcheinander laufen
+- Alle laufen durcheinander.
 - Der Trainer sagt an, wie sich die Kinder begrüßen, z. B.:
   - sich durch die Beine hindurch die Hand geben
   - den Namen des anderen rückwärts aussprechen
@@ -27,4 +27,4 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
   - gleichzeitig hochspringen und abklatschen
   - in die Hocke gehen, gegenseitig umstoßen und Fallschule
   - links antäuschen, rechts vorbeilaufen
-  - Arme einhacken und gemeinsam im Kreis drehen
+  - Arme einhaken und gemeinsam im Kreis drehen

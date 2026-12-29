@@ -7,7 +7,7 @@ gruppengroesse:
   - Großgruppe
 faehigkeiten:
   - Schnelligkeit
-  - Koordination
+  - Konzentration
 alter:
   - Kinder
   - Jugendliche

@@ -14,6 +14,7 @@ alter:
   - Jugendliche
   - Erwachsene
 niveau:
+  - Einsteiger
   - Fortgeschrittene
 entwurf: false
 ---

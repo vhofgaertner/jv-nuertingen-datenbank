@@ -8,6 +8,7 @@ spielform:
   - Kooperation
 gruppengroesse:
   - Kleingruppe
+  - Großgruppe
 faehigkeiten:
   - Schnelligkeit
   - Taktik
@@ -15,21 +16,20 @@ faehigkeiten:
 alter:
   - Kinder
   - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene
 variationen: |-
-  - Der Habicht ist kein Kind außerhalb der Schlange, sondern das vorderste Kind der Schlange.
-  - Statt einer Schlange gibt es zwei Schlangen. Das vorderste Kind ist jeweils der Habicht und versucht das Küken der anderen Schlange zu fangen.
-verwandteSpiele:
-  - kueken-fangen
+  - Der Habicht steht nicht außerhalb, sondern ist die vorderste Person der Schlange.
+  - **Küken fangen:** Zwei Schlangen mit je etwa fünf Personen stehen sich gegenüber. Die vorderste Person ist jeweils der Habicht und versucht, das Küken der anderen Schlange zu fangen. Gleichzeitig schützt jede Schlange ihr eigenes Küken.
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 
 - Die Gruppe steht in einer Schlange, jeder fasst den Vordermann an der Hüfte.
-- Ein Kind ist der Habicht und steht zwei Schritte vor der Schlange.
-- Der Habicht versucht, das letzte Kind der Schlange (das Küken) zu berühren.
-- Das vorderste Kind (die Henne) versperrt ihm den Weg. Festhalten darf sie ihn nicht.
+- Eine Person ist der Habicht und steht zwei Schritte vor der Schlange.
+- Der Habicht versucht, die letzte Person der Schlange (das Küken) zu berühren.
+- Die vorderste Person (die Henne) versperrt ihm den Weg. Festhalten darf sie ihn nicht.
 - Der Habicht gewinnt auch, wenn die Schlange auseinanderreißt.

@@ -5,7 +5,6 @@ spielform:
   - Kooperation
   - Kennenlernen/Auflockerung
 gruppengroesse:
-  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Koordination

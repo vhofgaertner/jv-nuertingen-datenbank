@@ -12,6 +12,7 @@ alter:
   - Kinder
 niveau:
   - Einsteiger
+  - Fortgeschrittene
 autor: Valentin Hofgärtner
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---

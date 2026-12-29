@@ -7,6 +7,7 @@ spielform:
   - Ball
   - Kooperation
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Konzentration

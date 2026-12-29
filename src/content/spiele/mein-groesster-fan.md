@@ -8,6 +8,7 @@ gruppengroesse:
 alter:
   - Kinder
   - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene
@@ -19,4 +20,4 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 - Immer zwei spielen „Schnick, Schnack, Schnuck“ gegeneinander. Es gewinnt, wer zuerst zwei Runden für sich entscheidet.
 - Der Verlierer wird zum größten Fan: Er läuft dem Gewinner hinterher und feuert ihn an.
 - Der Gewinner sucht sich einen anderen Gewinner als nächsten Gegner.
-- Am Ende stehen sich zwei Spieler mit ihren großen Fangruppen gegenüber.
+- Am Ende stehen sich zwei Personen mit ihren großen Fangruppen gegenüber.

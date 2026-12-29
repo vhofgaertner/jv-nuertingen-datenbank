@@ -5,6 +5,7 @@ spielform:
   - Fangen
   - Kämpfen
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Kraft
@@ -14,10 +15,13 @@ alter:
   - Jugendliche
 niveau:
   - Einsteiger
+  - Fortgeschrittene
 variationen: |-
   - Eine Schildkröte gilt erst als umgedreht, wenn sie im Haltegriff liegt.
   - Für Ältere: Hebel und Würgetechniken sind erlaubt. Wer abschlägt, gilt als umgedreht.
   - Wer das Feld seitlich verlässt, gilt als umgedreht.
+verwandteSpiele:
+  - schmuggler
 autor: Valentin Hofgärtner
 ---
 ## Ablauf

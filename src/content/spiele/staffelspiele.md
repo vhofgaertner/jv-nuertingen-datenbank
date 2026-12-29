@@ -2,7 +2,8 @@
 titel: Staffelspiele
 alternativeNamen:
   - Staffellauf
-kurz: Sammlung kurzer Staffeln, bei denen immer eine Person oder ein Paar unterwegs ist und die anderen warten
+  - Parcours
+kurz: Sammlung kurzer Staffeln, bei denen immer eine Person oder ein Paar unterwegs ist und die anderen warten.
 spielform:
   - Staffel
 gruppengroesse:
@@ -31,19 +32,19 @@ material:
   - (kleiner Kasten)
   - (Sandsäckchen)
   - (Puzzles)
+  - (Geräte für einen Parcours)
 variationen: |-
   - Hin- und Rückweg mit verschiedenen Aufgaben.
-  - Jede Mannschaft denkt sich eine Aufgabe für alle aus.
-  - Ohne Wettkampf: Alle Mannschaften achten nur auf die saubere Ausführung.
-  - **Auf Zeit:** Es gewinnt die Mannschaft, die in einer festen Zeit die meisten Runden schafft. Wer wie oft läuft, entscheidet sie selbst.
-  - **Freie Wahl:** Der Trainer nennt mehrere Fortbewegungsarten. Die Mannschaft teilt sie selbst auf, jede muss mindestens einmal vorkommen.
-  - **Pendelstaffel:** Jede Mannschaft steht je zur Hälfte auf beiden Seiten. Jeder läuft nur eine Strecke und klatscht drüben die nächste Person ab.
+  - Jedes Team denkt sich eine Aufgabe für alle aus.
+  - Ohne Wettkampf: Alle Teams achten nur auf die saubere Ausführung.
+  - **Auf Zeit:** Es gewinnt das Team, das in einer festen Zeit die meisten Runden schafft. Wer wie oft läuft, entscheidet es selbst.
+  - **Freie Wahl:** Der Trainer nennt mehrere Fortbewegungsarten. Das Team teilt sie selbst auf, jede muss mindestens einmal vorkommen.
+  - **Pendelstaffel:** Jedes Team steht je zur Hälfte auf beiden Seiten. Jeder läuft nur eine Strecke und klatscht drüben die nächste Person ab.
   - **Längere Laufwege:** Statt hin und zurück läuft man im Kreis auf den äußersten zwei Matten. Jedes Team startet in einer anderen Ecke der Mattenfläche.
   - **Kreisstaffel:** Die Teams sitzen sternförmig in der Mitte. Wer dran ist, läuft außen eine Runde um alle herum und setzt sich hinten wieder an. Die Reihe rückt nach.
   - **Staffelstab:** Statt abzuklatschen wird ein Staffelstab übergeben. Er muss bei jeder Aufgabe mittransportiert werden. Als Variante Transport ohne Hände.
 verwandteSpiele:
   - kartenjagd
-  - der-parcours
   - reihenstaffeln
   - tic-tac-toe
   - laufbiathlon
@@ -51,12 +52,12 @@ autor: Valentin Hofgärtner
 ---
 ## Ablauf
 
-- Gleich große Mannschaften bilden, am besten 3 bis 5 Personen. Jede stellt sich hintereinander an einer Mattenseite hinter einem Hütchen auf.
+- Gleich große Teams bilden, am besten 3 bis 5 Personen. Jedes stellt sich hintereinander an einer Mattenseite hinter einem Hütchen auf.
 - Der Trainer gibt die Aufgabe vor und macht sie einmal vor.
-- Auf das Startsignal bewegt sich die erste Person jeder Mannschaft zur anderen Seite und wieder zurück. Dann klatscht sie die nächste ab und stellt sich hinten an.
-- Die Mannschaft, bei der zuerst alle wieder da sind, gewinnt.
+- Auf das Startsignal bewegt sich die erste Person jedes Teams zur anderen Seite und wieder zurück. Dann klatscht sie die nächste ab und stellt sich hinten an.
+- Das Team, bei dem zuerst alle wieder da sind, gewinnt.
 - Danach mit einer neuen Aufgabe weitermachen.
-- Fehlt in einer Mannschaft jemand, läuft dort eine Person zweimal.
+- Fehlt in einem Team jemand, läuft dort eine Person zweimal.
 
 ## Mögliche Aufgaben
 
@@ -82,6 +83,7 @@ Hier sind mehrere gleichzeitig unterwegs. Zu zweit tauscht man auf der anderen S
 
 #### Hindernis oder Aufgabe auf der Strecke
 
+- **Parcours** (z. B. Medizinbälle, Reifen, Kästen, Gürtel): Der Trainer baut auf der Strecke einen Hindernisparcours auf, der zum Alter der Gruppe passt.
 - **Slalom** (Hütchen): um mehrere Hütchen laufen. Varianten: dabei einen Ball prellen oder mit dem Fuß oder Hockeyschlägern führen oder spezielle Gangart.
 - **Reifen:** Auf der Strecke liegt ein Reifen, durch den jede Person einmal ganz hindurchsteigt. Variante: mit dem Reifen um die Hüfte laufen und ihn an die nächste Person übergeben, auch zu zweit in einem Reifen.
 - **Gürtel binden:** zur anderen Seite laufen, dort den Gürtel aus- und wieder richtig anziehen, dann zurücklaufen.
@@ -93,7 +95,7 @@ Hier sind mehrere gleichzeitig unterwegs. Zu zweit tauscht man auf der anderen S
 - **Ball rollen:** einen Ball im Vierfüßlergang mit dem Kopf vor sich herschieben.
 - **Eierlauf** (kleiner Ball, Löffel oder Schläger): einen kleinen Ball auf einem Löffel oder Tischtennisschläger balancieren. Variante: Slalom.
 - **Krabbe mit Gepäck** (Hütchen): im Krabbengang ein Hütchen auf dem Bauch transportieren, ohne dass es herunterfällt.
-- **Pass-Staffel** (Ball): Die Mannschaft steht je zur Hälfte auf beiden Seiten. Man passt den Ball hinüber, läuft hinterher und stellt sich dort hinten an.
+- **Pass-Staffel** (Ball): Das Team steht je zur Hälfte auf beiden Seiten. Man passt den Ball hinüber, läuft hinterher und stellt sich dort hinten an.
 
 #### Etwas holen oder ablegen
 

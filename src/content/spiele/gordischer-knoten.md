@@ -4,6 +4,7 @@ kurz: Alle greifen blind nach den Händen der anderen und entwirren den Knoten g
 spielform:
   - Kooperation
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Koordination

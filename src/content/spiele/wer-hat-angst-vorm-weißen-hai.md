@@ -7,18 +7,23 @@ kurz: Die Gruppe versucht, am weißen Hai vorbei auf die andere Seite zu kommen.
 spielform:
   - Fangen
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Schnelligkeit
   - Taktik
 alter:
   - Kinder
+  - Jugendliche
 niveau:
   - Einsteiger
   - Fortgeschrittene
 variationen: |-
   - Gefangene setzen sich an Ort und Stelle hin und dürfen die Läufer in den nächsten Runden mit den Armen behindern.
   - King-Kong, komm!: Statt des Wechselrufs ruft die Gruppe laut „King-Kong, komm!“ und läuft los.
+verwandteSpiele:
+  - schildkroeten-umdrehen
+  - schmuggler
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---

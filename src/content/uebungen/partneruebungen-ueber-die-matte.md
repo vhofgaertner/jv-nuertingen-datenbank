@@ -1,6 +1,6 @@
 ---
 titel: Partnerübungen über die Matte
-kurz: Sammlung von Übungen zum Aufwärmen, bei denen sich zwei Partner gemeinsam von einer Mattenseite zur anderen bewegen
+kurz: Sammlung von Übungen zum Aufwärmen, bei denen sich zwei Partner gemeinsam von einer Mattenseite zur anderen bewegen.
 bereich:
   - Aufwärmen
 gruppengroesse:
@@ -18,7 +18,6 @@ niveau:
 variationen: |-
   - Auf dem Rückweg eine andere Übung machen.
   - Nach jeder Bahn den Partner wechseln.
-  - Als Staffel in Mannschaften.
 verwandteSpiele:
   - staffelspiele
 verwandteUebungen:
@@ -37,14 +36,19 @@ autor: Valentin Hofgärtner
 
 - **Schubkarre:** Ein Partner läuft auf den Händen, der andere hält seine Beine. Leichter: an den Oberschenkeln oder Knien halten statt an den Füßen.
 - **Huckepack:** Ein Partner trägt den anderen auf dem Rücken.
-- **Schlitten:** Ein Partner sitzt auf der Matte und hält sich am Gürtel fest, der andere zieht ihn.
-- **Mattenputzen:** Ein Partner liegt ausgestreckt auf der Matte und macht sich fest. Der andere zieht ihn an den Händen oder Füßen und „putzt“ mit ihm die Matte.
+- **Schlitten:** Ein Partner liegt auf dem Rücken, der Kopf zeigt in Laufrichtung. Der andere zieht ihn mit einem ausgezogenen Gürtel über die Matte. Wenn nicht anders angegeben, hält der Liegende den Gürtel in der Mitte und der Ziehende in jeder Hand ein Ende. Geht auch im Sitzen, mit dem Gesicht zum Ziehenden. Das trainiert zusätzlich Gleichgewicht und Körperspannung des Sitzenden.
+  - **Rückwärts laufen:** rückwärts laufen und den Partner gleichmäßig mitziehen.
+  - **Anreißen in Auslage:** einen Schritt zurück machen, in Auslage stehen und den Partner mit einem Ruck heranziehen, wie beim Basis-Uchi-komi. Die Auslage abwechseln.
+  - **Anreißen im Parallelstand:** genauso, aber die Füße stehen parallel und beide Hände ziehen gleichmäßig nach vorne oben.
+  - **Klettern:** Jeder hält ein Gürtelende. Entweder zieht sich der Liegende am Gürtel zum Stehenden heran, oder der Stehende zieht den Liegenden Hand über Hand zu sich.
+  - **Vorwärts ziehen:** Der Ziehende dreht sich um, legt die Gürtelenden über die Schultern und läuft vorwärts.
+- **Mattenputzen:** Ein Partner liegt auf dem Bauch, der andere steht vor seinem Kopf. Der Liegende greift in beide Hosenbeine und zieht sich zum Stehenden heran, ohne mit den Füßen zu helfen. Dann geht der Stehende weiter, bis die Arme des Liegenden wieder gestreckt sind, und so weiter. Nur den Stoff greifen, nicht um das Bein und nicht im Pistolengriff. Geht auch auf dem Rücken liegend.
 - [Das Affenbaby](/uebungen/das-affenbaby/)
 
 ### Rollen und springen
 
-- **Clowns-Rolle:** Ein Partner liegt auf dem Rücken, der andere steht mit den Füßen neben seinem Kopf. Beide halten sich gegenseitig an den Knöcheln. Der Stehende rollt vorwärts ab und zieht den Liegenden dabei zum Stand hoch. So rollen sie abwechselnd weiter.
-- [Zwillingsbaumstamm](/uebungen/zwillingsbaumstamm/)
+- **Clowns-Rolle:** Ein Partner liegt auf dem Rücken, der andere steht mit den Füßen neben seinem Kopf. Beide halten sich gegenseitig an den Knöcheln. Der Stehende rollt vorwärts ab und zieht den Liegenden dabei zum Stand hoch. So rollen sie abwechselnd weiter. Geht auch rückwärts.
+- [Zwillingsbaumstamm](/uebungen/baumstaemme/)
 - **Bockspringen und Durchkrabbeln:** Ein Partner macht sich als Bock klein, der andere springt darüber. Dann stellt sich der Bock breitbeinig hin, und der andere krabbelt durch. Danach wird getauscht.
 
 ### Gemeinsam gehen

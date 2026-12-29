@@ -11,6 +11,7 @@ faehigkeiten:
 alter:
   - Kinder
   - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene
@@ -19,12 +20,13 @@ material:
 variationen: |-
   - Einen zusammengelegten Gürtel statt eines Balls nehmen.
 verwandteSpiele:
-  - fangen-mit-schnick-schnack-schnuck
+  - schwarz-oder-weiß
+  - zahlenkampf
 autor: Valentin Hofgärtner
 ---
 ## Ablauf
 
 - Die Partner stehen sich gegenüber, zwischen ihnen liegt ein Ball.
 - Der Trainer ruft in beliebiger Reihenfolge „Kopf“, „Schulter“, „Knie“, „Fuß“ oder „Ball“.
-- Bei Körperteilen berühren die genannte Stelle am eigenen Körper.
+- Bei Körperteilen berühren beide die genannte Stelle am eigenen Körper.
 - Bei „Ball“ versuchen beide, den Ball zu berühren. Wer langsamer ist, verliert die Runde.

@@ -9,6 +9,7 @@ gruppengroesse:
   - Großgruppe
 faehigkeiten:
   - Schnelligkeit
+  - Ausdauer
   - Koordination
 alter:
   - Kinder
@@ -17,6 +18,8 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+verwandteUebungen:
+  - purzelbaum
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
@@ -29,4 +32,4 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 
 ## Hinweise
 
-- Es kann eng werden. Darauf achten, dass die Kinder nicht ineinander rollen.
+- Es kann eng werden. Darauf achten, dass beim Rollen niemand zusammenstößt.

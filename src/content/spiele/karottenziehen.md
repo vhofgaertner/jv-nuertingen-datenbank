@@ -5,6 +5,7 @@ spielform:
   - Kämpfen
   - Kooperation
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Kraft

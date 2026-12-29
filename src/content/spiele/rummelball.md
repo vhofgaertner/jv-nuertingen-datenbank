@@ -36,4 +36,4 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 
 ## Hinweise
 
-- Wenn sich viele Kinder um den Ball drängen, genau hinschauen und rechtzeitig unterbrechen.
+- Wenn sich viele um den Ball drängen, genau hinschauen und rechtzeitig unterbrechen.

@@ -12,6 +12,7 @@ faehigkeiten:
   - Taktik
 alter:
   - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene

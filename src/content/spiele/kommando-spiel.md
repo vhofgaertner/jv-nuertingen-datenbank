@@ -25,7 +25,7 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 ## Ablauf
 
 - Alle laufen locker auf der Stelle oder durch den Raum.
-- Der Spielleiter sagt „Kommando“ und danach eine Übung, z. B. „Kommando: auf den Bauch legen!“. Alle machen sie sofort.
+- Der Trainer sagt „Kommando“ und danach eine Übung, z. B. „Kommando: auf den Bauch legen!“. Alle machen sie sofort.
 - Fehlt das Wort „Kommando“, darf niemand die Übung machen.
 - Wer sie trotzdem macht, bekommt eine vorher festgelegte Zusatzaufgabe.
 

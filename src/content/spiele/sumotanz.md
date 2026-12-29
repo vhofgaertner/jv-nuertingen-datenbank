@@ -4,6 +4,7 @@ kurz: Die Gruppe steht in Sumo-Stellung im Kreis und klatscht und stampft gemein
 spielform:
   - Kennenlernen/Auflockerung
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Koordination

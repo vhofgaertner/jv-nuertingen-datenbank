@@ -7,11 +7,12 @@ gruppengroesse:
   - Großgruppe
 faehigkeiten:
   - Schnelligkeit
+  - Ausdauer
   - Taktik
-  - Konzentration
 alter:
   - Kinder
   - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene
@@ -23,7 +24,7 @@ quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---
 ## Ablauf
 
-- Ein Kind ist der Zauberer und geht kurz aus der Halle.
+- Eine Person ist der Zauberer und geht kurz aus der Halle.
 - Die Gruppe bestimmt währenddessen heimlich den Goldenen Hirsch.
 - Der Zauberer kommt zurück und versucht, alle durch Abschlagen zu verzaubern.
 - Wer verzaubert ist, bleibt stehen und streckt eine Hand nach oben.

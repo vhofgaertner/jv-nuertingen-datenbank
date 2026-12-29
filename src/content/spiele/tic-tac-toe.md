@@ -30,7 +30,7 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 ## Ablauf
 
 - Das Spielfeld mit neun Feldern (3 x 3) liegt auf der einen Seite der Matte, der Startpunkt ist auf der anderen Mattenseite.
-- Die erste Person in jedem Team startet am Startpunkt mit einem Spielstein, läuft damit Spielfeld und plaziert in einem Feld.
+- Die erste Person in jedem Team startet am Startpunkt mit einem Spielstein, läuft damit zum Spielfeld und legt ihn in ein Feld.
 - Danach läuft man zurück und die nächste Person des Teams läuft los.
 - Sind bereits alle drei Spielsteine eines Teams gelegt, aber es gibt noch keinen Gewinner, wird ein bereits gelegter Stein umgelegt.
 - Es gewinnt, wer zuerst drei eigene Steine in einer Reihe, Spalte oder Diagonale hat.

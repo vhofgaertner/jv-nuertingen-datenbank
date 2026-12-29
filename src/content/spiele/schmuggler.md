@@ -4,6 +4,7 @@ kurz: Schmuggler versuchen, an den Wachleuten vorbei Gürtel zu erbeuten, ohne a
 spielform:
   - Fangen
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Schnelligkeit

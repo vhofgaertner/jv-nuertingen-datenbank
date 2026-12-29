@@ -2,7 +2,7 @@
 titel: Luftballon-Battle
 kurz: Eine Minute lang möglichst viele Luftballons gleichzeitig in der Luft halten.
 spielform:
-  - Sonstiges
+  - Ball
 gruppengroesse:
   - alleine
   - zu zweit
@@ -30,6 +30,6 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 ## Ablauf
 
 - Viele Luftballons aufblasen.
-- Jeder Spieler/jedes Team hat eine Minute Zeit und hält so viele Ballons wie möglich in der Luft, z. B. mit Händen und Füßen.
+- Jedes Kind/jedes Team hat eine Minute Zeit und hält so viele Ballons wie möglich in der Luft, z. B. mit Händen und Füßen.
 - Festhalten ist nicht erlaubt.
 - Am Ende zählen nur die Ballons, die noch in der Luft sind. Wer mehr hat, gewinnt.

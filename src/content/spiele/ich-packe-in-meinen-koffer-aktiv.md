@@ -7,6 +7,7 @@ gruppengroesse:
   - Kleingruppe
 faehigkeiten:
   - Kraft
+  - Konzentration
 alter:
   - Jugendliche
   - Erwachsene

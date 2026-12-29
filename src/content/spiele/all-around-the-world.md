@@ -13,6 +13,8 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+verwandteSpiele:
+  - arme-beine-po
 autor: Valentin Hofgärtner
 variationen: "- Stadt, Essen, ... statt Sehenswürdigkeit"
 quelle: https://juniorteam.dokume.net/#/spielesammlung
@@ -21,5 +23,5 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 
 - Alle laufen durcheinander.
 - Der Trainer ruft eine Zahl in einer beliebigen Sprache.
-- TN finden sich in Gruppen in der Größe der Zahl zusammen.
+- Alle finden sich in Gruppen dieser Größe zusammen.
 - Jede Gruppe nennt eine Sehenswürdigkeit aus einem Land, in dem die Sprache gesprochen wird.

@@ -12,6 +12,8 @@ trainingsform:
   - Vorübung
 alter:
   - Kinder
+  - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
 verwandteTechniken:

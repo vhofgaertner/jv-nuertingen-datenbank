@@ -1,6 +1,6 @@
 ---
 titel: Tiergänge
-kurz: Die Kinder überqueren die Matte in Bahnen und bewegen sich dabei wie verschiedene Tiere.
+kurz: Sammlung von Tierbewegungen, mit denen die Kinder in Bahnen die Matte überqueren.
 bereich:
   - Aufwärmen
 gruppengroesse:
@@ -17,11 +17,8 @@ niveau:
 variationen: |-
   - Ein Kind macht ein Tier vor, die anderen raten und machen es nach.
   - Alle Kinder laufen durcheinander und machen auf Kommando ein Tier nach (z.B. Elefant mit Rüssel, Käfer auf dem Rücken liegend, Flamingo auf einem Bein, Robbe liegt auf dem Boden und greift die Füße, ...).
-  - Als Staffelspiel in Mannschaften.
+  - Als Staffelspiel in Teams.
 autor: Valentin Hofgärtner
-verwandteSpiele:
-  - feuer-wasser-blitz
-  - burger-pommes-spiel
 ---
 ## Ablauf
 

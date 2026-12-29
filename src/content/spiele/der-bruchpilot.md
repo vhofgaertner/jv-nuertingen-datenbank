@@ -5,6 +5,7 @@ spielform:
   - Fallschule
   - Bewegungsgeschichte
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Koordination
@@ -18,7 +19,8 @@ verwandteTechniken:
   - yoko-ukemi
 autor: Valentin Hofgärtner
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
-variation: "Die Flugzeuge starten (loslaufen), steigen hoch (auf Zehenspitzen), fliegen durch Turbulenzen (Zickzack), müssen notlanden (Fallschule), werden repariert (kurz liegen bleiben) und heben wieder ab."
+variationen: |-
+  - **Als Geschichte:** Die Flugzeuge starten (loslaufen), steigen hoch (auf Zehenspitzen), fliegen durch Turbulenzen (Zickzack), müssen notlanden (Fallschule), werden repariert (kurz liegen bleiben) und heben wieder ab.
 ---
 ## Ablauf
 

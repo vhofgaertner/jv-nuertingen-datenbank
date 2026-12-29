@@ -26,7 +26,7 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 - Das Krankenhaus mit umgedrehten Matten oder einer Weichbodenmatte in der Mitte markieren.
 - Ein Kind ist die Krankheit und steckt andere durch Abschlagen an.
 - Wer angesteckt ist, legt sich auf den Rücken und zappelt mit Armen und Beinen.
-- Zwei andere Kinder tragen den Kranken oder die Kranke ins Krankenhaus. Dort wird die Person gesund.
+- Zwei andere Kinder tragen den Kranken oder die Kranke ins Krankenhaus. Dort wird das Kind gesund.
 - Der Fänger gewinnt, wenn alle angesteckt sind.
 
 ## Hinweise

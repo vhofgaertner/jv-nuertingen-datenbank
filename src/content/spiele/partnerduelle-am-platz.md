@@ -1,6 +1,6 @@
 ---
 titel: Partnerduelle am Platz
-kurz: Sammlung kurzer Zweikämpfe im Stand und am Boden
+kurz: Sammlung kurzer Zweikämpfe im Stand und am Boden.
 spielform:
   - Kämpfen
 gruppengroesse:
@@ -21,6 +21,11 @@ material:
   - teilweise Gürtel
 variationen: |-
   - Duelle mit geschlossenen Augen.
+verwandteSpiele:
+  - die-mausefalle
+  - der-grashuepfer
+  - inselkoenig
+  - schlangenklau
 autor: Valentin Hofgärtner
 ---
 ## Ablauf
@@ -28,7 +33,9 @@ autor: Valentin Hofgärtner
 - Immer zwei Partner treten gegeneinander an. Der Trainer gibt das Duell vor.
 - Nach ein paar kurzen Runden das Duell oder den Partner wechseln.
 
-## Duelle im Stand
+## Mögliche Duelle
+
+### Im Stand
 
 - **Push-Hands:** Die Partner stehen gegenüber, die Handflächen berühren sich. Durch Drücken und Nachgeben bringt man den anderen dazu, einen Schritt zu machen. Greifen ist nicht erlaubt. Variationen: in der Hocke, auf einem Bein.
 - **Linienduell:** Beide stehen seitlich zueinander auf einer Linie und geben sich die Hand. Wer mit einem Fuß die Linie verlässt, verliert.
@@ -40,7 +47,7 @@ autor: Valentin Hofgärtner
   - Variante: anstatt den Rücken zu berühren muss ein Stück Stoff/Gürtel geklaut werden, den beide Partner hinten im Gürtel stecken haben.
 - **Tauziehen mit dem Gürtel:** Die Partner stehen sich an einer Linie gegenüber, z. B. an einer Mattenritze, und halten je ein Ende des Gürtels. Wer den anderen über die Linie zieht, gewinnt. Den Gürtel nicht plötzlich loslassen, sonst fällt der Partner nach hinten.
 
-## Duelle am Boden
+### Am Boden
 
 - **Bärenringen:** Beide starten im Vierfüßlerstand in einem Mattenfeld und schieben sich gegenseitig hinaus. Verloren hat, wer das Feld mit keinem Körperteil mehr berührt. Geht auch im Stand, dann umfassen sich die Partner.
 - **Sitzduell:** Beide sitzen sich gegenüber, nur der Hintern berührt den Boden. Gegenseitig versuchen die Partner sich umzukippen oder den Gegner dazu zu bringen, die Füße abzusetzen.

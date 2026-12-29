@@ -24,7 +24,7 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 
-- Zwei Mannschaften spielen auf den Knien gegeneinander.
+- Zwei Teams spielen auf den Knien gegeneinander.
 - Der Luftballon soll ins gegnerische Tor.
 - Gespielt wird nur mit Händen und Kopf.
 - Der Ballon darf nicht getragen werden.

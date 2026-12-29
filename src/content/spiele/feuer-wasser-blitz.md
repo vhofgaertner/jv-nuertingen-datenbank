@@ -9,7 +9,6 @@ gruppengroesse:
 faehigkeiten:
   - Schnelligkeit
   - Konzentration
-  - Ausdauer
 alter:
   - Kinder
 niveau:

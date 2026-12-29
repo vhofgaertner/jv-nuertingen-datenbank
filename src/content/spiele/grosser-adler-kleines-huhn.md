@@ -3,7 +3,9 @@ titel: Großer Adler, kleines Huhn
 kurz: Bei „Großer Adler“ machen sich alle groß, bei „kleines Huhn“ gehen sie in die Hocke und kippen nach hinten ab.
 spielform:
   - Fallschule
+  - Reaktion
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Koordination
@@ -13,6 +15,7 @@ alter:
 niveau:
   - Einsteiger
 verwandteSpiele:
+  - der-bruchpilot
   - feuer-wasser-blitz
   - kommando-spiel
   - burger-pommes-spiel

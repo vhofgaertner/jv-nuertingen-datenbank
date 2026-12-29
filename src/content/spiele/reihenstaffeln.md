@@ -1,6 +1,6 @@
 ---
 titel: Reihenstaffeln
-kurz: Sammlung kurzer Staffeln, bei denen die ganze Mannschaft in einer Reihe steht und gleichzeitig mitmacht
+kurz: Sammlung kurzer Staffeln, bei denen das ganze Team in einer Reihe steht und gleichzeitig mitmacht.
 spielform:
   - Staffel
   - Kooperation
@@ -21,7 +21,7 @@ niveau:
 material:
   - teilweise Bälle oder Medizinbälle
 variationen: |-
-  - Die Mannschaft muss auf diese Weise eine vorgegebene Strecke zurücklegen.
+  - Das Team muss auf diese Weise eine vorgegebene Strecke zurücklegen.
   - Zwei Aufgaben abwechseln, z. B. Bockspringen und Tunnel krabbeln.
 verwandteSpiele:
   - staffelspiele
@@ -30,9 +30,9 @@ quelle: https://www.vlamingo.de/staffelspiele/
 ---
 ## Ablauf
 
-- Gleich große Mannschaften bilden. Jede stellt sich hintereinander in einer Reihe auf.
-- Auf das Startsignal führen alle Mannschaften die gleiche Aufgabe aus. Meist rückt dabei immer eine Person von hinten nach vorne.
-- Es gewinnt die Mannschaft, die zuerst wieder in der Startreihenfolge steht oder auf die andere Seite gelangt ist.
+- Gleich große Teams bilden. Jedes stellt sich hintereinander in einer Reihe auf.
+- Auf das Startsignal führen alle Teams die gleiche Aufgabe aus. Meist rückt dabei immer eine Person von hinten nach vorne.
+- Es gewinnt das Team, das zuerst wieder in der Startreihenfolge steht oder auf die andere Seite gelangt ist.
 
 ## Mögliche Aufgaben
 

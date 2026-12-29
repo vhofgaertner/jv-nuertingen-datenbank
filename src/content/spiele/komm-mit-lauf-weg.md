@@ -2,10 +2,8 @@
 titel: Komm mit! Lauf weg!
 kurz: Ein Läufer tippt eine Gruppe an, und alle rennen eine Runde um die Matte. Wer als Letzter ankommt, ist der nächste Läufer.
 spielform:
-  - Fangen
   - Reaktion
 gruppengroesse:
-  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Schnelligkeit

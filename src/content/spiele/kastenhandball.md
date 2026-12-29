@@ -32,7 +32,7 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 
 ### Regeln
 
-- Zwei Mannschaften spielen gegeneinander, jede stellt einen Torhüter.
+- Zwei Teams spielen gegeneinander, jedes stellt einen Torhüter.
 - Die Torhüterzonen sind für alle anderen tabu, auch beim Passen.
 - Ein Tor zählt nur, wenn der Ball ganz durch das Kastenteil fliegt und der Werfer beim Wurf außerhalb der Zone ist.
 - Wer ein Tor erzielt, löst den eigenen Torhüter ab.

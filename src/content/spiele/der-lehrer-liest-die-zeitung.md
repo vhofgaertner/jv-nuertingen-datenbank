@@ -7,6 +7,7 @@ kurz: Alle schleichen sich an den Lehrer an. Wer sich noch bewegt, wenn er sich 
 spielform:
   - Reaktion
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Konzentration
@@ -19,13 +20,13 @@ niveau:
   - Einsteiger
   - Fortgeschrittene
 variationen: |-
-  - Hinter dem Lehrer liegt ein Gegenstand, z.B. ein Gürtel ("Gold"). Die Gruppe bringt ihn gemeinsam und möglichst versteckt zur Startlinie. Nach jedem Umdrehen darf der Lehrer dreimal raten, wer ihn hat. Rät er richtig, kommt der Gürtel wieder zurück hinter die Lehrer.
+  - Hinter dem Lehrer liegt ein Gegenstand, z.B. ein Gürtel ("Gold"). Die Gruppe bringt ihn gemeinsam und möglichst versteckt zur Startlinie. Nach jedem Umdrehen darf der Lehrer dreimal raten, wer ihn hat. Rät er richtig, kommt der Gürtel wieder zurück hinter den Lehrer.
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 
-- Ein Spieler ist der Lehrer und steht an einer Hallenseite mit dem Rücken zur Gruppe. Alle anderen starten auf der gegenüberliegenden Seite.
+- Ein Kind ist der Lehrer und steht an einer Hallenseite mit dem Rücken zur Gruppe. Alle anderen starten auf der gegenüberliegenden Seite.
 - Der Lehrer ruft „Der Lehrer, Lehrer liest die Zeitung“ und dreht sich danach um. Nur während des Rufens darf sich die Gruppe bewegen.
 - Wer sich nach dem Umdrehen noch bewegt, muss zurück zur Startlinie.
 - Wer zuerst beim Lehrer ankommt, gewinnt und ist der nächste Lehrer.

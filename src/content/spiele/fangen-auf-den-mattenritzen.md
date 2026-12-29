@@ -13,6 +13,7 @@ faehigkeiten:
 alter:
   - Kinder
   - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene
@@ -25,7 +26,7 @@ quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ## Ablauf
 
 - Alle dürfen sich nur auf den Ritzen zwischen den Matten bewegen.
-- Ein Kind ist Fänger. Damit man es erkennt, streckt es die Arme zur Seite aus.
+- Eine Person ist Fänger. Damit man sie erkennt, streckt sie die Arme zur Seite aus.
 - Wer abgeschlagen wird, wird ebenfalls Fänger und streckt auch die Arme aus.
 - Die Runde endet, wenn alle gefangen sind.
 

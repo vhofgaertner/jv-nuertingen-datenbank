@@ -12,6 +12,7 @@ faehigkeiten:
   - Ausdauer
 alter:
   - Jugendliche
+  - Erwachsene
 niveau:
   - Einsteiger
   - Fortgeschrittene
@@ -27,7 +28,7 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 
-- Zwei Mannschaften spielen auf zwei Tore.
-- Jeder Spieler darf den Ball nur einmal hintereinander berühren und nicht festhalten, ähnlich wie beim Volleyball.
+- Zwei Teams spielen auf zwei Tore.
+- Jeder darf den Ball nur einmal hintereinander berühren und nicht festhalten, ähnlich wie beim Volleyball.
 - Erlaubt sind alle Körperteile und jede Spielweise.
-- Wer gegen die Regel verstößt, muss an den Rand und z.B. 10 Liegestützen machen.
+- Wer gegen die Regel verstößt, muss an den Rand und z. B. 10 Liegestütze machen.

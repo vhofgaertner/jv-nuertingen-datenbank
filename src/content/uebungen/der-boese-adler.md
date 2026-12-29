@@ -16,6 +16,7 @@ niveau:
   - Einsteiger
 verwandteSpiele:
   - grosser-adler-kleines-huhn
+  - der-grashuepfer
 verwandteTechniken:
   - ushiro-ukemi
 autor: Valentin Hofgärtner
@@ -29,7 +30,7 @@ autor: Valentin Hofgärtner
 - Wer gestoßen wird, macht aus der Hocke eine Rückwärtsfallschule.
 - Danach wird ein anderes Kind der böse Adler.
 
-## Darauf achten
+## Hinweise
 
 - **Kopf:** Das Kinn bleibt auf der Brust, als würde man dort ein Goldstück einklemmen. Der Kopf berührt die Matte nicht.
 - **Arme:** Mit gestreckten Armen abschlagen. Arme und Rücken kommen gleichzeitig auf.

@@ -5,6 +5,7 @@ spielform:
   - Fangen
   - Ball
 gruppengroesse:
+  - Kleingruppe
   - Großgruppe
 faehigkeiten:
   - Schnelligkeit
@@ -26,7 +27,7 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 
-- Zwei bis drei Kinder sind Jäger. Sie stehen rund um die Matte und bekommen je einen weichen Ball.
-- Die übrigen Kinder laufen als Hasen auf der Matte herum und weichen den Bällen aus.
+- Zwei bis drei Personen sind Jäger. Sie stehen rund um die Matte und bekommen je einen weichen Ball.
+- Alle anderen laufen als Hasen auf der Matte herum und weichen den Bällen aus.
 - Trifft ein Jäger einen Hasen, wechselt dieser die Seite und jagt mit.
 - Gewonnen hat, wer am längsten Hase bleibt.

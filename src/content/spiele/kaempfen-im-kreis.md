@@ -11,6 +11,7 @@ faehigkeiten:
   - Koordination
 alter:
   - Jugendliche
+  - Erwachsene
 niveau:
   - Fortgeschrittene
 variationen: "- Wer fällt, wechselt in einen zweiten Kreis und kämpft dort weiter."

@@ -11,6 +11,7 @@ faehigkeiten:
   - Ausdauer
 alter:
   - Kinder
+  - Jugendliche
 niveau:
   - Einsteiger
   - Fortgeschrittene

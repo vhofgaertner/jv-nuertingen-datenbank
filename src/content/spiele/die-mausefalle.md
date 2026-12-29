@@ -13,6 +13,7 @@ alter:
   - Kinder
 niveau:
   - Einsteiger
+  - Fortgeschrittene
 verwandteUebungen:
   - das-auto-in-die-garage
 autor: Valentin Hofgärtner
