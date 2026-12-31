@@ -147,7 +147,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
 
       <nav className="typen" aria-label="Kategorie">
         {[{ key: null, label: 'Alle' }, ...typen].map((t) => (
-          <button key={t.label} type="button" className={typ === t.key ? 'an' : ''} aria-pressed={typ === t.key} onClick={() => typWaehlen(t.key)}>
+          <button key={t.label} type="button" className={`${t.key ? `farbe-${t.key}` : ''}${typ === t.key ? ' an' : ''}`} aria-pressed={typ === t.key} onClick={() => typWaehlen(t.key)}>
             {t.label} <span className="anzahl">{t.key ? eintraege.filter((e) => e.typ === t.key).length : eintraege.length}</span>
           </button>
         ))}
@@ -270,11 +270,11 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
               )}
             </div>
           ) : (
-            <ul className={`raster${ansicht === 'liste' ? ' liste' : ''}${typ ? ' in-kategorie' : ''}`}>
+            <ul className={`raster${ansicht === 'liste' ? ' liste' : ''}`}>
               {treffer.map((e) => (
                 <li key={`${e.typ}/${e.id}`}>
                   {/* Ohne Bild kein Platzhalter: die Karte zeigt dafür mehr Text und oben einen Streifen in der Farbe der Kategorie */}
-                  <a className={`karte${zeigtBilder && e.vorschau ? '' : ` ohne-bild karte-${e.typ}`}`} href={e.link}>
+                  <a className={`karte farbe-${e.typ}${zeigtBilder && e.vorschau ? '' : ' ohne-bild'}`} href={e.link}>
                     {zeigtBilder && e.vorschau && (
                       <div className="vorschau">
                         <img src={e.vorschau} alt="" loading="lazy" width={480} height={320} />
