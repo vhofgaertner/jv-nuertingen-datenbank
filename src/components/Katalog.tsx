@@ -9,8 +9,9 @@ interface Props {
 }
 type Auswahl = Record<string, string[]>;
 
-/** Ab diesem Anteil an Einträgen mit Titelbild bietet eine Kategorie die Kacheln mit Bild an */
-const BILDANTEIL = 0.9;
+/** Ab diesem Anteil an Einträgen mit Titelbild gibt es die Kacheln mit Bild. In einer Kategorie reichen wenige Bilder,
+ *  bei „Alle“ müssen es fast alle sein: Sonst stehen dort die Spiele mit Bild zwischen lauter Techniken ohne */
+const BILDANTEIL = { kategorie: 0.2, alle: 0.9 };
 
 /** Für die Suche: Kleinbuchstaben ohne Akzente, Bindestriche und Leerzeichen ("osotogari" findet "O-soto-gari") */
 const norm = (s: string) =>
@@ -58,11 +59,10 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
     localStorage.setItem('ansicht', a);
     localStorage.setItem('kachelbilder', bilder ? 'ja' : 'nein');
   };
-  // Kacheln mit und ohne Bild nebeneinander sehen unruhig aus. Bilder gibt es deshalb nur,
-  // wenn fast alle Einträge der Kategorie eines haben, bei „Alle“ fast alle Einträge überhaupt. Gezählt wird ohne Filter, damit der Knopf beim Filtern nicht verschwindet.
+  // Die Ansicht mit Bildern gibt es nur, wenn genug Einträge eines haben (siehe BILDANTEIL). Gezählt wird ohne Filter, damit der Knopf beim Filtern nicht verschwindet.
   const bilderMoeglich = useMemo(() => {
     const alle = eintraege.filter((e) => !typ || e.typ === typ);
-    return alle.length > 0 && alle.filter((e) => e.vorschau).length / alle.length >= BILDANTEIL;
+    return alle.length > 0 && alle.filter((e) => e.vorschau).length / alle.length >= (typ ? BILDANTEIL.kategorie : BILDANTEIL.alle);
   }, [eintraege, typ]);
   const zeigtBilder = bilderMoeglich && mitBild && ansicht === 'kacheln';
   useEffect(() => {

@@ -12,6 +12,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/foerderband-und-rollraupe.png
 verwandteUebungen:
   - baumstaemme
 autor: Valentin

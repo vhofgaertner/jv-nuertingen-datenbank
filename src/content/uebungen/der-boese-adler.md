@@ -14,6 +14,7 @@ alter:
   - Kinder
 niveau:
   - Einsteiger
+bild: ../../assets/bilder/der-boese-adler.png
 verwandteSpiele:
   - grosser-adler-kleines-huhn
   - der-grashuepfer

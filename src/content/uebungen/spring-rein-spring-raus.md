@@ -1,6 +1,6 @@
 ---
 titel: Spring rein, spring raus
-kurz: Alle hüpfen im Kreis auf der Stelle und springen auf Zuruf nach innen oder außen.
+kurz: Alle hüpfen um eine Mattenfläche auf der Stelle und springen auf Zuruf hinein oder hinaus.
 bereich:
   - Aufwärmen
 gruppengroesse:
@@ -17,6 +17,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/spring-rein-spring-raus.png
 variationen: |-
   - Weitere Kommandos ergänzen, z. B. links, rechts, hoch und runter.
   - Es gilt immer das Gegenteil des Kommandos.
@@ -28,10 +29,11 @@ quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf
 
-- Alle stehen im Kreis und hüpfen auf der Stelle.
+- Alle stehen um eine Mattenfläche und hüpfen auf der Stelle, z. B. um vier Matten in einer anderen Farbe.
 - Einer ruft „rein“ oder „raus“.
 - Alle springen sofort in die angesagte Richtung.
 
 ## Hinweise
 
 - Die ganze Zeit weiterhüpfen.
+- Ohne andersfarbige Matten geht es auch einfach im Kreis.

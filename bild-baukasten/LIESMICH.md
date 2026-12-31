@@ -32,6 +32,8 @@ Auf der Seite erscheint es, sobald im Eintrag `bild: ../../assets/bilder/klofang
 
 Eine Datei in `szenen/` anlegen, benannt nach dem Titel des Spiels (Kleinbuchstaben, Bindestriche, ä = ae). Am einfachsten eine ähnliche Szene kopieren und anpassen.
 
+Alle Sammlungen (z. B. Tiergänge) haben dasselbe Bild `sammlung`, eine Mappe auf Weiß. Es ist die einzige Szene ohne Matte und steht als fertiges SVG in `zeichnung`.
+
 - `feld: [9, 6]` ist die Größe des Bildausschnitts, immer im Verhältnis 3:2. Die Matte füllt das ganze Bild. Ein Paar oder ein kleiner Kreis: `[6, 4]`, normal: `[9, 6]`, große Aufbauten: `[12, 8]`.
 - Eine Matte (in echt 1 x 1 m) ist in diesen Maßen 1,5 x 1,5 groß, weil auch die Personen größer gezeichnet sind als in echt. Fugen liegen also bei 1.5, 3, 4.5 …
 - `matten: [0.75, 0.75]` verschiebt das Raster: Von links und von oben liegt dort eine Fuge, z. B. damit eine Startlinie oder Zone genau auf einer Fuge endet.
@@ -49,7 +51,7 @@ Eine Datei in `szenen/` anlegen, benannt nach dem Titel des Spiels (Kleinbuchsta
 | `person(x, y, { blick, farbe, haltung, trainer })` | Person. `haltung` ist der Name aus der Übersicht ohne `person-`, z. B. `'sitzend'`. `farbe`: `'blau'`, `'schwarz'`. Der Trainer ist immer grau, die Haarfarben wechseln von selbst |
 | `person(x, y, { arme: { links: [x, y] }, beine: { rechts: [x, y] } })` | führt einzelne Arme oder Beine bis zu einem Ort |
 | `person(x, y, { waagerecht: true, arme: … })` | die Arme sind waagerecht auf Schulterhöhe gestreckt und gehen ohne Strich in die Schulter über. Gilt es nur für einen Arm: `waagerecht: 'links'`. Im Liegen ist das von selbst so (abschalten mit `false`). Geht auch mit `'haende-vor'` und `'hand-vor'` |
-| `person(x, y, { springt: true })` | in der Luft: Neben der Person liegt ihr Schatten auf der Matte. Mit einer Zahl die Höhe in Metern, z. B. `springt: 1.2` |
+| `person(x, y, { springt: true })` | in der Luft: Neben der Person liegt ihr Schatten auf der Matte (auf roter Fläche rötlich). Mit einer Zahl die Höhe in Metern, z. B. `springt: 1.2` |
 | `person(x, y, { blass: 0.45 })` | dieselbe Person kurz vorher, z. B. vor dem Umfallen. Danach beiden dasselbe Aussehen geben: `wie(vorher, nachher)` |
 | `wie(person, vorbild)` | dieselbe Person noch einmal, z. B. in der zweiten Hälfte eines geteilten Bildes: gleiche Haut- und Haarfarbe |
 | `person(x, y, { haut: 'dunkel' })` | legt die Hautfarbe fest: `'hell'`, `'mittel'` oder `'dunkel'`. Ohne Angabe wechselt sie von selbst |
@@ -78,7 +80,7 @@ Liegen zwei Personen übereinander, am besten `'rumpf'` oder `'rumpf-ruecken'` n
 | `trennung(x)` | teilt das Bild mit einem schrägen Schnitt in zwei Szenen, z. B. links mit und rechts ohne Musik. `x` ist die Mitte, oben liegt der Schnitt 25 cm weiter rechts, unten 25 cm weiter links (bei 9 x 6). `trennung(x, y)` schneidet zusätzlich quer, dann sind es vier Felder. `trennung(null, y)` schneidet nur quer, für zwei Reihen übereinander. Beispiele: `partnerduelle-am-platz`, `reihenstaffeln` |
 | `marke('ameise', { an: person, seite: 180 })` | Symbol auf weißer Scheibe, direkt neben einer Person oder einer Gruppe (`an: [a, b]`). Fester Ort: `{ x, y }`. `grund: 'gelb'` färbt die Scheibe, `fuellung: 1.1` macht nur das Symbol darin größer |
 | `symbol('stern', { an: person, seite: 0 })` | Symbol ohne Scheibe |
-| `sprechblase(['feuer', 'wasser'], { an: trainer, seite: 'rechts', groesse: 1.2 })` | Sprechblase rechts oder links neben der Person. `groesse` vergrößert nur die Symbole darin. Zahl und Symbol gehören zusammen: `[['zwei', 'hand'], ['vier', 'fuss']]`. `betont: { hand: 'lila', fuss: 'gelb' }` hinterlegt Symbole farbig. `versatz: -0.5` setzt die Blase höher, `0.5` tiefer (in Metern). Kurze Wörter: `['hey']`, `['hi']`, `['komm-mit']`, hier vergrößert `groesse` auch die Blase |
+| `sprechblase(['feuer', 'wasser'], { an: trainer, seite: 'rechts', groesse: 1.2 })` | Sprechblase rechts oder links neben der Person. `groesse` vergrößert nur die Symbole darin. Zahl und Symbol gehören zusammen: `[['zwei', 'hand'], ['vier', 'fuss']]`. `betont: { hand: 'lila', fuss: 'gelb' }` hinterlegt Symbole farbig. `versatz: -0.5` setzt die Blase höher, `0.5` tiefer (in Metern). Kurze Wörter: `['hey']`, `['hi']`, `['hajime']`, hier vergrößert `groesse` auch die Blase. Bei Symbolen vergrößert `blase: 1.4` die ganze Blase samt Inhalt |
 | `kontakt('gelb', [x, y], [x, y])` | Flecken unter Körperteilen, die die Matte berühren: Füße `'gelb'`, Hände `'lila'`. In der Sprechblase dieselben Körperteile mit `betont` genauso hinterlegen |
 | `pfeil(von, nach, { bogen, beidseitig, huepfen: 3 })` | Laufweg. `von` und `nach` sind Personen, Geräte oder `[x, y]`. `huepfen` ist die Zahl der Sprünge (nach links negativ, z. B. `-3`, damit die Bögen oben sind), `hoehe` die Sprunghöhe in Metern |
 | `weg([ort, ort, ort], { eckig: 1 })` | Laufweg über mehrere Orte. `eckig`: gerade Strecken, die Zahl ist der Radius der Ecken in Metern |
@@ -118,6 +120,6 @@ Eine SVG-Datei in `bauteile/` oder `symbole/` anlegen, am besten eine vorhandene
 - Im Stehen und Knien ist zwischen Arm und Körper normalerweise ein Strich. Ohne Strich sind Arme, die waagerecht auf Schulterhöhe gestreckt sind (`waagerecht: true`, dazu `arme-seitlich` und `arme-beine-weit`), und die Arme aller Liegenden, damit man die Form des Judogis sieht. Liegt ein Arm am Körper, trennt sie nur eine Linie von der Hand bis zur Achsel. Greift im Stehen eine Hand tiefer oder höher, bleibt der Strich.
 - Sind in einem geteilten Bild (z. B. zwei Staffeln) auf beiden Seiten dieselben Personen, müssen Haut, Haare und Teamfarbe gleich sein: immer `wie` verwenden. Änderungen an einer Hälfte auch in der anderen machen.
 - Weiß ist normal. Blau sind Fänger, eine andere Rolle oder das zweite Team. Rot ist eine Zone. Grau ist der Trainer.
-- Kein Text im Bild, außer ganz kurzen Rufen in Sprechblasen wie „Hey“, „Hi“ und „Komm mit!“. Neue Wörter als Symbol anlegen (Großbuchstabe von -40 bis 40 hoch) und in `bauen.mjs` bei `WOERTER` eintragen. Symbole nur, wenn das Spiel sonst nicht zu erkennen ist.
+- Kein Text im Bild, außer ganz kurzen Rufen in Sprechblasen, die man in jeder Sprache versteht, wie „Hey“, „Hi“ und „Hajime!“. Deutsche Wörter durch Symbole ersetzen, weil die Seite vielleicht einmal in andere Sprachen übersetzt wird. Neue Wörter als Symbol anlegen (Großbuchstabe von -40 bis 40 hoch) und in `bauen.mjs` bei `WOERTER` eintragen. Symbole nur, wenn das Spiel sonst nicht zu erkennen ist.
 - Das Bild muss zu Ablauf, Aufbau und Hinweisen im Eintrag passen (z. B. beim Karottenziehen nicht an den Füßen ziehen). Ändert sich das Spiel, auch die Szene prüfen.
 - Bauteile und Symbole, die in keinem Bild mehr vorkommen, löschen.

@@ -1,0 +1,7 @@
+<!-- Wort: Hajime!, Großbuchstabe von -40 bis 40 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -50 363 100" width="726" height="200" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0 -40L0 40M44 -40L44 40M0 0L44 0M90 -9C102 -9 112 2 112 15.5C112 29 102 40 90 40C78 40 68 29 68 15.5C68 2 78 -9 90 -9M112 -9L112 40M136 -8L136 44C136 56 130 61 119 59M160 -8L160 40M184 -9L184 40M184 12C184 -2 191 -9 200 -9C210 -9 216 -3 216 9L216 40M216 12C216 -2 223 -9 232 -9C242 -9 248 -3 248 9L248 40M273 16L319 16C319 0 309 -9 296 -9C282 -9 272 2 272 16C272 31 282 40 297 40C306 40 313 37 317 31M343 -40L343 14" fill="none" stroke-width="13"/>
+  <circle cx="136" cy="-33" r="5.5" fill="#1f1d1c"/>
+  <circle cx="160" cy="-33" r="5.5" fill="#1f1d1c"/>
+  <circle cx="343" cy="38" r="5.5" fill="#1f1d1c"/>
+</svg>

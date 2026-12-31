@@ -15,6 +15,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/sammlung.png
 variationen: |-
   - Auf dem Rückweg eine andere Übung machen.
   - Nach jeder Bahn den Partner wechseln.

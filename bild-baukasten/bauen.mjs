@@ -14,7 +14,7 @@ const ZIEL = path.join(HIER, '..', 'src', 'assets', 'bilder');
 // ---------- Aussehen, für alle Bilder gleich ----------
 const TINTE = '#1f1d1c', GRUEN = '#9bb996', ROT = '#cf8d80', FUGE = '#f3efe6';
 const FARBEN = { weiss: '#ffffff', blau: '#7096b6', gelb: '#e2bb52', rot: '#c96f5f', orange: '#e08a3c', lila: '#9b82b5', schwarz: '#4c5057', grau: '#8d9399' };
-const SCHATTEN = '#7d9d79';
+const SCHATTEN = '#7d9d79', SCHATTEN_ROT = '#ab6d61'; // auf grüner und auf roter Matte
 const HAUT = '#e8c9a8'; // steht so in den Bauteilen
 const HAEUTE = { hell: { haut: HAUT }, mittel: { haut: '#bd8558', haar: '#3a312d' }, dunkel: { haut: '#80502f', haar: '#2b2422' } }; // mittel und dunkel haben immer dunkle Haare
 const HAUTFOLGE = ['hell', 'dunkel', 'hell', 'hell', 'hell', 'hell', 'mittel', 'hell', 'hell', 'hell']; // der Reihe nach, der Name des Bildes entscheidet, wo es losgeht
@@ -111,7 +111,7 @@ const kasten = (p) => {
 };
 
 // Wörter in Sprechblasen: nur ganz kurze, sonst sind sie auf der Karte nicht lesbar
-const WOERTER = ['hey', 'hi', 'komm-mit'], WORT = 0.55;
+const WOERTER = ['hey', 'hi', 'hajime'], WORT = 0.55;
 const wortBreite = (name) => { const [x0, , x1] = kasten(laden('symbole', name).umriss); return (x1 - x0) * WORT + 14; };
 
 // Symbol so setzen, dass links/rechts und oben/unten gleich viel Platz bleibt und alle gleich groß wirken
@@ -222,7 +222,11 @@ function bild(name, { feld = [9, 6], matten = [0, 0], rot = [], fugen, guertel =
     const c = Math.cos(grad(drehung)), s = Math.sin(grad(drehung));
     return [((a - x) * c + (b - y) * s) / sx, (-(a - x) * s + (b - y) * c) / sy];
   };
-  const teilSvg = (t) => (t.schatten ? koerperSvg(t).replace(/(fill|stroke)="#[^"]*"/g, `$1="${SCHATTEN}"`).replace('<g ', `<g stroke="${SCHATTEN}" `) : koerperSvg(t));
+  const teilSvg = (t) => {
+    if (!t.schatten) return koerperSvg(t);
+    const ton = rot.some(([x, y, b, h]) => t.x > x * 100 && t.x < (x + b) * 100 && t.y > y * 100 && t.y < (y + h) * 100) ? SCHATTEN_ROT : SCHATTEN;
+    return koerperSvg(t).replace(/(fill|stroke)="#[^"]*"/g, `$1="${ton}"`).replace('<g ', `<g stroke="${ton}" `);
+  };
   // Einzelner Arm über allen Personen: nur außerhalb des eigenen Rumpfs zu sehen, die Fläche (flick) verdeckt den Strich an der Schulter
   let ausschnitte = 0;
   const ausserhalb = (was, arm, flick) => {
@@ -465,11 +469,11 @@ function bild(name, { feld = [9, 6], matten = [0, 0], rot = [], fugen, guertel =
   }
 
   // Sprechblase rechts oder links neben einer Person, mit versatz höher (-) oder tiefer (+). Symbole mit gleichem Abstand. Zusammengehöriges als Liste, z. B. ['zwei', 'hand']
-  function sprechblase(symbole, { an, seite = 'rechts', groesse = 1, betont = {}, versatz = 0 }) {
-    const wort = WOERTER.includes(symbole[0]), r = 46, h = wort ? 88 * groesse : 104, plaetze = []; // Mitte jedes Symbols
+  function sprechblase(symbole, { an, seite = 'rechts', groesse = 1, betont = {}, versatz = 0, blase = 1 }) {
+    const wort = WOERTER.includes(symbole[0]), r = 46 * blase, h = wort ? 88 * groesse : 104 * blase, plaetze = []; // Mitte jedes Symbols
     let b = 16;
     for (const s of symbole) for (const [i, name] of [s].flat().entries()) {
-      const breit = wort ? wortBreite(name) * groesse : !Array.isArray(s) ? 88 : i ? 80 : 60; // die Zahl steht nah bei ihrem Symbol
+      const breit = wort ? wortBreite(name) * groesse : !Array.isArray(s) ? 88 * blase : i ? 80 : 60; // die Zahl steht nah bei ihrem Symbol
       if (Array.isArray(s) && !i && plaetze.length) b += 18;
       plaetze.push([name, b + breit / 2]);
       b += breit;
@@ -571,7 +575,7 @@ const bilder = [];
 for (const name of gewuenscht.length ? gewuenscht : alle) {
   if (!alle.includes(name)) throw new Error(`„${name}“ gibt es in szenen/ nicht. Vorhanden: ${alle.join(', ')}`);
   const { default: beschreibung } = await import(pathToFileURL(path.join(HIER, 'szenen', `${name}.mjs`)));
-  bilder.push([name, bild(name, beschreibung)]);
+  bilder.push([name, beschreibung.zeichnung ? svg(BREITE, HOEHE, [beschreibung.zeichnung]) : bild(name, beschreibung)]); // zeichnung: fertiges SVG statt einer Szene auf der Matte
 }
 alsPng(bilder);
 for (const [name] of bilder) console.log(`fertig: src/assets/bilder/${name}.png`);

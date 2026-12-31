@@ -18,6 +18,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/sammlung.png
 variationen: |-
   - Hinweg und Rückweg mit verschiedenen Übungen.
   - Zwei Übungen verbinden, z. B. Purzelbaum und direkt danach ein Strecksprung.

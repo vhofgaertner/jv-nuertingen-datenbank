@@ -1,0 +1,5 @@
+<!-- Symbol: hinaus aus der Mattenfläche -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-56 -32 112 64" width="224" height="128" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-52 -28L4 -28L4 28L-52 28Z" fill="#cf8d80"/>
+  <path d="M54 0L30 -17L30 -6L-32 -6L-32 6L30 6L30 17Z" fill="#1f1d1c"/>
+</svg>

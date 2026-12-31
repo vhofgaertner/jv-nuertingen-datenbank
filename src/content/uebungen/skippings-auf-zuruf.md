@@ -20,6 +20,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/skippings-auf-zuruf.png
 verwandteUebungen:
   - spring-rein-spring-raus
 autor: Valentin
@@ -31,4 +32,4 @@ autor: Valentin
   - **Rechts / links:** einmal zur Seite hüpfen
   - **Hoch:** hochspringen
   - **Runter:** auf den Bauch legen und wieder aufstehen
-- Beim Kommando „Los“ sprinten alle auf die andere Seite. Dort beginnt die nächste Runde.
+- Beim Kommando „Hajime“ sprinten alle auf die andere Seite. Dort beginnt die nächste Runde.
