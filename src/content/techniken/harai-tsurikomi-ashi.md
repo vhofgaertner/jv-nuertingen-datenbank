@@ -1,6 +1,6 @@
 ---
 titel: Harai-tsurikomi-ashi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Hebezug-Fußfeger
 videos:
   - url: https://www.youtube.com/watch?v=gGPXvWL8VbE

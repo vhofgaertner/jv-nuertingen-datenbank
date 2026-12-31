@@ -1,6 +1,6 @@
 ---
 titel: Uchi-mata
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Innenschenkelwurf
 videos:
   - url: https://www.youtube.com/watch?v=iUpSu5J-bgw

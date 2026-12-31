@@ -15,7 +15,7 @@ niveau:
   - Einsteiger
   - Fortgeschrittene
 bild: ../../assets/bilder/karottenziehen.png
-autor: Valentin Hofgärtner
+autor: Valentin
 ---
 ## Ablauf
 

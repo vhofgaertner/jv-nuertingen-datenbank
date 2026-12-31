@@ -1,6 +1,6 @@
 ---
 titel: O-guruma
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Großes Rad
 videos:
   - url: https://www.youtube.com/watch?v=SnZciTAY9vc

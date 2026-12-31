@@ -1,6 +1,6 @@
 ---
 titel: Do-jime
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Rumpf-Würger
 videos:
   - url: https://www.youtube.com/watch?v=D_0fFcoIbvY

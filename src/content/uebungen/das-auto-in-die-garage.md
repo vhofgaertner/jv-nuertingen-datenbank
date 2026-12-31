@@ -19,7 +19,7 @@ verwandteTechniken:
   - tate-shiho-gatame
 verwandteSpiele:
   - die-mausefalle
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---
 ## Ablauf

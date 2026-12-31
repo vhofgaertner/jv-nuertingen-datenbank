@@ -1,6 +1,6 @@
 ---
 titel: Mune-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Brust-Haltegriff
 gruppe: Katame-waza
 untergruppe: Osaekomi-waza

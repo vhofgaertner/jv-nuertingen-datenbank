@@ -16,7 +16,7 @@ niveau:
   - Fortgeschrittene
 bild: ../../assets/bilder/kaempfen-im-kreis.png
 variationen: "- Wer fällt, wechselt in einen zweiten Kreis und kämpft dort weiter."
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

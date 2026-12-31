@@ -20,7 +20,7 @@ material:
   - 2 Kastenteile als Tore
   - handgroßer Gummiball oder Volleyball
 bild: ../../assets/bilder/kastenhandball.png
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

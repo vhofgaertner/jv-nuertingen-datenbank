@@ -1,6 +1,6 @@
 ---
 titel: Tomoe-nage
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Kopfwurf
 videos:
   - url: https://www.youtube.com/watch?v=880WbHvHv6A

@@ -23,7 +23,7 @@ verwandteSpiele:
   - partnerduelle-am-platz
 verwandteUebungen:
   - partneruebungen-ueber-die-matte
-autor: Valentin Hofgärtner
+autor: Valentin
 ---
 ## Ablauf
 

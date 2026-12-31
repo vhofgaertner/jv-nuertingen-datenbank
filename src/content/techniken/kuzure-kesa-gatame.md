@@ -1,6 +1,6 @@
 ---
 titel: Kuzure-kesa-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Abgewandelter Schärpen-Haltegriff
 videos:
   - url: https://www.youtube.com/watch?v=Q2fb9jaoUFQ

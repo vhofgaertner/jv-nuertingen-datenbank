@@ -26,7 +26,7 @@ variationen: |-
   - Zwei Aufgaben abwechseln, z. B. Bockspringen und Tunnel krabbeln.
 verwandteSpiele:
   - staffelspiele
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://www.vlamingo.de/staffelspiele/
 ---
 ## Ablauf

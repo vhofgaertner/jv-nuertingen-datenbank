@@ -1,6 +1,6 @@
 ---
 titel: O-uchi-gaeshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Konter gegen die große Innensichel
 videos:
   - url: https://www.youtube.com/watch?v=dCyZTXyjIXE

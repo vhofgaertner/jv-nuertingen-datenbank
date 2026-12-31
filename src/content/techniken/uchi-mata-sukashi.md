@@ -1,6 +1,6 @@
 ---
 titel: Uchi-mata-sukashi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Ausweichen vor dem Innenschenkelwurf
 videos:
   - url: https://www.youtube.com/watch?v=V-RS3uhtVWM

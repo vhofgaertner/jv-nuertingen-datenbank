@@ -24,7 +24,7 @@ bild: ../../assets/bilder/henne-und-habicht.png
 variationen: |-
   - Der Habicht steht nicht außerhalb, sondern ist die vorderste Person der Schlange.
   - **Küken fangen:** Zwei Schlangen mit je etwa fünf Personen stehen sich gegenüber. Die vorderste Person ist jeweils der Habicht und versucht, das Küken der anderen Schlange zu fangen. Gleichzeitig schützt jede Schlange ihr eigenes Küken.
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

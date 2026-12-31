@@ -1,6 +1,6 @@
 ---
 titel: Ko-uchi-makikomi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Kleiner Innen-Einrollwurf
 videos:
   - url: https://www.youtube.com/watch?v=_1eygIXLD_w

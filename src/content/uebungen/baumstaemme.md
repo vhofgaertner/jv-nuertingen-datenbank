@@ -18,7 +18,7 @@ niveau:
 variationen: |-
   - In Bahnen rollen, damit gerade rollen geübt wird.
   - **Zwillingsbaumstamm:** Zwei Kinder liegen in einer Linie und halten Kontakt, z. B. Kopf an Fuß. Sie rollen gemeinsam, ohne den Kontakt zu verlieren, danach in die andere Richtung.
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---
 ## Ablauf

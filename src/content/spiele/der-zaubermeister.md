@@ -22,7 +22,7 @@ bild: ../../assets/bilder/der-zaubermeister.png
 variationen: |-
   - Gefangene werden zu Zaubergehilfen.
   - Alle müssen in die gegenüberliegende Ecke fliehen.
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

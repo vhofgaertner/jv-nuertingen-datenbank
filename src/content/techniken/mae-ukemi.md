@@ -1,6 +1,6 @@
 ---
 titel: Mae-ukemi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Fallen vorwärts
 gruppe: Ukemi
 art:

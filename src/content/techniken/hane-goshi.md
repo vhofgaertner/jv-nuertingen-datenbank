@@ -1,6 +1,6 @@
 ---
 titel: Hane-goshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Springhüftwurf
 videos:
   - url: https://www.youtube.com/watch?v=M9_7De6A1kk

@@ -1,6 +1,6 @@
 ---
 titel: O-soto-guruma
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Großes Außenrad
 videos:
   - url: https://www.youtube.com/watch?v=92KbCm6pQeI

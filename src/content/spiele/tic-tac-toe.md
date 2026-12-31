@@ -25,7 +25,7 @@ variationen: |-
   - **Verhinderung** der **Sicht**, damit man sich nicht schon vorher einen Plan zurecht legen kann.
   - kleiner **Parcours** auf dem Weg, z.B. eine Hürde.
   - **Vier gewinnt** statt Tic-Tac-Toe
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

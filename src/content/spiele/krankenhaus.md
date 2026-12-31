@@ -19,7 +19,7 @@ material:
 bild: ../../assets/bilder/krankenhaus.png
 verwandteSpiele:
   - klofange
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

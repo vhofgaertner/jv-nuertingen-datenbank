@@ -1,6 +1,6 @@
 ---
 titel: Sumi-otoshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Eckenzug
 videos:
   - url: https://www.youtube.com/watch?v=lLU9wv52ni0

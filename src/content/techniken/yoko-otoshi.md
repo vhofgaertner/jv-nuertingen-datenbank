@@ -1,6 +1,6 @@
 ---
 titel: Yoko-otoshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Seitlicher Fallwurf
 videos:
   - url: https://www.youtube.com/watch?v=MnNG67pF_a0

@@ -25,7 +25,7 @@ variationen: |-
   - Alle spielen im Stehen.
   - Mit dem Ball in der Hand ist Krabbeln oder Laufen verboten, man muss passen.
   - Wie beim Rugby: Pässe sind nur nach hinten erlaubt.
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

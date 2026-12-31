@@ -1,6 +1,6 @@
 ---
 titel: Kibisu-gaeshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Fersen-Umkehrwurf
 videos:
   - url: https://www.youtube.com/watch?v=tJylJYfBliA

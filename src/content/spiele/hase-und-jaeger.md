@@ -23,7 +23,7 @@ material:
 bild: ../../assets/bilder/hase-und-jaeger.png
 variationen: |-
   - Auch die Hasen haben einen Ball, mit dem sie Würfe abblocken können.
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

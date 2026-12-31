@@ -1,6 +1,6 @@
 ---
 titel: Morote-gari
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Beidhändiges Beinfassen
 videos:
   - url: https://www.youtube.com/watch?v=BHLQS4K85bs

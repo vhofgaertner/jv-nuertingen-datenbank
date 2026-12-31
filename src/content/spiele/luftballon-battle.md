@@ -25,7 +25,7 @@ variationen: |-
   - Eine Hand darf nicht benutzt werden.
   - Einen Luftballon/Ball möglichst lange in der Luft halten.
   - Hindernisse auf dem Spielfeld aufbauen.
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

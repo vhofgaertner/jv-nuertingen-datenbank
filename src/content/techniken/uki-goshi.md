@@ -1,6 +1,6 @@
 ---
 titel: Uki-goshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Hüftschwung
 videos:
   - url: https://www.youtube.com/watch?v=bPKwtB4lyOQ

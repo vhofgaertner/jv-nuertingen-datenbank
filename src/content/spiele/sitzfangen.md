@@ -16,7 +16,7 @@ niveau:
   - Einsteiger
   - Fortgeschrittene
 bild: ../../assets/bilder/sitzfangen.png
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

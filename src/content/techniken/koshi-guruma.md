@@ -1,6 +1,6 @@
 ---
 titel: Koshi-guruma
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Hüftrad
 videos:
   - url: https://www.youtube.com/watch?v=SU7Id6uVJ44

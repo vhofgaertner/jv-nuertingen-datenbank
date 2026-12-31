@@ -1,6 +1,6 @@
 ---
 titel: Ko-soto-gake
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Kleiner Außenhaken
 videos:
   - url: https://www.youtube.com/watch?v=8b6kY4s4zH4

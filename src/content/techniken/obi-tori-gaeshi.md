@@ -1,6 +1,6 @@
 ---
 titel: Obi-tori-gaeshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Gürtelgriff-Umkehrwurf
 videos:
   - url: https://www.youtube.com/watch?v=bpc82SrunUU

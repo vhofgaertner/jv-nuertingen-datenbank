@@ -16,7 +16,7 @@ niveau:
 bild: ../../assets/bilder/all-around-the-world.png
 verwandteSpiele:
   - arme-beine-po
-autor: Valentin Hofgärtner
+autor: Valentin
 variationen: "- Stadt, Essen, ... statt Sehenswürdigkeit"
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---

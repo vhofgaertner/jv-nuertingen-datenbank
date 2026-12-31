@@ -1,6 +1,6 @@
 ---
 titel: Sukui-nage
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Schaufelwurf
 videos:
   - url: https://www.youtube.com/watch?v=vU6aJ2kFxoI

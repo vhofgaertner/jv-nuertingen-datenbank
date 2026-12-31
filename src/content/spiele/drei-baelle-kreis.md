@@ -22,7 +22,7 @@ material:
   - 3 Bälle in unterschiedlichen Farben oder Formen
 bild: ../../assets/bilder/drei-baelle-kreis.png
 variationen: "- Jedem Ball ein Kommando zuordnen, z. B. Blau: linksherum weitergeben, Rot: dem übernächsten Nachbarn links zuwerfen, Grün: dem dritten Nachbarn rechts zurollen."
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

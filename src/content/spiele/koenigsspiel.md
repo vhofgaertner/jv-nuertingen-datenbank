@@ -21,7 +21,7 @@ variationen: |-
   - Mit mehr als zwei Teams spielen.
 verwandteSpiele:
   - rummelball
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

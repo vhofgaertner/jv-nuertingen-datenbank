@@ -1,6 +1,6 @@
 ---
 titel: Harai-goshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Hüftfeger
 videos:
   - url: https://www.youtube.com/watch?v=qTo8HlAAkOo

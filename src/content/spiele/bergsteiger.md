@@ -19,7 +19,7 @@ niveau:
 material:
   - 2 Weichbodenmatten
 bild: ../../assets/bilder/bergsteiger.png
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

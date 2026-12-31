@@ -25,7 +25,7 @@ verwandteTechniken:
   - yoko-ukemi
   - ushiro-ukemi
   - zenpo-kaiten-ukemi
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---
 ## Ablauf

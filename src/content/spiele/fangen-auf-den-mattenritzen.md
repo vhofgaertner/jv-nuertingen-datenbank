@@ -21,7 +21,7 @@ bild: ../../assets/bilder/fangen-auf-den-mattenritzen.png
 variationen: |-
   - **Pac-Man:** Der Fänger klappt die Arme wie ein Maul auf und zu.
   - Wer gefangen wird, bleibt an der nächsten Mattenkreuzung stehen und blockiert sie.
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---
 ## Ablauf

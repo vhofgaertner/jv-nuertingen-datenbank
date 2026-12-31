@@ -1,6 +1,6 @@
 ---
 titel: Zenpo-kaiten-ukemi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Judorolle vorwärts
 gruppe: Ukemi
 art:

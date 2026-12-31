@@ -19,7 +19,7 @@ verwandteSpiele:
   - der-grashuepfer
 verwandteTechniken:
   - ushiro-ukemi
-autor: Valentin Hofgärtner
+autor: Valentin
 ---
 ## Ablauf
 

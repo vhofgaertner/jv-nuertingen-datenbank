@@ -1,6 +1,6 @@
 ---
 titel: Ude-hishigi-waki-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Achsel-Armhebel
 videos:
   - url: https://www.youtube.com/watch?v=8F5p1zuJRG0

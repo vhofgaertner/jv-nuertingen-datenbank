@@ -1,6 +1,6 @@
 ---
 titel: Kata-juji-jime
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Halber Kreuzwürger
 videos:
   - url: https://www.youtube.com/watch?v=3VZVUAmiMD8

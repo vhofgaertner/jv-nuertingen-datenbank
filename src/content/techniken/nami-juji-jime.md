@@ -1,6 +1,6 @@
 ---
 titel: Nami-juji-jime
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Normaler Kreuzwürger
 videos:
   - url: https://www.youtube.com/watch?v=k2cHry9HByQ

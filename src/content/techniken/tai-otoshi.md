@@ -1,6 +1,6 @@
 ---
 titel: Tai-otoshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Körperfallzug
 videos:
   - url: https://www.youtube.com/watch?v=4x6S3Q-Ktv8

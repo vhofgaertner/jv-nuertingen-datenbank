@@ -1,6 +1,6 @@
 ---
 titel: Sankaku-jime
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Dreieck-Würger
 videos:
   - url: https://www.youtube.com/watch?v=lq1CUBRAm7s

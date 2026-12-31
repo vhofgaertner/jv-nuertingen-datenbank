@@ -28,7 +28,7 @@ variationen: |-
   - **Kürzer:** Falsche Karten bleiben offen liegen.
   - **Für kleine oder jüngere Gruppen:** Einige Karten weglassen, die zu keinem Team gehören.
   - **Memory:** Jede Person darf zwei Karten umdrehen und behält Paare. Auch hier können falsche Karten offen liegen bleiben.
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

@@ -1,6 +1,6 @@
 ---
 titel: Tawara-gaeshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Reissack-Umkehrwurf
 videos:
   - url: https://www.youtube.com/watch?v=TmTWgrmViZc

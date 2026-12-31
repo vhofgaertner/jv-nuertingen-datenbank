@@ -15,6 +15,7 @@ src/                             die Seite selbst
   pages/                         index = Übersicht, [...eintrag] = Detailseite
   layouts/Seite.astro            Grundgerüst jeder Seite (Kopfzeile, Fußzeile mit Link zu Pages CMS)
   components/Katalog.tsx         Suche und Filter (läuft im Browser, react-Komponente)
+  lib/hinzugefuegt.ts            Datum für „Neueste zuerst“, aus der Git-Historie
   lib/daten.ts                   lädt Einträge, Filter, Vorschaubilder, Videos; Adresse von Pages CMS
   styles/global.css              Gestaltung (Vereinsfarben Schwarz/Rot, Abstände, Karten)
   content.config.ts              liest .pages.yml und prüft die Einträge

@@ -1,6 +1,6 @@
 ---
 titel: Uki-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Schwebender Haltegriff
 videos:
   - url: https://www.youtube.com/watch?v=e_lAjik1SUM

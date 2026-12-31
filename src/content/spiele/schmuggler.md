@@ -24,7 +24,7 @@ variationen: |-
   - Die Gürtel in ein umgedrehtes Kastenteil legen. Wer den Kasten berührt, ist sicher vor den Wachleuten.
   - Man kann auch auf dem Rückweg abgeschlagen werden.
   - Als abgeschlagen zählt nur, wer auf dem Boden liegt oder hochgehoben wurde.
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

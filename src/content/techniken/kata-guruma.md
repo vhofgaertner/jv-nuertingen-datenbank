@@ -1,6 +1,6 @@
 ---
 titel: Kata-guruma
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Schulterrad
 videos:
   - url: https://www.youtube.com/watch?v=cnHRhSy8yi4

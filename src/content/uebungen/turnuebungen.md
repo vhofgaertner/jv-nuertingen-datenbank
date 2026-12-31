@@ -31,7 +31,7 @@ verwandteSpiele:
 verwandteUebungen:
   - tiergaenge
   - partneruebungen-ueber-die-matte
-autor: Valentin Hofgärtner
+autor: Valentin
 ---
 ## Ablauf
 

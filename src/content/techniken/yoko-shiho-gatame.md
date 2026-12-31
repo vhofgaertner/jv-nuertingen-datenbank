@@ -1,6 +1,6 @@
 ---
 titel: Yoko-shiho-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Seitlicher Vierer-Haltegriff
 videos:
   - url: https://www.youtube.com/watch?v=TT7XJVSEQxA

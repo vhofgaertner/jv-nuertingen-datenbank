@@ -1,6 +1,6 @@
 ---
 titel: Ashi-guruma
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Beinrad
 videos:
   - url: https://www.youtube.com/watch?v=ROeayhvom9U

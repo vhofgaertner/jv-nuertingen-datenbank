@@ -1,6 +1,6 @@
 ---
 titel: Kesa-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Schärpen-Haltegriff
 videos:
   - url: https://www.youtube.com/watch?v=NDaQuJOFBYk

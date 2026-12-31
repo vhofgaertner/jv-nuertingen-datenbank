@@ -1,6 +1,6 @@
 ---
 titel: Hane-makikomi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Spring-Einrollwurf
 videos:
   - url: https://www.youtube.com/watch?v=6CRBGLGz9j8

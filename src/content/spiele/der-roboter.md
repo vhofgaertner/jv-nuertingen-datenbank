@@ -14,7 +14,7 @@ niveau:
   - Einsteiger
   - Fortgeschrittene
 bild: ../../assets/bilder/der-roboter.png
-autor: Valentin Hofgärtner
+autor: Valentin
 variationen: |-
   - Steuern über sprachliche Kommandos.
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)

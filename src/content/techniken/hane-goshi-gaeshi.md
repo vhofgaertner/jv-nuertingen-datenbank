@@ -1,6 +1,6 @@
 ---
 titel: Hane-goshi-gaeshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Konter gegen den Springhüftwurf
 videos:
   - url: https://www.youtube.com/watch?v=9bZAZSBtnGs

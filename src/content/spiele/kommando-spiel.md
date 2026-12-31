@@ -20,7 +20,7 @@ variationen: "- Wer einen Fehler macht, scheidet aus."
 verwandteSpiele:
   - burger-pommes-spiel
   - feuer-wasser-blitz
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

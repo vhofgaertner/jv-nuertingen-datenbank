@@ -1,6 +1,6 @@
 ---
 titel: Utsuri-goshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Umsteige-Hüftwurf
 videos:
   - url: https://www.youtube.com/watch?v=4pQd_bEnlf0

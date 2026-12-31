@@ -19,7 +19,7 @@ niveau:
 bild: ../../assets/bilder/der-grashuepfer.png
 verwandteTechniken:
   - ushiro-ukemi
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---
 ## Ablauf

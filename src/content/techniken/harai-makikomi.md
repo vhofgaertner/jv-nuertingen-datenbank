@@ -1,6 +1,6 @@
 ---
 titel: Harai-makikomi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Hüftfeger-Einrollwurf
 videos:
   - url: https://www.youtube.com/watch?v=VBaHzKaCXss

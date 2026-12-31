@@ -1,6 +1,6 @@
 ---
 titel: Seoi-nage
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Schulterwurf
 videos:
   - url: https://www.youtube.com/watch?v=zIq0xI0ogxk

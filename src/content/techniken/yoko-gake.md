@@ -1,6 +1,6 @@
 ---
 titel: Yoko-gake
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Seitenhaken
 videos:
   - url: https://www.youtube.com/watch?v=tP1Sj1uDfSo

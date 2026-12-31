@@ -23,7 +23,7 @@ variationen: |-
   - Wer in die falsche Richtung springt, macht eine kleine Zusatzaufgabe.
 verwandteUebungen:
   - skippings-auf-zuruf
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

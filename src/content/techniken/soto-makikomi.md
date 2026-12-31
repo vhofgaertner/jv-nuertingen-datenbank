@@ -1,6 +1,6 @@
 ---
 titel: Soto-makikomi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Außen-Einrollwurf
 videos:
   - url: https://www.youtube.com/watch?v=bWG9O1BVKtQ

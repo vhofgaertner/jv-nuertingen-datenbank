@@ -1,6 +1,6 @@
 ---
 titel: Ushiro-goshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Rückwärts-Hüftwurf
 videos:
   - url: https://www.youtube.com/watch?v=ORIYstuxYT8

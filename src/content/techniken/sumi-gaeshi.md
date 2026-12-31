@@ -1,6 +1,6 @@
 ---
 titel: Sumi-gaeshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Eckenwurf
 videos:
   - url: https://www.youtube.com/watch?v=5VhduA5xkbA

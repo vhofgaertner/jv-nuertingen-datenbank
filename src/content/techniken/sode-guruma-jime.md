@@ -1,6 +1,6 @@
 ---
 titel: Sode-guruma-jime
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Ärmelrad-Würger
 videos:
   - url: https://www.youtube.com/watch?v=E3nvQzClcAU

@@ -23,7 +23,7 @@ variationen: |-
   - Wer das Feld seitlich verlässt, gilt als umgedreht.
 verwandteSpiele:
   - schmuggler
-autor: Valentin Hofgärtner
+autor: Valentin
 ---
 ## Ablauf
 

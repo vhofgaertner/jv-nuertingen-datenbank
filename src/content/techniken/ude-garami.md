@@ -1,6 +1,6 @@
 ---
 titel: Ude-garami
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Armbeugehebel
 videos:
   - url: https://www.youtube.com/watch?v=AIlTvZb4RlE

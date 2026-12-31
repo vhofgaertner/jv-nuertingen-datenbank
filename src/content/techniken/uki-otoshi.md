@@ -1,6 +1,6 @@
 ---
 titel: Uki-otoshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Schwebezug
 videos:
   - url: https://www.youtube.com/watch?v=6H5tmncOY4Q

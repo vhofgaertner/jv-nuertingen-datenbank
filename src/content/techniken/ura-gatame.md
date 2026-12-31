@@ -1,6 +1,6 @@
 ---
 titel: Ura-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Rückseitiger Haltegriff
 videos:
   - url: https://www.youtube.com/watch?v=eeAHZB0v3XY

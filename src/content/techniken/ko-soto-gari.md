@@ -1,6 +1,6 @@
 ---
 titel: Ko-soto-gari
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Kleine Außensichel
 videos:
   - url: https://www.youtube.com/watch?v=jeQ541ScLB4

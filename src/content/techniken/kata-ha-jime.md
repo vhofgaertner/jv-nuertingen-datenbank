@@ -1,6 +1,6 @@
 ---
 titel: Kata-ha-jime
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Einflügel-Würger
 videos:
   - url: https://www.youtube.com/watch?v=yaTGgRjnwB8

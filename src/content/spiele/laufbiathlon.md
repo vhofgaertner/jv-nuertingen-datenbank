@@ -28,7 +28,7 @@ variationen: |-
   - **Strafaufgabe statt Strafrunde:** pro Fehlwurf z. B. 3 Liegestütze oder eine Fallschule.
 verwandteSpiele:
   - staffelspiele
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://www.vlamingo.de/staffelspiele/
 ---
 ## Aufbau

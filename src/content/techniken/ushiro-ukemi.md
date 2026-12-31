@@ -1,6 +1,6 @@
 ---
 titel: Ushiro-ukemi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Fallen rückwärts
 gruppe: Ukemi
 art:

@@ -1,6 +1,6 @@
 ---
 titel: Ude-hishigi-juji-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Kreuz-Armhebel
 videos:
   - url: https://www.youtube.com/watch?v=OWgSOlCuMXw

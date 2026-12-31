@@ -16,7 +16,7 @@ niveau:
 material:
   - Gürtel
 bild: ../../assets/bilder/blindenhund.png
-autor: Valentin Hofgärtner
+autor: Valentin
 verwandteSpiele:
   - der-roboter
 quelle: https://juniorteam.dokume.net/#/spielesammlung

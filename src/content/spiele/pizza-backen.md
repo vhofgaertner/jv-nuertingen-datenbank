@@ -11,7 +11,7 @@ niveau:
   - Einsteiger
   - Fortgeschrittene
 bild: ../../assets/bilder/pizza-backen.png
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---
 ## Ablauf

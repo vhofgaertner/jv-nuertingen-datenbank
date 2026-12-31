@@ -1,6 +1,6 @@
 ---
 titel: Uchi-mata-makikomi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Innenschenkel-Einrollwurf
 videos:
   - url: https://www.youtube.com/watch?v=jZXENTLpJCI

@@ -18,7 +18,7 @@ niveau:
   - Fortgeschrittene
 bild: ../../assets/bilder/arme-beine-po.png
 variationen: "- Die langsamste Gruppe macht eine kleine Zusatzaufgabe, z. B. Liegestütze oder Hampelmänner."
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

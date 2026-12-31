@@ -1,6 +1,6 @@
 ---
 titel: Yoko-wakare
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Seitliches Trennen
 videos:
   - url: https://www.youtube.com/watch?v=bp1tscHlePI

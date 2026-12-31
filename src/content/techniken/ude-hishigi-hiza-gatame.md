@@ -1,6 +1,6 @@
 ---
 titel: Ude-hishigi-hiza-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Knie-Armhebel
 videos:
   - url: https://www.youtube.com/watch?v=H2HtAJdiJcE

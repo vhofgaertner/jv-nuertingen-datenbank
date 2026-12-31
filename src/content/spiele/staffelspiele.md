@@ -49,7 +49,7 @@ verwandteSpiele:
   - reihenstaffeln
   - tic-tac-toe
   - laufbiathlon
-autor: Valentin Hofgärtner
+autor: Valentin
 ---
 ## Ablauf
 

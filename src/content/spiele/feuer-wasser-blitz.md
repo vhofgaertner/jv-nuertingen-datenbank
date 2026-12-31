@@ -22,7 +22,7 @@ verwandteSpiele:
   - burger-pommes-spiel
 variationen: |-
   - der letzte scheidet aus oder muss eine extra Aufgabe machen
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

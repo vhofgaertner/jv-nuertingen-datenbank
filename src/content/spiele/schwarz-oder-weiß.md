@@ -44,7 +44,7 @@ variationen: |-
   ## Beispielgeschichte (rot/blau)
 
   Es war einmal ein Räuber, der hatte **blaue** Hosen an. Auf dieser **blauen** Hose hatte er viele kleine **rote** Kreise aufgemalt. Denn der Räuber liebte viele verschiedene Farben. Er mochte gelb, grün, **blau** und auch violett. Aber am liebsten hat er die Farbe **Rot**. Seine ganze Höhle war **rot**. Die Steine waren **rot**, die Mauern waren **rot**, nur die Decke war **blau**. Wenn er in seinem **roten** Bett lag, sah er über sich die **blaue** Decke. So träumte er in seinem **roten** Bett von grossen glitzernden, **blauen** Schätzen, die er gerne stehlen würde. Er wünschte sich grosse Edelsteine, viel Gold und einen Haufen Schmuck, ganz für sich alleine.
-autor: Valentin Hofgärtner
+autor: Valentin
 ---
 ## Ablauf
 

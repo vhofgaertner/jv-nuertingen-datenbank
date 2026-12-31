@@ -23,7 +23,7 @@ variationen: |-
 verwandteSpiele:
   - schwarz-oder-weiß
   - zahlenkampf
-autor: Valentin Hofgärtner
+autor: Valentin
 ---
 ## Ablauf
 

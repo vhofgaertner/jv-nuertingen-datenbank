@@ -3,6 +3,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import { SAMMLUNGEN, type Feld } from '../content.config';
+import { hinzugefuegt } from './hinzugefuegt';
 
 export type Eintrag = CollectionEntry<'spiele'> & { data: Record<string, any> };
 
@@ -135,6 +136,7 @@ export interface KatalogEintrag {
   link: string;
   vorschau: string | null;
   hatVideo: boolean;
+  neu: string | null; // wann dazugekommen (ISO), siehe hinzugefuegt.ts
   werte: Record<string, string[]>; // Filterwerte je Feld
   details: string[];
   meta: string[];
@@ -213,6 +215,7 @@ export async function fuerKatalog(e: Eintrag): Promise<KatalogEintrag> {
     link: eintragLink(e),
     vorschau,
     hatVideo: d.videos.length > 0,
+    neu: hinzugefuegt(e.filePath),
     werte,
     details: hatKurz ? details : [],
     meta: info,

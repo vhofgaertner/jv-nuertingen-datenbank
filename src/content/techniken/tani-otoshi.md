@@ -1,6 +1,6 @@
 ---
 titel: Tani-otoshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Talfallzug
 videos:
   - url: https://www.youtube.com/watch?v=3b9Me3Fohpk

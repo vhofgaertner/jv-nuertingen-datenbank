@@ -1,6 +1,6 @@
 ---
 titel: Ko-uchi-gaeshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Konter gegen die kleine Innensichel
 videos:
   - url: https://www.youtube.com/watch?v=_MWAdYi_LC4

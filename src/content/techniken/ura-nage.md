@@ -1,6 +1,6 @@
 ---
 titel: Ura-nage
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Rückwurf
 videos:
   - url: https://www.youtube.com/watch?v=Fgi9b8DJ5sQ

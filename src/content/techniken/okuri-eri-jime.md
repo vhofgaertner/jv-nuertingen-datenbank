@@ -1,6 +1,6 @@
 ---
 titel: Okuri-eri-jime
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Gleitender Kragenwürger
 videos:
   - url: https://www.youtube.com/watch?v=EiqyoVcIAi8

@@ -1,6 +1,6 @@
 ---
 titel: Okuri-ashi-harai
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Doppelter Fußfeger
 videos:
   - url: https://www.youtube.com/watch?v=nw1ZdRjrdRI

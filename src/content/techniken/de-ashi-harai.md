@@ -1,6 +1,6 @@
 ---
 titel: De-ashi-harai
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Fußfeger
 videos:
   - url: https://www.youtube.com/watch?v=4BUUvqxi_Kk

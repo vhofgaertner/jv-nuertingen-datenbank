@@ -20,7 +20,7 @@ material:
   - Musik im 4/4-Takt
 bild: ../../assets/bilder/sumotanz.png
 variationen: "- Weitere Tanzbewegungen im 4/4-Takt einbauen."
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

@@ -29,7 +29,7 @@ variationen: |-
   - Statt der Zahl eine Rechenaufgabe rufen, deren Ergebnis die Nummer ist.
   - Einfacher, ohne Kampf: Es reicht, die Person mit dem Knäuel abzuschlagen.
   - **Gürtelraub:** Mehrere Gürtel in die Mitte legen und statt der Zahl einen Gürtel aufrufen, z. B. nach Farbe. Jedem Gürtel ist pro Team eine Person zugeordnet.
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

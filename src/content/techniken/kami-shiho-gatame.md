@@ -1,6 +1,6 @@
 ---
 titel: Kami-shiho-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Oberer Vierer-Haltegriff
 videos:
   - url: https://www.youtube.com/watch?v=HFuMjOv0WN8

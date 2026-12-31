@@ -1,6 +1,6 @@
 ---
 titel: Uki-waza
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Schwebewurf
 videos:
   - url: https://www.youtube.com/watch?v=weVOpJ63gII

@@ -17,7 +17,7 @@ niveau:
 material:
   - Weichbodenmatte
 bild: ../../assets/bilder/inselkoenig.png
-autor: Valentin Hofgärtner
+autor: Valentin
 ---
 ## Ablauf
 

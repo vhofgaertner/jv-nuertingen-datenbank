@@ -1,6 +1,6 @@
 ---
 titel: O-uchi-gari
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Große Innensichel
 videos:
   - url: https://www.youtube.com/watch?v=0itJFhV9pDQ

@@ -16,6 +16,6 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
-autor: Valentin Hofgärtner
+autor: Valentin
 ---
 Dieser Eintrag ist nur ein Test. Bei jeder Mehrfachauswahl ist alles angekreuzt.

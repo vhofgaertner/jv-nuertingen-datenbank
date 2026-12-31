@@ -1,6 +1,6 @@
 ---
 titel: Yama-arashi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Bergsturm
 videos:
   - url: https://www.youtube.com/watch?v=MGlyKmSuzdc

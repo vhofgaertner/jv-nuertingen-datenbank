@@ -18,7 +18,7 @@ verwandteTechniken:
   - mae-ukemi
   - ushiro-ukemi
   - yoko-ukemi
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 variationen: |-
   - **Als Geschichte:** Die Flugzeuge starten (loslaufen), steigen hoch (auf Zehenspitzen), fliegen durch Turbulenzen (Zickzack), müssen notlanden (Fallschule), werden repariert (kurz liegen bleiben) und heben wieder ab.

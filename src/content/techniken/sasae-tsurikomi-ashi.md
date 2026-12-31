@@ -1,6 +1,6 @@
 ---
 titel: Sasae-tsurikomi-ashi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Hebezug mit Fußsperre
 videos:
   - url: https://www.youtube.com/watch?v=699i--pvYmE

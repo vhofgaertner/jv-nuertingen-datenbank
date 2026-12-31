@@ -27,7 +27,7 @@ verwandteSpiele:
   - der-grashuepfer
   - inselkoenig
   - schlangenklau
-autor: Valentin Hofgärtner
+autor: Valentin
 ---
 ## Ablauf
 

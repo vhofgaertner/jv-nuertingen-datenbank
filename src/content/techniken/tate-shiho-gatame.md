@@ -1,6 +1,6 @@
 ---
 titel: Tate-shiho-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Längs-Vierer-Haltegriff
 videos:
   - url: https://www.youtube.com/watch?v=55-rFmBx53g

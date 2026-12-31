@@ -1,6 +1,6 @@
 ---
 titel: O-soto-otoshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Großer Außen-Fallwurf
 videos:
   - url: https://www.youtube.com/watch?v=2DsVvDw7b8g

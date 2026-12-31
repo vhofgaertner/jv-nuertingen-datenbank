@@ -1,6 +1,6 @@
 ---
 titel: Kawazu-gake
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Froschhaken
 videos:
   - url: https://www.youtube.com/watch?v=w6G57bWACi0

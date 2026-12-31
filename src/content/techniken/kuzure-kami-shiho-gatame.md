@@ -1,6 +1,6 @@
 ---
 titel: Kuzure-kami-shiho-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Abgewandelter oberer Vierer-Haltegriff
 videos:
   - url: https://www.youtube.com/watch?v=YUrogQWdwiY

@@ -1,6 +1,6 @@
 ---
 titel: Ippon-seoi-nage
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Einarmiger Schulterwurf
 videos:
   - url: https://www.youtube.com/watch?v=FQnOlCxo4oI

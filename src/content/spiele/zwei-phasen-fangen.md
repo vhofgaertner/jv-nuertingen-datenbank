@@ -21,7 +21,7 @@ niveau:
 bild: ../../assets/bilder/zwei-phasen-fangen.png
 verwandteUebungen:
   - purzelbaum
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

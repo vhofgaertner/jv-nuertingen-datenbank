@@ -1,6 +1,6 @@
 ---
 titel: Hikikomi-gaeshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Hineinzieh-Umkehrwurf
 videos:
   - url: https://www.youtube.com/watch?v=92zUYWBp5N8

@@ -24,7 +24,7 @@ variationen: |-
   - Mehrere Bälle.
   - Mehr (verschieden große) Tore.
   - Beide Teams dürfen auf alle Tore spielen.
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

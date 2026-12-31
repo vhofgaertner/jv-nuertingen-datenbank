@@ -1,6 +1,6 @@
 ---
 titel: Kata-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Schulter-Haltegriff
 videos:
   - url: https://www.youtube.com/watch?v=zQR3IOXxO_Q

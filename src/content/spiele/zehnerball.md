@@ -22,7 +22,7 @@ bild: ../../assets/bilder/zehnerball.png
 variationen: |-
   - Einen anderen Gegenstand statt eines Balls nehmen.
   - Die Zahl der Pässe ändern.
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

@@ -1,6 +1,6 @@
 ---
 titel: Tsuri-goshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Hebe-Hüftwurf
 videos:
   - url: https://www.youtube.com/watch?v=51Htlp7xEvE

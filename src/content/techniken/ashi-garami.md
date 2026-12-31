@@ -1,6 +1,6 @@
 ---
 titel: Ashi-garami
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Beinhebel
 videos:
   - url: https://www.youtube.com/watch?v=BWWb0GoAtZw

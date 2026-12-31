@@ -20,7 +20,7 @@ bild: ../../assets/bilder/goldener-hirsch.png
 variationen: |-
   - Wird der Goldene Hirsch abgeschlagen, ist das Spiel noch nicht vorbei: Alle anderen, die noch frei sind, können ihn befreien.
   - Der Zauberer darf dreimal raten, wer der Goldene Hirsch ist. Liegt er richtig, endet das Spiel.
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---
 ## Ablauf

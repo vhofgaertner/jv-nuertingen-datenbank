@@ -1,6 +1,6 @@
 ---
 titel: Ude-hishigi-sankaku-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Dreieck-Armhebel
 videos:
   - url: https://www.youtube.com/watch?v=WefAmW4azhk

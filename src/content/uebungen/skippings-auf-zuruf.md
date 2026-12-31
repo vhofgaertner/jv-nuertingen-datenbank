@@ -22,7 +22,7 @@ niveau:
   - Fortgeschrittene
 verwandteUebungen:
   - spring-rein-spring-raus
-autor: Valentin Hofgärtner
+autor: Valentin
 ---
 ## Ablauf
 

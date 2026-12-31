@@ -13,7 +13,7 @@ niveau:
   - Einsteiger
   - Fortgeschrittene
 bild: ../../assets/bilder/mein-groesster-fan.png
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

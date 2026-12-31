@@ -1,6 +1,6 @@
 ---
 titel: Sode-tsurikomi-goshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Ärmel-Hebezug-Hüftwurf
 videos:
   - url: https://www.youtube.com/watch?v=QsmAxpmYLOI

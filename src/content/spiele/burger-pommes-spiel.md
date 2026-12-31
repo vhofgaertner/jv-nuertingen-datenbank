@@ -23,7 +23,7 @@ variationen:  |-
 verwandteSpiele:
   - feuer-wasser-blitz
   - kommando-spiel
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

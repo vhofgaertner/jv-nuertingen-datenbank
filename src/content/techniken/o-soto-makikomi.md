@@ -1,6 +1,6 @@
 ---
 titel: O-soto-makikomi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Großer Außen-Einrollwurf
 videos:
   - url: https://www.youtube.com/watch?v=DGDv2oMwmas

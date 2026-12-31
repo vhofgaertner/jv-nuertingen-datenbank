@@ -85,7 +85,7 @@ content:
       - &verwandteSpiele { name: verwandteSpiele, label: Passende Spiele, type: reference, options: { collection: spiele, multiple: true } }
       - &verwandteTechniken { name: verwandteTechniken, label: Passende Techniken, type: reference, options: { collection: techniken, multiple: true } }
       - &verwandteUebungen { name: verwandteUebungen, label: Passende Übungen, type: reference, options: { collection: uebungen, multiple: true } }
-      - &autor { name: autor, label: Autor, type: select, required: true, options: { values: [Valentin Hofgärtner] }, description: 'Wer hat den Eintrag erstellt? Fehlt dein Name, melde dich bei Valentin.' }
+      - &autor { name: autor, label: Autor, type: select, required: true, options: { values: [Valentin] }, description: 'Wer hat den Eintrag erstellt? Fehlt dein Name, melde dich bei Valentin.' }
       - &quelle { name: quelle, label: Quelle, type: string, description: 'Optional. Falls der Eintrag von woanders übernommen wurde: Link oder z. B. Buchtitel. Texte und Bilder bitte nicht 1:1 kopieren, sondern in eigenen Worten beschreiben.' }
       - &entwurf { name: entwurf, label: Entwurf (nicht veröffentlichen), type: boolean }
 

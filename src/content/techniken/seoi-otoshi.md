@@ -1,6 +1,6 @@
 ---
 titel: Seoi-otoshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Schulter-Fallwurf
 videos:
   - url: https://www.youtube.com/watch?v=vu1TMVNnq34

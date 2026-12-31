@@ -22,7 +22,7 @@ verwandteSpiele:
   - burger-pommes-spiel
 verwandteTechniken:
   - ushiro-ukemi
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---
 ## Ablauf

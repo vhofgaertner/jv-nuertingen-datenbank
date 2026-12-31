@@ -24,7 +24,7 @@ variationen: |-
   - **Durchkrabbeln:** Zum Befreien krabbelt man dem Gefangenen durch die Beine. (für Kinder: die Fänger sind Zauberer, die Gefangenen sind Bäume im Zauberwald und stellen sich deswegen breitbeinig mit den Armen nach oben gestreckt hin)
   - **Mit Fallübung:** Gefangene machen sich als Päckchen klein. Zum Erlösen macht man eine Rückwärtsfallübung über sie.
   - Bewegungsform ändern (z.B. hüpfen, ...)
-autor: Valentin Hofgärtner
+autor: Valentin
 ---
 ## Ablauf
 

@@ -1,6 +1,6 @@
 ---
 titel: Ushiro-kesa-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Umgekehrter Schärpen-Haltegriff
 videos:
   - url: https://www.youtube.com/watch?v=SBapox2M2dE

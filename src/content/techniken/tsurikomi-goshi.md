@@ -1,6 +1,6 @@
 ---
 titel: Tsurikomi-goshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Hebezug-Hüftwurf
 videos:
   - url: https://www.youtube.com/watch?v=McfzA0yRVt4

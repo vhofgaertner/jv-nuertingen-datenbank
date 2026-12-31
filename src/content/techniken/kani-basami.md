@@ -1,6 +1,6 @@
 ---
 titel: Kani-basami
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Krebsschere
 videos:
   - url: https://www.youtube.com/watch?v=OR-HGHnarYc

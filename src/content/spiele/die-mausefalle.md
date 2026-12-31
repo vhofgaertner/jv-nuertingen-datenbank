@@ -17,7 +17,7 @@ niveau:
 bild: ../../assets/bilder/die-mausefalle.png
 verwandteUebungen:
   - das-auto-in-die-garage
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---
 ## Ablauf

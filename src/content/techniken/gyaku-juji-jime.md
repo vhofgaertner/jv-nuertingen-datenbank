@@ -1,6 +1,6 @@
 ---
 titel: Gyaku-juji-jime
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Umgekehrter Kreuzwürger
 videos:
   - url: https://www.youtube.com/watch?v=t3tQriIPdlI

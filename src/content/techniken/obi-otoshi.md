@@ -1,6 +1,6 @@
 ---
 titel: Obi-otoshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Gürtel-Fallwurf
 videos:
   - url: https://www.youtube.com/watch?v=ff8U2TVZIYI

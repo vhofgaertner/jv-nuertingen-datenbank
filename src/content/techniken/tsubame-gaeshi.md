@@ -1,6 +1,6 @@
 ---
 titel: Tsubame-gaeshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Schwalbenkonter
 videos:
   - url: https://www.youtube.com/watch?v=GwweWqqFB5g

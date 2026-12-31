@@ -1,6 +1,6 @@
 ---
 titel: Uchi-mata-gaeshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Konter gegen den Innenschenkelwurf
 videos:
   - url: https://www.youtube.com/watch?v=Sy6sLWxkWYw

@@ -22,7 +22,7 @@ niveau:
 bild: ../../assets/bilder/der-lehrer-liest-die-zeitung.png
 variationen: |-
   - Hinter dem Lehrer liegt ein Gegenstand, z.B. ein Gürtel ("Gold"). Die Gruppe bringt ihn gemeinsam und möglichst versteckt zur Startlinie. Nach jedem Umdrehen darf der Lehrer dreimal raten, wer ihn hat. Rät er richtig, kommt der Gürtel wieder zurück hinter den Lehrer.
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

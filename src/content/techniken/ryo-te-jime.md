@@ -1,6 +1,6 @@
 ---
 titel: Ryo-te-jime
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Beidhand-Würger
 videos:
   - url: https://www.youtube.com/watch?v=-RHC4V7TQiY

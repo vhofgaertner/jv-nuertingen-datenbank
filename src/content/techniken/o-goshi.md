@@ -1,6 +1,6 @@
 ---
 titel: O-goshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Großer Hüftwurf
 videos:
   - url: https://www.youtube.com/watch?v=yhu1mfy2vJ4

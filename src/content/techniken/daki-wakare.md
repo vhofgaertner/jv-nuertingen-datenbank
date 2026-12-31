@@ -1,6 +1,6 @@
 ---
 titel: Daki-wakare
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Umfassen und Trennen
 videos:
   - url: https://www.youtube.com/watch?v=Hr0cOMGBDYo

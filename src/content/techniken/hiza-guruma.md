@@ -1,6 +1,6 @@
 ---
 titel: Hiza-guruma
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Knierad
 videos:
   - url: https://www.youtube.com/watch?v=JPJx9-oAVns

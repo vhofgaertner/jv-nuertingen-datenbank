@@ -16,6 +16,8 @@ const BILDANTEIL = 0.9;
 const norm = (s: string) =>
   s.toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
 
+const datum = (iso: string) => new Date(iso).toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: '2-digit', timeZone: 'Europe/Berlin' });
+
 export default function Katalog({ eintraege, filter, typen }: Props) {
   const [q, setQ] = useState('');
   const [typ, setTyp] = useState<string | null>(null);
@@ -23,6 +25,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
   const [bereit, setBereit] = useState(false);
   const [filterOffen, setFilterOffen] = useState(false); // nur auf dem Handy relevant
   const [ansicht, setAnsicht] = useState<'kacheln' | 'liste'>('kacheln');
+  const [neueste, setNeueste] = useState(false); // Neueste zuerst statt A–Z; steht nur in der Adresse, der nächste Besuch beginnt wieder mit A–Z
   const [mitBild, setMitBild] = useState(true); // Kacheln mit Titelbild oder nur mit Text, wo beides angeboten wird
 
   // Allgemeine Filter (in allen Kategorien, z. B. Altersgruppe, Niveau) sind eine Einstellung unter den Kategorien,
@@ -37,6 +40,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
     setQ(p.get('q') ?? '');
     const t = p.get('typ');
     setTyp(t && typen.some((x) => x.key === t) ? t : null);
+    setNeueste(p.get('sortierung') === 'neueste');
     let gemerkt: Auswahl = {};
     try { gemerkt = JSON.parse(localStorage.getItem('einstellung') ?? '{}'); } catch {}
     // Werte, die es nicht mehr gibt (z. B. nach dem Umbenennen einer Option in .pages.yml), verwerfen
@@ -67,10 +71,11 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
     if (q) p.set('q', q);
     if (typ) p.set('typ', typ);
     for (const [k, v] of Object.entries(auswahl)) if (v.length) p.set(k, v.join('|'));
+    if (neueste) p.set('sortierung', 'neueste');
     history.replaceState(null, '', p.size ? `?${p}` : location.pathname);
     sessionStorage.setItem('katalog', p.toString()); // für „Zurück zur Übersicht“ auf der Detailseite
     localStorage.setItem('einstellung', JSON.stringify(Object.fromEntries(allgemein.map((f) => [f.key, auswahl[f.key] ?? []]))));
-  }, [q, typ, auswahl, bereit]);
+  }, [q, typ, auswahl, neueste, bereit]);
 
   const index = useMemo(() => eintraege.map((e) => ({ e, text: norm(e.suchtext), namen: norm(e.namen) })), [eintraege]);
   // Filtergruppen ohne Treffer (z. B. Judo-Übungsform, wenn nur Athletik gewählt ist) blendet die Seitenleiste von selbst aus
@@ -86,7 +91,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
     const imNamen = (x: (typeof index)[number]) => (woerter.length && woerter.every((w) => x.namen.includes(w)) ? 0 : 1);
     const treffer = basis
       .filter((x) => passt(x.e))
-      .sort((a, b) => imNamen(a) - imNamen(b) || a.e.titel.localeCompare(b.e.titel, 'de'))
+      .sort((a, b) => (neueste ? (b.e.neu ?? '').localeCompare(a.e.neu ?? '') : imNamen(a) - imNamen(b)) || a.e.titel.localeCompare(b.e.titel, 'de'))
       .map((x) => x.e);
     // Anzahl je Option, wenn man sie zusätzlich wählen würde
     const zaehler: Record<string, Record<string, number>> = {};
@@ -103,7 +108,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
             allgemein.every((f) => !auswahl[f.key]?.length || auswahl[f.key].some((w) => x.e.werte[f.key]?.includes(w))))
           anderswo[x.e.typ] = (anderswo[x.e.typ] ?? 0) + 1;
     return { treffer, zaehler, anderswo };
-  }, [index, q, typ, auswahl, sichtbar, allgemein]);
+  }, [index, q, typ, auswahl, neueste, sichtbar, allgemein]);
 
   const umschalten = (key: string, wert: string) =>
     setAuswahl((a) => {
@@ -246,8 +251,15 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
                   <span className="sr">Liste</span>
                 </button>
               </span>
+              {eintraege.some((e) => e.neu) && (
+                <button type="button" className="knopf sortierung" aria-label={`Sortierung: ${neueste ? 'Neueste zuerst' : 'A bis Z'}. Umschalten`} onClick={() => setNeueste(!neueste)} title={neueste ? 'Wieder von A bis Z sortieren' : 'Neueste zuerst'}>
+                  <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" d="M5 13V3M2.2 5.8L5 3l2.8 2.8M11 3v10M8.2 10.2L11 13l2.8-2.8" /></svg>
+                  {/* Zeigt, was gerade gilt */}
+                  <span className="sortierung-text">{neueste ? <>Neu<span className="knopf-text">este</span></> : 'A–Z'}</span>
+                </button>
+              )}
               <button type="button" className="knopf" onClick={zufall} disabled={!treffer.length} title="Zufälligen Eintrag aus den Treffern öffnen">
-                🎲<span className="zufall-text"> Zufällig</span>
+                🎲<span className="knopf-text"> Zufällig</span>
               </button>
             </span>
           </div>
@@ -292,6 +304,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
                       {e.details.length > 0 && <p className="details">{e.details.join(' · ')}</p>}
                       <p className="kurz">{e.kurz}</p>
                       <p className="meta">{e.meta.join(' · ')}</p>
+                      {neueste && e.neu && <p className="datum"><span className="datum-text">Hinzugefügt am </span>{datum(e.neu)}</p>}
                     </div>
                   </a>
                 </li>

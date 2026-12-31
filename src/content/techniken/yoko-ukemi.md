@@ -1,6 +1,6 @@
 ---
 titel: Yoko-ukemi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Fallen seitwärts
 gruppe: Ukemi
 art:

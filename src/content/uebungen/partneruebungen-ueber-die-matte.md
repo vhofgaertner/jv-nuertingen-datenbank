@@ -22,7 +22,7 @@ verwandteSpiele:
   - staffelspiele
 verwandteUebungen:
   - partneruebungen-am-platz
-autor: Valentin Hofgärtner
+autor: Valentin
 ---
 ## Ablauf
 

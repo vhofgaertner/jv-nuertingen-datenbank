@@ -1,6 +1,6 @@
 ---
 titel: Yoko-guruma
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Seitenrad
 videos:
   - url: https://www.youtube.com/watch?v=MehP6I5cY2c

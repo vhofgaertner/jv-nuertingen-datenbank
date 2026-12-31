@@ -7,6 +7,7 @@ import QRCode from 'qrcode';
 import Seite from '../layouts/Seite.astro';
 import Prosa from '../components/Prosa.astro';
 import { linksAnpassen } from '../lib/prosa';
+import { hinzugefuegt } from '../lib/hinzugefuegt';
 import {
   alleEintraege, verwandte, steckbriefFelder, textFelder, filterListe, alsListe, kurzWerte, bild, pfad, eintragLink, typName, typLabel, youtubeEmbed, anriss, materialTeilen, untertitelFelder, type Eintrag,
 } from '../lib/daten';
@@ -17,6 +18,8 @@ export async function getStaticPaths() {
 
 const { e } = Astro.props as { e: Eintrag };
 const d = e.data;
+const neu = hinzugefuegt(e.filePath);
+const datum = neu && new Date(neu).toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'Europe/Berlin' });
 const { Content } = await render(e);
 const titelbild = d.bild ? bild(d.bild, e.id) : null;
 // Weitere Textfelder (z. B. Variationsmöglichkeiten): Pages CMS speichert sie als Markdown im Dateikopf
@@ -157,7 +160,7 @@ const qr = await QRCode.toString(adresse, { type: 'svg', margin: 0, errorCorrect
 
         {(d.autor || d.quelle) && (
           <div class="autor">
-            {d.autor && <p>Eingetragen von {d.autor}</p>}
+            {d.autor && <p>Hinzugefügt von {d.autor}{datum && ` am ${datum}`}</p>}
             {d.quelle && (
               <p>Quelle: {/^https?:\/\//.test(d.quelle) ? <a href={d.quelle} target="_blank" rel="noopener">{new URL(d.quelle).hostname.replace(/^www\./, '')} ↗</a> : d.quelle}</p>
             )}

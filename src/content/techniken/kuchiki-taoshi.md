@@ -1,6 +1,6 @@
 ---
 titel: Kuchiki-taoshi
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Fällen des morschen Baums
 videos:
   - url: https://www.youtube.com/watch?v=ZNL47q1aJNY

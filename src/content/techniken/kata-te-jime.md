@@ -1,6 +1,6 @@
 ---
 titel: Kata-te-jime
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Einhand-Würger
 videos:
   - url: https://www.youtube.com/watch?v=cHeIs-fSqwE

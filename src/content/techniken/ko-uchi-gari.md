@@ -1,6 +1,6 @@
 ---
 titel: Ko-uchi-gari
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Kleine Innensichel
 videos:
   - url: https://www.youtube.com/watch?v=3Jb3tZvr9Ng

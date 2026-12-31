@@ -20,7 +20,7 @@ material:
 bild: ../../assets/bilder/judohase.png
 verwandteSpiele:
   - goldener-hirsch
-autor: Valentin Hofgärtner
+autor: Valentin
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---
 ## Ablauf

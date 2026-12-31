@@ -1,6 +1,6 @@
 ---
 titel: Ude-hishigi-te-gatame
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Hand-Armhebel
 videos:
   - url: https://www.youtube.com/watch?v=6DnvhY0tQVM

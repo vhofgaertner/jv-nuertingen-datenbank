@@ -1,6 +1,6 @@
 ---
 titel: Tsukkomi-jime
-autor: Valentin Hofgärtner
+autor: Valentin
 deutsch: Stoß-Würger
 videos:
   - url: https://www.youtube.com/watch?v=dKKpnD3eLcY

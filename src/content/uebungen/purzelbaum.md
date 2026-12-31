@@ -29,7 +29,7 @@ verwandteTechniken:
   - zenpo-kaiten-ukemi
 verwandteUebungen:
   - fallschule-mit-partner-in-der-bank
-autor: Valentin Hofgärtner
+autor: Valentin
 ---
 ## Ablauf
 
