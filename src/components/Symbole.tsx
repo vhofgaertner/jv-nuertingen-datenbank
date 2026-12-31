@@ -11,10 +11,8 @@ const Figur = ({ x, y }: { x: number; y: number }) => (
 /** Allgemeines Bild für Einträge ohne Titelbild, blass, damit echte Bilder mehr auffallen */
 export const Karte = () => (
   <svg className="ersatzbild" viewBox="0 0 1200 800" aria-hidden="true">
-    <g transform="rotate(-5 600 400)">
-      <rect className="mittel" x="450" y="190" width="300" height="420" rx="36" />
-      <Figur x={600} y={407} />
-    </g>
+    <rect className="mittel" x="450" y="190" width="300" height="420" rx="36" />
+    <Figur x={600} y={407} />
   </svg>
 );
 
