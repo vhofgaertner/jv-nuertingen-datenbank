@@ -17,6 +17,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/fangen-auf-den-mattenritzen.png
 variationen: |-
   - **Pac-Man:** Der Fänger klappt die Arme wie ein Maul auf und zu.
   - Wer gefangen wird, bleibt an der nächsten Mattenkreuzung stehen und blockiert sie.

@@ -17,6 +17,7 @@ niveau:
   - Fortgeschrittene
 material:
   - 1 Ball pro Paar
+bild: ../../assets/bilder/kopf-knie-ball.png
 variationen: |-
   - Einen zusammengelegten Gürtel statt eines Balls nehmen.
 verwandteSpiele:

@@ -19,6 +19,7 @@ niveau:
 material:
   - weicher Ball
   - 2 Tore
+bild: ../../assets/bilder/one-touch-ball.png
 variationen: |-
   - Mehrere Bälle.
   - Mehr (verschieden große) Tore.

@@ -1,0 +1,6 @@
+<!-- Symbol: Ball -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-44 -44 88 88" width="176" height="176" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="0" cy="0" r="36" fill="#d3a43b"/>
+  <path d="M-34 -10C-25.9 -7.7 -20.3 -6 -12 -5C-3.2 -4 3.2 -4 12 -5C20.3 -6 25.9 -7.7 34 -10" fill="none" stroke-width="4"/>
+  <path d="M-34 10C-25.9 7.7 -20.3 6 -12 5C-3.2 4 3.2 4 12 5C20.3 6 25.9 7.7 34 10" fill="none" stroke-width="4"/>
+</svg>

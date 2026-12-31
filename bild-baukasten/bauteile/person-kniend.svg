@@ -1,0 +1,9 @@
+<!-- Person kniet, Unterschenkel nach hinten -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-94 -59 131 118" width="262" height="236" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-81.7 -23.9C-81.3 -29.2 -73.5 -32.9 -64.1 -32.3C-54.7 -31.7 -47.4 -27 -47.8 -21.7C-48.1 -16.5 -56 -12.7 -65.3 -13.3C-74.7 -14 -82 -18.7 -81.7 -23.9Z" fill="#e8c9a8"/>
+  <path d="M-5.1 -33.5L-51.2 -34.5L-52.8 -9.5L-6.9 -4.5L-5.1 -33.5Z" class="farbe" fill="#ffffff"/>
+  <path d="M-85.7 23.8C-86 18.5 -78.7 13.8 -69.3 13.3C-59.9 12.7 -52.1 16.5 -51.8 21.7C-51.4 27 -58.8 31.7 -68.2 32.2C-77.5 32.8 -85.4 29 -85.7 23.8Z" fill="#e8c9a8"/>
+  <path d="M-6.9 4.5L-56.7 9.5L-55.3 34.5L-5.1 33.5L-6.9 4.5Z" class="farbe" fill="#ffffff"/>
+  <path d="M25.2 0C25.2 27.8 13.9 50.4 0 50.4C-13.9 50.4 -25.2 27.8 -25.2 0C-25.2 -27.8 -13.9 -50.4 0 -50.4C13.9 -50.4 25.2 -27.8 25.2 0Z" class="farbe" fill="#ffffff"/>
+  <circle cx="4.8" cy="0" r="24" fill="#5b4030"/>
+</svg>

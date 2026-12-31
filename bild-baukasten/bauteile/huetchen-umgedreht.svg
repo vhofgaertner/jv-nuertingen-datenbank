@@ -1,0 +1,7 @@
+<!-- Hütchen auf dem Kopf, Öffnung nach oben, z. B. als Wurfziel. Wie das Hütchen schräg von der Seite, nicht drehen -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-32 -34 64 68" width="128" height="136" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-17 -15L-4 25C-3 29 3 29 4 25L17 -15Z" fill="#e08a3c"/>
+  <path d="M-13.1 -3C-9 3 9 3 13.1 -3L8.6 11C6 15 -6 15 -8.6 11Z" fill="#ffffff" stroke-width="3"/>
+  <path d="M-26 -18C-26 -30 26 -30 26 -18C26 -6 -26 -6 -26 -18Z" fill="#e08a3c"/>
+  <path d="M-16 -18C-16 -25 16 -25 16 -18C16 -11 -16 -11 -16 -18Z" fill="#8f4f1c" stroke-width="3"/>
+</svg>

@@ -17,6 +17,7 @@ niveau:
   - Fortgeschrittene
 material:
   - Reifen oder umgedrehte Matten als Bau
+bild: ../../assets/bilder/judohase.png
 verwandteSpiele:
   - goldener-hirsch
 autor: Valentin Hofgärtner

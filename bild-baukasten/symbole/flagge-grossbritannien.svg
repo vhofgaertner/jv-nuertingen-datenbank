@@ -1,0 +1,11 @@
+<!-- Symbol: Flagge von Großbritannien, vereinfacht -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-42 -29 84 58" width="168" height="116" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="-36" y="-23" width="72" height="46" fill="#46658a" stroke="none"/>
+  <path d="M-36 -23L-26 -23L36 16.6L36 23L26 23L-36 -16.6L-36 -23Z" fill="#ffffff" stroke="none"/>
+  <path d="M36 -23L26 -23L-36 16.6L-36 23L-26 23L36 -16.6L36 -23Z" fill="#ffffff" stroke="none"/>
+  <path d="M-36 -23L-32 -23L36 20.4L36 23L32 23L-36 -20.4L-36 -23Z" fill="#c0503f" stroke="none"/>
+  <path d="M36 -23L32 -23L-36 20.4L-36 23L-32 23L36 -20.4L36 -23Z" fill="#c0503f" stroke="none"/>
+  <path d="M-8 -23L8 -23L8 -8L36 -8L36 8L8 8L8 23L-8 23L-8 8L-36 8L-36 -8L-8 -8L-8 -23Z" fill="#ffffff" stroke="none"/>
+  <path d="M-4.5 -23L4.5 -23L4.5 -4.5L36 -4.5L36 4.5L4.5 4.5L4.5 23L-4.5 23L-4.5 4.5L-36 4.5L-36 -4.5L-4.5 -4.5L-4.5 -23Z" fill="#c0503f" stroke="none"/>
+  <rect x="-36" y="-23" width="72" height="46" fill="none"/>
+</svg>

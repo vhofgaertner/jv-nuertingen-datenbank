@@ -1,0 +1,13 @@
+<!-- Tor mit Netz, offen nach rechts -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 -104 63 208" width="126" height="416" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="-22" y="-90" width="40" height="180" rx="3" fill="#eef2f3"/>
+  <path d="M-20 -60L16 -60" fill="none" stroke="#a9b2b6" stroke-width="3"/>
+  <path d="M-20 -30L16 -30" fill="none" stroke="#a9b2b6" stroke-width="3"/>
+  <path d="M-20 0L16 0" fill="none" stroke="#a9b2b6" stroke-width="3"/>
+  <path d="M-20 30L16 30" fill="none" stroke="#a9b2b6" stroke-width="3"/>
+  <path d="M-20 60L16 60" fill="none" stroke="#a9b2b6" stroke-width="3"/>
+  <path d="M-8 -88L-8 88" fill="none" stroke="#a9b2b6" stroke-width="3"/>
+  <path d="M6 -88L6 88" fill="none" stroke="#a9b2b6" stroke-width="3"/>
+  <rect x="-22" y="-90" width="40" height="180" rx="3" fill="none"/>
+  <rect x="14" y="-96" width="11" height="192" rx="3" fill="#ffffff"/>
+</svg>

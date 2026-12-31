@@ -16,6 +16,7 @@ niveau:
   - Fortgeschrittene
 material:
   - Musikbox
+bild: ../../assets/bilder/die-reise-zum-kodokan.png
 autor: Valentin Hofgärtner
 quelle: Grundlehrgang Trainer-C-Ausbildung, Badischer Judo-Verband (2024)
 ---

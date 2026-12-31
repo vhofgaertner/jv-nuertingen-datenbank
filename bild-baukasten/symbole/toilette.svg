@@ -1,0 +1,8 @@
+<!-- Symbol: Toilette mit Spülknopf -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 -60 120 120" width="240" height="240" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="-6" y="-50" width="12" height="8" rx="2" fill="#d3a43b"/>
+  <rect x="-25" y="-43" width="50" height="36" rx="5" fill="#dfe9f0"/>
+  <path d="M-28 6C-28 24 -15 27 -13 34L-17 47L17 47L13 34C15 27 28 24 28 6Z" fill="#dfe9f0"/>
+  <path d="M29 4C29 11.2 16 17 0 17C-16 17 -29 11.2 -29 4C-29 -3.2 -16 -9 0 -9C16 -9 29 -3.2 29 4Z" fill="#ffffff"/>
+  <path d="M17 5C17 8.6 9.4 11.5 0 11.5C-9.4 11.5 -17 8.6 -17 5C-17 1.4 -9.4 -1.5 0 -1.5C9.4 -1.5 17 1.4 17 5Z" fill="#b9ccd8"/>
+</svg>

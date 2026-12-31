@@ -20,6 +20,7 @@ niveau:
   - Fortgeschrittene
 material:
   - teilweise Bälle oder Medizinbälle
+bild: ../../assets/bilder/reihenstaffeln.png
 variationen: |-
   - Das Team muss auf diese Weise eine vorgegebene Strecke zurücklegen.
   - Zwei Aufgaben abwechseln, z. B. Bockspringen und Tunnel krabbeln.

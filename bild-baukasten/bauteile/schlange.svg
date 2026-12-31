@@ -1,0 +1,5 @@
+<!-- Gürtelende, hängt hinten aus dem Gürtel -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-75 -20 88 41" width="176" height="82" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path class="rand" d="M0 0C-5.7 4.2 -9.6 7.5 -16 7C-23.6 6.4 -24.4 -5.9 -32 -6C-39.2 -6.1 -40.8 5.1 -48 5C-54 4.9 -57.2 1.4 -62 -3" fill="none" stroke-linecap="square" stroke-width="10"/>
+  <path class="farbe" stroke="#c96f5f" d="M0 0C-5.7 4.2 -9.6 7.5 -16 7C-23.6 6.4 -24.4 -5.9 -32 -6C-39.2 -6.1 -40.8 5.1 -48 5C-54 4.9 -57.2 1.4 -62 -3" fill="none" stroke-linecap="square" stroke-width="10"/>
+</svg>

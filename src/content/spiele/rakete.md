@@ -14,6 +14,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/rakete.png
 variationen: "- Die Rakete anders starten, z. B. mit Stampfen, Hüpfen oder Jubeln."
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung

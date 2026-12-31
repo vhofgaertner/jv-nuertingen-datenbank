@@ -18,6 +18,7 @@ niveau:
   - Fortgeschrittene
 material:
   - Ball
+bild: ../../assets/bilder/zehnerball.png
 variationen: |-
   - Einen anderen Gegenstand statt eines Balls nehmen.
   - Die Zahl der Pässe ändern.

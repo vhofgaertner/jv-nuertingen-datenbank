@@ -1,0 +1,5 @@
+<!-- Spielkarte, offen: König -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-32 -42 64 84" width="128" height="168" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="-24" y="-34" width="48" height="68" rx="6" fill="#ffffff"/>
+  <path d="M-14 10L-16 -9L-7 -1L0 -13L7 -1L16 -9L14 10L-14 10Z" fill="#d3a43b"/>
+</svg>

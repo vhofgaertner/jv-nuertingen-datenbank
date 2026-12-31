@@ -1,0 +1,9 @@
+<!-- Person klatscht vor dem Körper in die Hände -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-34 -59 115 118" width="230" height="236" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="60" cy="-6.5" r="12.6" fill="#e8c9a8"/>
+  <path d="M-3.6 -17.6L46.8 1.5L56.6 -21.5L7.6 -44.4L-3.6 -17.6Z" class="farbe" fill="#ffffff"/>
+  <circle cx="60" cy="6.5" r="12.6" fill="#e8c9a8"/>
+  <path d="M7.6 44.4L56.6 21.5L46.8 -1.5L-3.6 17.6L7.6 44.4Z" class="farbe" fill="#ffffff"/>
+  <path d="M25.2 0C25.2 27.8 13.9 50.4 0 50.4C-13.9 50.4 -25.2 27.8 -25.2 0C-25.2 -27.8 -13.9 -50.4 0 -50.4C13.9 -50.4 25.2 -27.8 25.2 0Z" class="farbe" fill="#ffffff"/>
+  <circle cx="4.8" cy="0" r="24" fill="#5b4030"/>
+</svg>

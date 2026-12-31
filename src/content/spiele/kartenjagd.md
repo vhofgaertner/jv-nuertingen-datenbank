@@ -22,6 +22,7 @@ niveau:
 material:
   - Kartenspiel
   - evtl. Geräte für einen Parcours
+bild: ../../assets/bilder/kartenjagd.png
 variationen: |-
   - Auf dem Hin- und Rückweg einen Parcours mit Geräten, Judo- oder Partnerübungen einbauen.
   - **Kürzer:** Falsche Karten bleiben offen liegen.

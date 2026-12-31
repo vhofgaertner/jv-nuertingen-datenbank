@@ -1,0 +1,8 @@
+<!-- Symbol: Pizza -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -48 100 102" width="200" height="204" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-35 -24L35 -24L0 46L-35 -24Z" fill="#e8bd57"/>
+  <circle cx="-12" cy="-8" r="8" fill="#c96f5f"/>
+  <circle cx="12" cy="-3" r="8" fill="#c96f5f"/>
+  <circle cx="-1" cy="17" r="6.5" fill="#c96f5f"/>
+  <rect x="-42" y="-40" width="84" height="18" rx="9" fill="#a8764a"/>
+</svg>

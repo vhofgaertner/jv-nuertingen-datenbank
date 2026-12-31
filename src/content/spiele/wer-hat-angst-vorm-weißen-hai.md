@@ -18,6 +18,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/wer-hat-angst-vorm-weissen-hai.png
 variationen: |-
   - Gefangene setzen sich an Ort und Stelle hin und dürfen die Läufer in den nächsten Runden mit den Armen behindern.
   - King-Kong, komm!: Statt des Wechselrufs ruft die Gruppe laut „King-Kong, komm!“ und läuft los.

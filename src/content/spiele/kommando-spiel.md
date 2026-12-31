@@ -15,6 +15,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/kommando-spiel.png
 variationen: "- Wer einen Fehler macht, scheidet aus."
 verwandteSpiele:
   - burger-pommes-spiel

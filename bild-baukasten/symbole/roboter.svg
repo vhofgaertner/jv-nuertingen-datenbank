@@ -1,0 +1,15 @@
+<!-- Symbol: Roboter -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-49 -56 98 95" width="196" height="190" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0 -26L0 -40" fill="none"/>
+  <circle cx="0" cy="-42" r="5.5" fill="#c96f5f"/>
+  <rect x="-41" y="-10" width="10" height="22" rx="3" fill="#4c5057"/>
+  <rect x="31" y="-10" width="10" height="22" rx="3" fill="#4c5057"/>
+  <rect x="-33" y="-27" width="66" height="58" rx="9" fill="#c9ced3"/>
+  <circle cx="-14" cy="-7" r="8" fill="#ffffff"/>
+  <circle cx="14" cy="-7" r="8" fill="#ffffff"/>
+  <circle cx="-14" cy="-7" r="3.2" fill="#1f1d1c" stroke="none"/>
+  <circle cx="14" cy="-7" r="3.2" fill="#1f1d1c" stroke="none"/>
+  <rect x="-17" y="12" width="34" height="10" rx="2" fill="#ffffff"/>
+  <path d="M-6 12L-6 22" fill="none" stroke-width="3"/>
+  <path d="M6 12L6 22" fill="none" stroke-width="3"/>
+</svg>

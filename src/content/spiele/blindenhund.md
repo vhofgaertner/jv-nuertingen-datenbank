@@ -15,6 +15,7 @@ niveau:
   - Fortgeschrittene
 material:
   - Gürtel
+bild: ../../assets/bilder/blindenhund.png
 autor: Valentin Hofgärtner
 verwandteSpiele:
   - der-roboter

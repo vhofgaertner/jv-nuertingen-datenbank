@@ -13,6 +13,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/komm-mit-lauf-weg.png
 variationen: "- **„Lauf weg!“:** Die Gruppe läuft in die Gegenrichtung, der Läufer in seiner Richtung weiter."
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung

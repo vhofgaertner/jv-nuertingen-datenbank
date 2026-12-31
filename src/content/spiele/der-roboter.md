@@ -13,6 +13,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/der-roboter.png
 autor: Valentin Hofgärtner
 variationen: |-
   - Steuern über sprachliche Kommandos.

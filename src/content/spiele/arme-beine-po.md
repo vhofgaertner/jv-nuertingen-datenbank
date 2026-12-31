@@ -16,6 +16,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/arme-beine-po.png
 variationen: "- Die langsamste Gruppe macht eine kleine Zusatzaufgabe, z. B. Liegestütze oder Hampelmänner."
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung

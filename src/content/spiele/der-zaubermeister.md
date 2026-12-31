@@ -18,6 +18,7 @@ niveau:
   - Fortgeschrittene
 material:
   - Staffelstab o. Ä. als Zauberstab
+bild: ../../assets/bilder/der-zaubermeister.png
 variationen: |-
   - Gefangene werden zu Zaubergehilfen.
   - Alle müssen in die gegenüberliegende Ecke fliehen.

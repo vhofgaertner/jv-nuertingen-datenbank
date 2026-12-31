@@ -19,6 +19,7 @@ niveau:
   - Fortgeschrittene
 material:
   - Luftballons
+bild: ../../assets/bilder/luftballon-battle.png
 variationen: |-
   - Nur auf einem Bein stehen.
   - Eine Hand darf nicht benutzt werden.

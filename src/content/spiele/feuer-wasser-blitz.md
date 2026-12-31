@@ -17,6 +17,7 @@ niveau:
 material:
   - Weichbodenmatte
   - Erhöhungen, z. B. Kästen oder Bänke
+bild: ../../assets/bilder/feuer-wasser-sturm.png
 verwandteSpiele:
   - burger-pommes-spiel
 variationen: |-

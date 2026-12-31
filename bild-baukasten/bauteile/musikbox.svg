@@ -1,0 +1,9 @@
+<!-- Musikbox -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-48 -33 96 66" width="192" height="132" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="-40" y="-25" width="80" height="50" rx="7" fill="#4c5057"/>
+  <circle cx="-19" cy="2" r="13" fill="#c9ced3"/>
+  <circle cx="19" cy="2" r="13" fill="#c9ced3"/>
+  <circle cx="-19" cy="2" r="4" fill="#1f1d1c"/>
+  <circle cx="19" cy="2" r="4" fill="#1f1d1c"/>
+  <path d="M-8 -17L8 -17" fill="none" stroke="#c9ced3" stroke-width="5"/>
+</svg>

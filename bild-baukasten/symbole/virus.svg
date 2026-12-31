@@ -1,0 +1,24 @@
+<!-- Symbol: Krankheit -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-53 -53 106 106" width="212" height="212" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M19.6 4L37.2 7.5" fill="none" stroke-width="5"/>
+  <circle cx="39.2" cy="7.9" r="5.5" fill="#9b82b5"/>
+  <path d="M11.1 16.7L21 31.7" fill="none" stroke-width="5"/>
+  <circle cx="22.1" cy="33.3" r="5.5" fill="#9b82b5"/>
+  <path d="M-4 19.6L-7.5 37.2" fill="none" stroke-width="5"/>
+  <circle cx="-7.9" cy="39.2" r="5.5" fill="#9b82b5"/>
+  <path d="M-16.7 11.1L-31.7 21" fill="none" stroke-width="5"/>
+  <circle cx="-33.3" cy="22.1" r="5.5" fill="#9b82b5"/>
+  <path d="M-19.6 -4L-37.2 -7.5" fill="none" stroke-width="5"/>
+  <circle cx="-39.2" cy="-7.9" r="5.5" fill="#9b82b5"/>
+  <path d="M-11.1 -16.7L-21 -31.7" fill="none" stroke-width="5"/>
+  <circle cx="-22.1" cy="-33.3" r="5.5" fill="#9b82b5"/>
+  <path d="M4 -19.6L7.5 -37.2" fill="none" stroke-width="5"/>
+  <circle cx="7.9" cy="-39.2" r="5.5" fill="#9b82b5"/>
+  <path d="M16.7 -11.1L31.7 -21" fill="none" stroke-width="5"/>
+  <circle cx="33.3" cy="-22.1" r="5.5" fill="#9b82b5"/>
+  <circle cx="0" cy="0" r="27" fill="#9b82b5"/>
+  <circle cx="-9" cy="-8" r="5.5" fill="#77609a" stroke="none"/>
+  <circle cx="9" cy="-3" r="4" fill="#77609a" stroke="none"/>
+  <circle cx="-3" cy="11" r="6" fill="#77609a" stroke="none"/>
+  <circle cx="14" cy="11" r="3.5" fill="#77609a" stroke="none"/>
+</svg>

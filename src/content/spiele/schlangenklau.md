@@ -23,6 +23,7 @@ niveau:
   - Fortgeschrittene
 material:
   - Gürtel/Wäscheklammern/Tücher
+bild: ../../assets/bilder/schlangenklau.png
 autor: Valentin Hofgärtner
 ---
 ## Ablauf

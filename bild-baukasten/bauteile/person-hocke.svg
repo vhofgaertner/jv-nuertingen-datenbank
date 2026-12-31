@@ -1,0 +1,10 @@
+<!-- Person in der Hocke: Füße parallel und leicht vor der Hüfte, Knie davor -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-34 -66 98 132" width="196" height="264" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M32.0 -45.0C32.0 -50.8 24.4 -55.5 15.0 -55.5C5.6 -55.5 -2.0 -50.8 -2.0 -45.0C-2.0 -39.2 5.6 -34.5 15.0 -34.5C24.4 -34.5 32.0 -39.2 32.0 -45.0Z" fill="#e8c9a8"/>
+  <path d="M3.5 -12.5L45.4 -23.9C52.6 -25.8 56.9 -33.2 55.1 -40.4C53.2 -47.6 45.8 -51.9 38.6 -50.1L-3.5 -39.5Z" class="farbe" fill="#ffffff"/>
+  <path d="M32.0 45.0C32.0 50.8 24.4 55.5 15.0 55.5C5.6 55.5 -2.0 50.8 -2.0 45.0C-2.0 39.2 5.6 34.5 15.0 34.5C24.4 34.5 32.0 39.2 32.0 45.0Z" fill="#e8c9a8"/>
+  <path d="M3.5 12.5L45.4 23.9C52.6 25.8 56.9 33.2 55.1 40.4C53.2 47.6 45.8 51.9 38.6 50.1L-3.5 39.5Z" class="farbe" fill="#ffffff"/>
+  <!--arme-->
+  <path d="M25.2 0C25.2 27.8 13.9 50.4 0 50.4C-13.9 50.4 -25.2 27.8 -25.2 0C-25.2 -27.8 -13.9 -50.4 0 -50.4C13.9 -50.4 25.2 -27.8 25.2 0Z" class="farbe" fill="#ffffff"/>
+  <circle cx="4.8" cy="0" r="24" fill="#5b4030"/>
+</svg>

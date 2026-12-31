@@ -22,6 +22,7 @@ material:
   - 3 Bälle oder Sandsäckchen pro Team
   - 3 Hütchen oder andere Wurfziele pro Team
   - Markierungen für Laufrunde und Strafrunde
+bild: ../../assets/bilder/laufbiathlon.png
 variationen: |-
   - **Andere Ziele:** in einen Kasten oder Reifen werfen, dann muss nichts wieder aufgestellt werden.
   - **Strafaufgabe statt Strafrunde:** pro Fehlwurf z. B. 3 Liegestütze oder eine Fallschule.

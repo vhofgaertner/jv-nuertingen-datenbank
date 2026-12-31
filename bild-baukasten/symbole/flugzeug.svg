@@ -1,0 +1,8 @@
+<!-- Symbol: Flugzeug -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-61 -52 119 104" width="238" height="208" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M16 -5L-8 -44L-20 -44L-10 -5L16 -5Z" fill="#c9ced3"/>
+  <path d="M16 5L-8 44L-20 44L-10 5L16 5Z" fill="#c9ced3"/>
+  <path d="M-32 -4L-44 -19L-53 -19L-46 0L-53 19L-44 19L-32 4L-32 -4Z" fill="#c9ced3"/>
+  <path d="M50 0C50 -4.5 44.2 -5.3 40 -7C34.5 -9.2 30.1 -8.5 24 -8L-36 -6C-42.7 -5.2 -48 -5 -48 0C-48 5 -42.7 5.2 -36 6L24 8C30.1 8.5 34.5 9.2 40 7C44.2 5.3 50 4.5 50 0Z" fill="#ffffff"/>
+  <path d="M34 -7.4C36.5 -8.1 38.9 -7.7 41 -6C44.5 -3.2 44.5 3.2 41 6C38.9 7.7 36.9 7.5 34 7.4C31.4 0 28.7 -5.9 34 -7.4Z" fill="#7096b6"/>
+</svg>

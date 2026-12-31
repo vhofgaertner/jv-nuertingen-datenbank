@@ -1,0 +1,6 @@
+<!-- Symbol: Verkehrsschutzzeichen für Blinde, drei schwarze Punkte, Dreieck auf der Spitze (auf gelber Scheibe: grund: 'gelb') -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-46 -44 92 86" width="184" height="172" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="-24" cy="-16" r="18.5" fill="#1f1d1c" stroke="none"/>
+  <circle cx="24" cy="-16" r="18.5" fill="#1f1d1c" stroke="none"/>
+  <circle cx="0" cy="25" r="18.5" fill="#1f1d1c" stroke="none"/>
+</svg>

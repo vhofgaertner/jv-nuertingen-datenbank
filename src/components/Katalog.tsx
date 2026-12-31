@@ -9,6 +9,9 @@ interface Props {
 }
 type Auswahl = Record<string, string[]>;
 
+/** Ab diesem Anteil an Einträgen mit Titelbild bietet eine Kategorie die Kacheln mit Bild an */
+const BILDANTEIL = 0.9;
+
 /** Für die Suche: Kleinbuchstaben ohne Akzente, Bindestriche und Leerzeichen ("osotogari" findet "O-soto-gari") */
 const norm = (s: string) =>
   s.toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
@@ -20,6 +23,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
   const [bereit, setBereit] = useState(false);
   const [filterOffen, setFilterOffen] = useState(false); // nur auf dem Handy relevant
   const [ansicht, setAnsicht] = useState<'kacheln' | 'liste'>('kacheln');
+  const [mitBild, setMitBild] = useState(true); // Kacheln mit Titelbild oder nur mit Text, wo beides angeboten wird
 
   // Allgemeine Filter (in allen Kategorien, z. B. Altersgruppe, Niveau) sind eine Einstellung unter den Kategorien,
   // die übrigen stehen in der Seitenleiste
@@ -40,12 +44,23 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
       (p.get(f.key)?.split('|') ?? (f.nurFuer ? undefined : gemerkt[f.key]))?.filter((w) => !f.optionen.length || f.optionen.includes(w));
     setAuswahl(Object.fromEntries(filter.filter((f) => wert(f)?.length).map((f) => [f.key, wert(f)!])));
     if (localStorage.getItem('ansicht') === 'liste') setAnsicht('liste');
+    if (localStorage.getItem('kachelbilder') === 'nein') setMitBild(false);
     setBereit(true);
   }, []);
-  const ansichtWaehlen = (a: 'kacheln' | 'liste') => {
+  // Vorliebe für den nächsten Besuch merken. Ohne Angabe zu den Bildern bleibt die bisherige Wahl erhalten
+  const ansichtWaehlen = (a: 'kacheln' | 'liste', bilder = mitBild) => {
     setAnsicht(a);
-    localStorage.setItem('ansicht', a); // Vorliebe für den nächsten Besuch merken
+    setMitBild(bilder);
+    localStorage.setItem('ansicht', a);
+    localStorage.setItem('kachelbilder', bilder ? 'ja' : 'nein');
   };
+  // Kacheln mit und ohne Bild nebeneinander sehen unruhig aus. Bilder gibt es deshalb nur in einer Kategorie,
+  // in der fast alle Einträge eines haben. Gezählt wird die ganze Kategorie, damit der Knopf beim Filtern nicht verschwindet.
+  const bilderMoeglich = useMemo(() => {
+    const alle = eintraege.filter((e) => e.typ === typ);
+    return alle.length > 0 && alle.filter((e) => e.vorschau).length / alle.length >= BILDANTEIL;
+  }, [eintraege, typ]);
+  const zeigtBilder = bilderMoeglich && mitBild && ansicht === 'kacheln';
   useEffect(() => {
     if (!bereit) return;
     const p = new URLSearchParams();
@@ -216,9 +231,15 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
               {/* Platz immer freihalten, damit die Zeile nicht springt, wenn der Knopf erscheint */}
               <button type="button" className="link zuruecksetzen" onClick={zuruecksetzen} style={{ visibility: q || anzahlAktiv > 0 ? 'visible' : 'hidden' }}>Zurücksetzen</button>
               <span className="umschalter" role="group" aria-label="Ansicht">
-                <button type="button" className={ansicht === 'kacheln' ? 'an' : ''} aria-pressed={ansicht === 'kacheln'} onClick={() => ansichtWaehlen('kacheln')} title="Kachelansicht">
+                {bilderMoeglich && (
+                  <button type="button" className={zeigtBilder ? 'an' : ''} aria-pressed={zeigtBilder} onClick={() => ansichtWaehlen('kacheln', true)} title="Kacheln mit Bild">
+                    <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" fillRule="evenodd" d="M1 2h14v12H1zM2.5 3.5v7.2l3.2-3.4 2.6 2.7 2-1.9 3.2 3V3.5zM10.8 4.6a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6z" /></svg>
+                    <span className="sr">Kacheln mit Bild</span>
+                  </button>
+                )}
+                <button type="button" className={ansicht === 'kacheln' && !zeigtBilder ? 'an' : ''} aria-pressed={ansicht === 'kacheln' && !zeigtBilder} onClick={() => ansichtWaehlen('kacheln', bilderMoeglich ? false : mitBild)} title={bilderMoeglich ? 'Kacheln ohne Bild' : 'Kachelansicht'}>
                   <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z" /></svg>
-                  <span className="sr">Kacheln</span>
+                  <span className="sr">{bilderMoeglich ? 'Kacheln ohne Bild' : 'Kacheln'}</span>
                 </button>
                 <button type="button" className={ansicht === 'liste' ? 'an' : ''} aria-pressed={ansicht === 'liste'} onClick={() => ansichtWaehlen('liste')} title="Listenansicht">
                   <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M1 2h3v3H1zM6 2.75h9v1.5H6zM1 6.5h3v3H1zM6 7.25h9v1.5H6zM1 11h3v3H1zM6 11.75h9v1.5H6z" /></svg>
@@ -253,8 +274,8 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
               {treffer.map((e) => (
                 <li key={`${e.typ}/${e.id}`}>
                   {/* Ohne Bild kein Platzhalter: die Karte zeigt dafür mehr Text und oben einen Streifen in der Farbe der Kategorie */}
-                  <a className={`karte${e.vorschau ? '' : ` ohne-bild karte-${e.typ}`}`} href={e.link}>
-                    {e.vorschau && (
+                  <a className={`karte${zeigtBilder && e.vorschau ? '' : ` ohne-bild karte-${e.typ}`}`} href={e.link}>
+                    {zeigtBilder && e.vorschau && (
                       <div className="vorschau">
                         <img src={e.vorschau} alt="" loading="lazy" width={480} height={320} />
                         <span className={`typ typ-${e.typ}`}>{e.typName}</span>

@@ -14,6 +14,7 @@ alter:
   - Kinder
 niveau:
   - Einsteiger
+bild: ../../assets/bilder/grosser-adler-kleines-huhn.png
 verwandteSpiele:
   - der-bruchpilot
   - feuer-wasser-blitz

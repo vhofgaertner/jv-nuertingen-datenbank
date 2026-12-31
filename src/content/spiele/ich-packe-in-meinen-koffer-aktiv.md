@@ -14,6 +14,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/ich-packe-in-meinen-koffer.png
 autor: Valentin Hofgärtner
 ---
 ## Ablauf

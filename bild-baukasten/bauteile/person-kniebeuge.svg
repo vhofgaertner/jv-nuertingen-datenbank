@@ -1,0 +1,14 @@
+<!-- Person in der Kniebeuge: Oberkörper mit geradem Rücken etwas vorgebeugt, Oberschenkel fast parallel nach vorn, Zehen davor -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-48 -66 122 132" width="244" height="264" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M65.9 -35.8C66.5 -30.3 59.4 -25.0 50.0 -24.1C40.7 -23.1 32.7 -26.7 32.1 -32.2C31.5 -37.7 38.6 -43.0 48.0 -43.9C57.3 -44.9 65.3 -41.3 65.9 -35.8Z" fill="#e8c9a8"/>
+  <path d="M-13.9 -39.4L38.1 -46.4C46.0 -47.4 53.3 -41.9 54.4 -33.9C55.4 -26.0 49.9 -18.7 41.9 -17.6L-10.1 -10.6Z" class="farbe" fill="#ffffff"/>
+  <path d="M65.9 35.8C65.3 41.3 57.3 44.9 48.0 43.9C38.6 43.0 31.5 37.7 32.1 32.2C32.7 26.7 40.7 23.1 50.0 24.1C59.4 25.0 66.5 30.3 65.9 35.8Z" fill="#e8c9a8"/>
+  <path d="M-10.1 10.6L41.9 17.6C49.9 18.7 55.4 26.0 54.4 33.9C53.3 41.9 46.0 47.4 38.1 46.4L-13.9 39.4Z" class="farbe" fill="#ffffff"/>
+  <!--arme-->
+  <circle data-arm="links" cx="21" cy="-47" r="9.5" fill="#e8c9a8"/>
+  <path data-arm="links" d="M-12 -38C-14 -54 -8 -60 4 -60L18 -57L16 -37L-12 -38Z" class="farbe" fill="#ffffff"/>
+  <circle data-arm="rechts" cx="21" cy="47" r="9.5" fill="#e8c9a8"/>
+  <path data-arm="rechts" d="M-12 38C-14 54 -8 60 4 60L18 57L16 37L-12 38Z" class="farbe" fill="#ffffff"/>
+  <path d="M26 0C26 22 21 49 4 49C-3 49 -9 46.5 -14 44.5L-28 39C-36 35.5 -39 27 -39 18L-39 -18C-39 -27 -36 -35.5 -28 -39L-14 -44.5C-9 -46.5 -3 -49 4 -49C21 -49 26 -22 26 0Z" class="farbe" fill="#ffffff"/>
+  <circle cx="11" cy="0" r="24" fill="#5b4030"/>
+</svg>

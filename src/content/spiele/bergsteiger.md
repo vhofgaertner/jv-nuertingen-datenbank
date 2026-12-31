@@ -18,6 +18,7 @@ niveau:
   - Fortgeschrittene
 material:
   - 2 Weichbodenmatten
+bild: ../../assets/bilder/bergsteiger.png
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---

@@ -1,0 +1,9 @@
+<!-- Person von oben, stehend oder laufend. Blick nach rechts, Maße in cm -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 -66 120 132" width="240" height="264" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle data-arm="links" cx="21" cy="-47" r="9.5" fill="#e8c9a8"/>
+  <path data-arm="links" d="M-12 -38C-14 -54 -8 -60 4 -60L18 -57L16 -37L-12 -38Z" class="farbe" fill="#ffffff"/>
+  <circle data-arm="rechts" cx="21" cy="47" r="9.5" fill="#e8c9a8"/>
+  <path data-arm="rechts" d="M-12 38C-14 54 -8 60 4 60L18 57L16 37L-12 38Z" class="farbe" fill="#ffffff"/>
+  <path d="M25.2 0C25.2 20.8 20.8 50.4 0 50.4C-20.8 50.4 -25.2 20.8 -25.2 0C-25.2 -20.8 -20.8 -50.4 0 -50.4C20.8 -50.4 25.2 -20.8 25.2 0Z" class="farbe" fill="#ffffff"/>
+  <circle cx="4.8" cy="0" r="24" fill="#5b4030"/>
+</svg>

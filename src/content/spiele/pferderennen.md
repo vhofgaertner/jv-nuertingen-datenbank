@@ -14,6 +14,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/pferderennen.png
 variationen: |-
   - Eine eigene Geschichte erfinden, auch zusammen mit den Kindern.
   - Neue Signalwörter mit passenden Bewegungen einbauen.

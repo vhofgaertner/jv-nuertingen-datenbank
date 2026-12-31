@@ -1,0 +1,11 @@
+<!-- Symbol: Stonehenge -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-84 -56 168 110" width="336" height="220" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-62 40C-66 22 -65 8 -61 -2L-59 -14L-45 -14C-46 4 -46 20 -45 40L-62 40Z" fill="#a4a9ad"/>
+  <path d="M-32 40C-32 20 -32 4 -31 -14L-18 -14C-14 -4 -19 6 -17 16C-15 26 -14 32 -14 40L-32 40Z" fill="#a4a9ad"/>
+  <path d="M-65 -17C-60 -25 -52 -27 -42 -28L-20 -30C-13 -28 -12 -18 -17 -13L-56 -12C-62 -12 -66 -14 -65 -17Z" fill="#c2c6c9"/>
+  <path d="M-1 40C-1 18 1 0 4 -22L18 -22C19 0 19 18 18 40L-1 40Z" fill="#a4a9ad"/>
+  <path d="M32 40C31 18 31 0 32 -22L45 -22C48 0 49 18 51 40L32 40Z" fill="#a4a9ad"/>
+  <path d="M1 -24C-2 -32 0 -40 4 -46L44 -48C53 -48 53 -38 50 -28C49 -23 48 -21 44 -21L6 -21C3 -21 2 -21 1 -24Z" fill="#c2c6c9"/>
+  <path d="M63 42C63 24 60 10 61 -2L62 -24C64 -31 77 -31 78 -24C79 -12 76 -4 77 6C77 18 80 28 81 42L63 42Z" fill="#a4a9ad"/>
+  <path d="M-78 48C-60 35 -30 30 6 30C42 30 74 35 92 48L-78 48Z" fill="#7fa678"/>
+</svg>

@@ -1,0 +1,8 @@
+<!-- Symbol: Koffer -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-52 -46 104 92" width="208" height="184" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-13 -22L-13 -34L13 -34L13 -22" fill="none" stroke-width="7"/>
+  <rect x="-44" y="-22" width="88" height="60" rx="8" fill="#a8764a"/>
+  <rect x="-30" y="-22" width="9" height="60" fill="#d9b98a"/>
+  <rect x="21" y="-22" width="9" height="60" fill="#d9b98a"/>
+  <rect x="-7" y="-4" width="14" height="11" rx="2" fill="#d3a43b"/>
+</svg>

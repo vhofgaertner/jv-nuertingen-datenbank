@@ -1,0 +1,6 @@
+<!-- Person auf dem Bauch, ohne Arme und Beine (in der Szene angeben) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-76 -55 153 110" width="306" height="220" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M38 0C38 12 39.3 22.5 32 32C26.6 39 20.7 43.4 12 45C2.2 46.8 -4.2 40 -14 38C-24.2 35.9 -31.6 35.4 -42 34C-47.9 33.2 -53 35.3 -58 32C-63 28.7 -64.5 23.8 -66 18C-67.6 11.5 -65 6.7 -65 0C-65 -6.7 -67.6 -11.5 -66 -18C-64.5 -23.8 -63 -28.7 -58 -32C-53 -35.3 -47.9 -33.2 -42 -34C-31.6 -35.4 -24.2 -35.9 -14 -38C-4.2 -40 2.2 -46.8 12 -45C20.7 -43.4 26.6 -39 32 -32C39.3 -22.5 38 -12 38 0Z" class="farbe" fill="#ffffff"/>
+  <path d="M-24 -36C-29 -12 -29 12 -24 36L-34 34C-39 12 -39 -12 -34 -34Z" fill="#d3a43b"/>
+  <circle cx="45" cy="0" r="24" fill="#5b4030"/>
+</svg>

@@ -1,0 +1,11 @@
+<!-- Symbol: Krokodil -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-58 -40 116 86" width="232" height="172" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-44 30C-46.7 19.4 -49.1 11.9 -46 2C-43.9 -4.7 -39.2 -7.8 -36 -14C-33.4 -19 -34.6 -24.8 -30 -28C-26.3 -30.6 -22.2 -31.6 -18 -30C-13 -28.2 -14.2 -21.2 -10 -18C-4.6 -13.9 1.2 -14.5 8 -14C17.7 -13.4 24.6 -20.6 34 -18C39.8 -16.4 45.7 -15.5 48 -10C49.4 -6.6 48.7 -3.8 48 0L-4 4L-20 14L-44 30Z" fill="#7fa678"/>
+  <path d="M-44 30L-34 12L-8 9L44 19C44.9 22.4 45.8 24.7 45 28C42.9 37.1 29.3 31.1 20 32C9 33.1 1.1 33.3 -10 33C-22.6 32.7 -31.4 31.5 -44 30Z" fill="#7fa678"/>
+  <path d="M1.5 3.3L6 11.3L10.5 2.6L1.5 3.3Z" fill="#ffffff"/>
+  <path d="M12.5 2.4L17 11L21.5 1.7L12.5 2.4Z" fill="#ffffff"/>
+  <path d="M23.5 1.6L28 10.7L32.5 0.9L23.5 1.6Z" fill="#ffffff"/>
+  <path d="M34.5 0.7L39 10.3L43.5 0.1L34.5 0.7Z" fill="#ffffff"/>
+  <circle cx="-22" cy="-19" r="3.8" fill="#1f1d1c" stroke="none"/>
+  <circle cx="42" cy="-9" r="2.4" fill="#1f1d1c" stroke="none"/>
+</svg>

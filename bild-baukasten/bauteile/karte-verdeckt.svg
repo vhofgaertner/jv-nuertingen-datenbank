@@ -1,0 +1,6 @@
+<!-- Spielkarte, verdeckt -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-32 -42 64 84" width="128" height="168" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="-24" y="-34" width="48" height="68" rx="6" fill="#ffffff"/>
+  <rect x="-16" y="-26" width="32" height="52" rx="3" fill="#c96f5f" stroke="none"/>
+  <path d="M0 -15L10 0L0 15L-10 0L0 -15Z" fill="#ffffff" stroke="none"/>
+</svg>

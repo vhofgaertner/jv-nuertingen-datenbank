@@ -1,0 +1,10 @@
+<!-- Symbol: Offenes Auge, Gegenstück zu auge-zu -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-53 -46 106 76" width="212" height="152" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-42 0C-30 -15 -17 -23 0 -23C17 -23 30 -15 42 0C30 15 17 23 0 23C-17 23 -30 15 -42 0Z" fill="#ffffff" stroke-width="6"/>
+  <circle cx="0" cy="0" r="14" fill="#a9743f"/>
+  <circle cx="0" cy="0" r="6" fill="#1f1d1c" stroke="none"/>
+  <path d="M-31 -14L-40 -26" fill="none" stroke-width="5"/>
+  <path d="M-12 -23L-16 -38" fill="none" stroke-width="5"/>
+  <path d="M12 -23L16 -38" fill="none" stroke-width="5"/>
+  <path d="M31 -14L40 -26" fill="none" stroke-width="5"/>
+</svg>

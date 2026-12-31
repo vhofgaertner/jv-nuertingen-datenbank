@@ -1,0 +1,5 @@
+<!-- Wort: Hi, Großbuchstabe von -40 bis 40 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -50 92 100" width="184" height="200" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-30 -40L-30 40M14 -40L14 40M-30 0L14 0M40 -8L40 40" fill="none" stroke-width="13"/>
+  <circle cx="40" cy="-33" r="5.5" fill="#1f1d1c"/>
+</svg>

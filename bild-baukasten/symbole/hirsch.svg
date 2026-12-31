@@ -1,0 +1,19 @@
+<!-- Symbol: Goldener Hirsch -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 -60 120 120" width="240" height="240" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-7 -2L-13 -14L-25 -20L-27 -37" fill="none" stroke="#1f1d1c" stroke-width="12"/>
+  <path d="M-16 -15L-13 -33" fill="none" stroke="#1f1d1c" stroke-width="12"/>
+  <path d="M-26 -23L-36 -29" fill="none" stroke="#1f1d1c" stroke-width="12"/>
+  <path d="M7 -2L13 -14L25 -20L27 -37" fill="none" stroke="#1f1d1c" stroke-width="12"/>
+  <path d="M16 -15L13 -33" fill="none" stroke="#1f1d1c" stroke-width="12"/>
+  <path d="M26 -23L36 -29" fill="none" stroke="#1f1d1c" stroke-width="12"/>
+  <path d="M-7 -2L-13 -14L-25 -20L-27 -37" fill="none" stroke="#d3a43b" stroke-width="4.5"/>
+  <path d="M-16 -15L-13 -33" fill="none" stroke="#d3a43b" stroke-width="4.5"/>
+  <path d="M-26 -23L-36 -29" fill="none" stroke="#d3a43b" stroke-width="4.5"/>
+  <path d="M7 -2L13 -14L25 -20L27 -37" fill="none" stroke="#d3a43b" stroke-width="4.5"/>
+  <path d="M16 -15L13 -33" fill="none" stroke="#d3a43b" stroke-width="4.5"/>
+  <path d="M26 -23L36 -29" fill="none" stroke="#d3a43b" stroke-width="4.5"/>
+  <path d="M-10 4C-14.9 -0.5 -18.3 -4.1 -24 -3C-28.1 -2.2 -30.1 0.5 -33 4C-30.2 8 -28.3 11.1 -24 13C-19.9 14.8 -16.6 14.4 -12 14L-10 4Z" fill="#d3a43b"/>
+  <path d="M10 4C14.9 -0.5 18.3 -4.1 24 -3C28.1 -2.2 30.1 0.5 33 4C30.2 8 28.3 11.1 24 13C19.9 14.8 16.6 14.4 12 14L10 4Z" fill="#d3a43b"/>
+  <path d="M0 -8C7.2 -8 13 -3.6 16 3C19.4 10.6 14.2 17.3 11 25C8 32.2 7.8 43 0 43C-7.8 43 -8 32.2 -11 25C-14.2 17.3 -19.4 10.6 -16 3C-13 -3.6 -7.2 -8 0 -8Z" fill="#d3a43b"/>
+  <path d="M0 31C2.6 31 5.3 31.6 6.5 34C8.2 37.4 3.8 42 0 42C-3.8 42 -8.2 37.4 -6.5 34C-5.3 31.6 -2.6 31 0 31Z" fill="#1f1d1c" stroke="none"/>
+</svg>

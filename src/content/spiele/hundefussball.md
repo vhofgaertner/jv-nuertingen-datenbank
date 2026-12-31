@@ -18,6 +18,7 @@ niveau:
 material:
   - Luftballon
   - Tore oder Tormarkierungen
+bild: ../../assets/bilder/hundefussball.png
 variationen: "- **Mehr als zwei Teams:** Statt der erzielten Tore zählen die Gegentore."
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung

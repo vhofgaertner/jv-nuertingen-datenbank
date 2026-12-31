@@ -1,0 +1,14 @@
+<!-- Symbol: Mausefalle mit Käse, gespannt -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-54 -36 108 72" width="216" height="144" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="-48" y="-30" width="96" height="60" rx="6" fill="#d9b98a"/>
+  <path d="M-2 -21L-32 -21C-37 -21 -39 -19 -39 -14L-39 14C-39 19 -37 21 -32 21L-2 21" fill="none" stroke="#1f1d1c" stroke-width="9"/>
+  <path d="M-2 -21L-32 -21C-37 -21 -39 -19 -39 -14L-39 14C-39 19 -37 21 -32 21L-2 21" fill="none" stroke="#c9ced3" stroke-width="3.5"/>
+  <rect x="-7" y="-25" width="10" height="50" rx="4" fill="#a9adb0"/>
+  <path d="M-7 -12L3 -15" fill="none" stroke-width="3"/>
+  <path d="M-7 -1L3 -4" fill="none" stroke-width="3"/>
+  <path d="M-7 10L3 7" fill="none" stroke-width="3"/>
+  <path d="M12 13L40 13L40 -2L30 -14L12 1Z" fill="#e6bf45"/>
+  <path d="M12 1L40 -2" fill="none" stroke-width="3"/>
+  <circle cx="21" cy="7" r="2.6" fill="#1f1d1c" stroke="none"/>
+  <circle cx="32" cy="6" r="3.2" fill="#1f1d1c" stroke="none"/>
+</svg>

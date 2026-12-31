@@ -1,0 +1,7 @@
+<!-- Person breitet die Arme aus wie Tragflächen, Rumpf und Ärmel in einem Stück -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-34 -111 71 222" width="142" height="444" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="-15.5" cy="-92.2" r="12.6" fill="#e8c9a8"/>
+  <circle cx="-15.5" cy="92.2" r="12.6" fill="#e8c9a8"/>
+  <path d="M25.2 0.0C25.2 -16.0 20.0 -27.0 17.0 -37.0L-1.5 -87.5L-25.7 -81.4L-20.0 -36.0C-23.0 -27.0 -25.2 -14.0 -25.2 0.0C-25.2 14.0 -23.0 27.0 -20.0 36.0L-25.7 81.4L-1.5 87.5L17.0 37.0C20.0 27.0 25.2 16.0 25.2 0.0Z" class="farbe" fill="#ffffff"/>
+  <circle cx="4.8" cy="0" r="24" fill="#5b4030"/>
+</svg>

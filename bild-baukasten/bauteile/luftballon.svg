@@ -1,0 +1,6 @@
+<!-- Luftballon -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 -35 60 76" width="120" height="152" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-6 33L0 25L6 33Z" class="farbe" fill="#c96f5f"/>
+  <path d="M22 -2C22 13 11 27 0 27C-11 27 -22 13 -22 -2C-22 -16 -12 -27 0 -27C12 -27 22 -16 22 -2Z" class="farbe" fill="#c96f5f"/>
+  <path d="M-12 -8C-11 -13 -8 -16 -4 -18" fill="none" stroke="#ffffff" stroke-width="4"/>
+</svg>

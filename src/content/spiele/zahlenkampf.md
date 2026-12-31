@@ -22,6 +22,7 @@ niveau:
   - Fortgeschrittene
 material:
   - geknotete Gürtel oder ähnliche Gegenstände
+bild: ../../assets/bilder/zahlenkampf.png
 variationen: |-
   - Aus einer anderen Lage starten, z. B. vom Rücken aus.
   - Mit drei oder mehr Teams spielen.

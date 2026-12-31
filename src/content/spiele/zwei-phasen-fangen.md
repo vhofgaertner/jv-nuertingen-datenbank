@@ -18,6 +18,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/zwei-phasen-fangen.png
 verwandteUebungen:
   - purzelbaum
 autor: Valentin Hofgärtner

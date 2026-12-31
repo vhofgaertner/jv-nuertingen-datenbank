@@ -19,6 +19,7 @@ niveau:
 material:
   - 2 Kastenteile als Tore
   - handgroßer Gummiball oder Volleyball
+bild: ../../assets/bilder/kastenhandball.png
 autor: Valentin Hofgärtner
 quelle: https://juniorteam.dokume.net/#/spielesammlung
 ---

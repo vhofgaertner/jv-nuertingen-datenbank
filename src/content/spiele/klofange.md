@@ -18,6 +18,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/klofange.png
 variationen: |-
   - **Judowurf:** Zum Befreien wirft man den Gefangenen mit einer Judotechnik.
   - **Durchkrabbeln:** Zum Befreien krabbelt man dem Gefangenen durch die Beine. (für Kinder: die Fänger sind Zauberer, die Gefangenen sind Bäume im Zauberwald und stellen sich deswegen breitbeinig mit den Armen nach oben gestreckt hin)

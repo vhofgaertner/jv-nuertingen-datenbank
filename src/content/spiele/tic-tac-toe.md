@@ -19,6 +19,7 @@ niveau:
 material:
   - Spielfeld mit 3 × 3 Feldern (z.B. Reifen/Hütchen als Markierung)
   - pro Team 3 Spielsteine (z.B. Gürtel, ...)
+bild: ../../assets/bilder/tic-tac-toe.png
 variationen: |-
   - Andere **Gangarten**, um zum Spielfeld zu gelangen.
   - **Verhinderung** der **Sicht**, damit man sich nicht schon vorher einen Plan zurecht legen kann.

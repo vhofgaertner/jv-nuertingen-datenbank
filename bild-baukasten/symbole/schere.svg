@@ -1,0 +1,14 @@
+<!-- Symbol: Schere -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-44 -58 88 106" width="176" height="212" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-5 0L17 -50C18.9 -48.6 20.3 -47.7 22 -46C35.6 -32.5 22.6 -17 8 4L-5 0Z" fill="#c9ced3"/>
+  <path d="M5 0L-17 -50C-18.9 -48.6 -20.3 -47.7 -22 -46C-35.6 -32.5 -22.6 -17 -8 4L5 0Z" fill="#c9ced3"/>
+  <circle class="rand" cx="-16" cy="28" r="12" fill="none" stroke-width="7"/>
+  <circle class="rand" cx="16" cy="28" r="12" fill="none" stroke-width="7"/>
+  <path class="rand" d="M-10 17L4 -4" fill="none" stroke-width="7"/>
+  <path class="rand" d="M10 17L-4 -4" fill="none" stroke-width="7"/>
+  <path d="M-10 17L4 -4" fill="none" stroke="#c96f5f" stroke-width="7"/>
+  <path d="M10 17L-4 -4" fill="none" stroke="#c96f5f" stroke-width="7"/>
+  <circle cx="-16" cy="28" r="12" fill="none" stroke="#c96f5f" stroke-width="7"/>
+  <circle cx="16" cy="28" r="12" fill="none" stroke="#c96f5f" stroke-width="7"/>
+  <circle cx="0" cy="2" r="3.4" fill="#c9ced3"/>
+</svg>

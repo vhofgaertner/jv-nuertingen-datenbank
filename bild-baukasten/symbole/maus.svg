@@ -1,0 +1,10 @@
+<!-- Symbol: Maus -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-69 -36 127 72" width="254" height="144" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-32 4C-36.3 8.1 -39.3 11.6 -44 10C-48.7 8.4 -46.7 1.7 -50 -2C-52.5 -4.8 -54.8 -6 -58 -8" fill="none" stroke-width="5"/>
+  <path d="M46 0C46 -7.6 36.6 -9.2 30 -13C21.3 -18 14 -20 4 -21C-4.9 -21.9 -12.2 -23.4 -20 -19C-27.6 -14.7 -34 -8.7 -34 0C-34 8.7 -27.6 14.7 -20 19C-12.2 23.4 -4.9 21.9 4 21C14 20 21.3 18 30 13C36.6 9.2 46 7.6 46 0Z" fill="#a9adb0"/>
+  <circle cx="13" cy="-17" r="11" fill="#e3a9a0"/>
+  <circle cx="13" cy="17" r="11" fill="#e3a9a0"/>
+  <circle cx="31" cy="-7" r="2.8" fill="#1f1d1c" stroke="none"/>
+  <circle cx="31" cy="7" r="2.8" fill="#1f1d1c" stroke="none"/>
+  <circle cx="46" cy="0" r="3.4" fill="#e3a9a0"/>
+</svg>

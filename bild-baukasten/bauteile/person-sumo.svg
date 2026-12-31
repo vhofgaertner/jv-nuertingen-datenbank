@@ -1,0 +1,13 @@
+<!-- Person steht breitbeinig in Sumo-Stellung, Hände auf den Oberschenkeln -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-34 -92 104 184" width="208" height="368" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M63.1 -83.2C66.5 -78.8 63.6 -70.9 56.6 -65.5C49.6 -60.0 41.2 -59.2 37.8 -63.5C34.5 -67.9 37.4 -75.8 44.3 -81.3C51.3 -86.7 59.7 -87.5 63.1 -83.2Z" fill="#e8c9a8"/>
+  <path d="M10.4 -20.6L49.6 -54.9L32.4 -77.1L-10.4 -47.4L10.4 -20.6Z" class="farbe" fill="#ffffff"/>
+  <path d="M63.1 83.2C59.7 87.5 51.3 86.7 44.3 81.3C37.4 75.8 34.5 67.9 37.8 63.5C41.2 59.2 49.6 60.0 56.6 65.5C63.6 70.9 66.5 78.8 63.1 83.2Z" fill="#e8c9a8"/>
+  <path d="M-10.4 47.4L32.4 77.1L49.6 54.9L10.4 20.6L-10.4 47.4Z" class="farbe" fill="#ffffff"/>
+  <circle cx="30" cy="-50" r="11" fill="#e8c9a8"/>
+  <path d="M-4 -48L17 -56L25 -37L4 -28Z" class="farbe" fill="#ffffff"/>
+  <circle cx="30" cy="50" r="11" fill="#e8c9a8"/>
+  <path d="M-4 48L17 56L25 37L4 28Z" class="farbe" fill="#ffffff"/>
+  <path d="M25.2 0C25.2 27.8 13.9 50.4 0 50.4C-13.9 50.4 -25.2 27.8 -25.2 0C-25.2 -27.8 -13.9 -50.4 0 -50.4C13.9 -50.4 25.2 -27.8 25.2 0Z" class="farbe" fill="#ffffff"/>
+  <circle cx="4.8" cy="0" r="24" fill="#5b4030"/>
+</svg>

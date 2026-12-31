@@ -13,6 +13,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/all-around-the-world.png
 verwandteSpiele:
   - arme-beine-po
 autor: Valentin Hofgärtner

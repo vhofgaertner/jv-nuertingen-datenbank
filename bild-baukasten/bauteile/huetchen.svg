@@ -1,0 +1,6 @@
+<!-- Hütchen, als einziges Bauteil schräg von der Seite (Wunsch): Von oben ist es kaum zu erkennen. Nicht drehen -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-32 -34 64 68" width="128" height="136" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-26 19C-26 10 26 10 26 19C26 31 -26 31 -26 19Z" fill="#e08a3c"/>
+  <path d="M-16 18C-14 25 14 25 16 18L4 -24C3 -28 -3 -28 -4 -24Z" fill="#e08a3c"/>
+  <path d="M-12.6 6C-9 12 9 12 12.6 6L8.6 -8C6 -4 -6 -4 -8.6 -8Z" fill="#ffffff" stroke-width="3"/>
+</svg>

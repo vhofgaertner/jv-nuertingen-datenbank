@@ -17,6 +17,7 @@ niveau:
   - Fortgeschrittene
 material:
   - evtl. Weichbodenmatte
+bild: ../../assets/bilder/burger-pommes-spiel.png
 variationen:  |-
   - andere Bewegungsarten
 verwandteSpiele:

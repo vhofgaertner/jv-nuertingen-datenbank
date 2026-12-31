@@ -1,0 +1,5 @@
+<!-- Symbol: Eine Person, für „so viele Personen“ -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-32 -56 64 112" width="128" height="224" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="0" cy="-37" r="13" fill="#4c5057"/>
+  <path d="M-14 -18L14 -18C20 -18 24 -14 24 -8L24 16L13 16L13 50L-13 50L-13 16L-24 16L-24 -8C-24 -14 -20 -18 -14 -18Z" fill="#4c5057"/>
+</svg>

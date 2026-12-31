@@ -16,6 +16,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/koenigsspiel.png
 variationen: |-
   - Mit mehr als zwei Teams spielen.
 verwandteSpiele:

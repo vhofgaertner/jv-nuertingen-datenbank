@@ -1,0 +1,13 @@
+<!-- Symbol: Grashüpfer -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-63 -54 125 99" width="250" height="198" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M32 -14C33.7 -21.5 34.6 -27.1 40 -32C43.7 -35.3 47.2 -36.3 52 -38" fill="none" stroke-width="3.5"/>
+  <path d="M26 -15C26.4 -22.5 26.3 -27.8 30 -34C32.7 -38.5 35.8 -40.7 40 -44" fill="none" stroke-width="3.5"/>
+  <path d="M12 8L20 24L28 30" fill="none" stroke-width="4.5"/>
+  <path d="M0 10L2 26L10 34" fill="none" stroke-width="4.5"/>
+  <path d="M-50 14C-53.9 1.2 -32.1 -0.4 -20 -6C-9.5 -10.8 -1.3 -12.6 10 -15C17.3 -16.5 23 -20.7 30 -18C35.1 -16 39.7 -13.3 41 -8C42.3 -2.7 39.6 1.8 36 6C30.5 12.4 22.3 10.5 14 12C3.8 13.8 -3.6 13.6 -14 14C-27.3 14.5 -46.1 26.7 -50 14Z" fill="#7fa678"/>
+  <path d="M-44 34L-52 34" fill="none" stroke-width="5"/>
+  <path d="M-22 -32L-44 34" fill="none" stroke-width="6"/>
+  <path d="M-2 8C-4.6 9.5 -7.1 8.5 -10 8C-24 5.6 -30.9 -12.1 -28 -26C-27.2 -29.9 -27.8 -35 -24 -36C-20.8 -36.9 -18.8 -33.8 -16 -32C-4.6 -24.6 5.9 -13 2 0C1.1 3.2 0.9 6.4 -2 8Z" fill="#6d9667"/>
+  <circle cx="31" cy="-8" r="4" fill="#1f1d1c" stroke="none"/>
+  <path d="M16 -15C14.3 -10.3 13 -6.9 13 -2C13 2.9 14.3 6.3 16 11" fill="none" stroke-width="3.5"/>
+</svg>

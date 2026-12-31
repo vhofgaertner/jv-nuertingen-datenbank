@@ -19,6 +19,7 @@ niveau:
   - Fortgeschrittene
 material: 
   - teilweise Gürtel
+bild: ../../assets/bilder/partnerduelle-am-platz.png
 variationen: |-
   - Duelle mit geschlossenen Augen.
 verwandteSpiele:

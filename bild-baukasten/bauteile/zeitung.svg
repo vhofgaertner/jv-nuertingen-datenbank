@@ -1,0 +1,13 @@
+<!-- Zeitung, aufgeschlagen (wird nach oben gelesen). Text und Bild laufen parallel zu den Kanten ihrer Seite -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-58 -44 116 88" width="232" height="176" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0 -29.5L50 -36.5L50 29.5L0 36.5L-50 29.5L-50 -36.5Z" fill="#f4f2ec"/>
+  <path d="M0 -29.5L0 36.5" fill="none"/>
+  <path d="M-40 -23.1L-11 -19.0" fill="none" stroke="#4c5057" stroke-width="6"/>
+  <path d="M-40 -10.1L-11 -6.0" fill="none" stroke="#a9b2b6" stroke-width="4"/>
+  <path d="M-40 -0.1L-11 4.0" fill="none" stroke="#a9b2b6" stroke-width="4"/>
+  <path d="M-40 9.9L-11 14.0" fill="none" stroke="#a9b2b6" stroke-width="4"/>
+  <path d="M-40 19.9L-11 24.0" fill="none" stroke="#a9b2b6" stroke-width="4"/>
+  <path d="M9 -20.8L42 -25.4L42 -0.4L9 4.2Z" fill="#c9ced3" stroke="none"/>
+  <path d="M11 14.0L40 9.9" fill="none" stroke="#a9b2b6" stroke-width="4"/>
+  <path d="M11 24.0L40 19.9" fill="none" stroke="#a9b2b6" stroke-width="4"/>
+</svg>

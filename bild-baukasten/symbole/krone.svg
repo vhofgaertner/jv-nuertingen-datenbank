@@ -1,0 +1,8 @@
+<!-- Symbol: Krone -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-56 -47 112 85" width="224" height="170" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-34 30L-42 -16L-20 4L0 -30L20 4L42 -16L34 30L-34 30Z" fill="#d3a43b"/>
+  <path d="M-32 17L32 17" fill="none"/>
+  <circle cx="-42" cy="-19" r="5.5" fill="#c96f5f"/>
+  <circle cx="0" cy="-33" r="5.5" fill="#c96f5f"/>
+  <circle cx="42" cy="-19" r="5.5" fill="#c96f5f"/>
+</svg>

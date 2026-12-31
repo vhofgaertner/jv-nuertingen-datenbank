@@ -20,6 +20,7 @@ niveau:
   - Fortgeschrittene
 material:
   - 2–3 Softbälle
+bild: ../../assets/bilder/hase-und-jaeger.png
 variationen: |-
   - Auch die Hasen haben einen Ball, mit dem sie Würfe abblocken können.
 autor: Valentin Hofgärtner

@@ -23,6 +23,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/schwarz-oder-weiss.png
 variationen: |-
   - Andere Ausgangspositionen, z. B. Bauchlage oder Hocke.
   - Andere Fortbewegungsarten, z. B. krabbeln oder robben.

@@ -1,0 +1,12 @@
+<!-- Weichbodenmatte, 360 x 240 cm (passend zu den vergrößerten Personen), zwei Griffe an jeder Längsseite -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-190 -145 380 290" width="760" height="580" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path class="rand" d="M-117 -119C-113 -134 -67 -134 -63 -119" fill="none" stroke-width="7"/>
+  <path d="M-117 -119C-113 -134 -67 -134 -63 -119" fill="none" stroke="#4f718f" stroke-width="7"/>
+  <path class="rand" d="M63 -119C67 -134 113 -134 117 -119" fill="none" stroke-width="7"/>
+  <path d="M63 -119C67 -134 113 -134 117 -119" fill="none" stroke="#4f718f" stroke-width="7"/>
+  <path class="rand" d="M-117 119C-113 134 -67 134 -63 119" fill="none" stroke-width="7"/>
+  <path d="M-117 119C-113 134 -67 134 -63 119" fill="none" stroke="#4f718f" stroke-width="7"/>
+  <path class="rand" d="M63 119C67 134 113 134 117 119" fill="none" stroke-width="7"/>
+  <path d="M63 119C67 134 113 134 117 119" fill="none" stroke="#4f718f" stroke-width="7"/>
+  <rect x="-180" y="-120" width="360" height="240" rx="8" fill="#7096b6"/>
+</svg>

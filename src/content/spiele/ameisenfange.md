@@ -18,6 +18,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/ameisenfange.png
 variationen: |-
   - **Wolfsfangen:** Die Fänger sind Wölfe und müssen die Läufer zu Boden ziehen statt nur abzuschlagen. Wer den Boden mit etwas anderem als den Füßen berührt, wird zum Wolf. Nur für Gruppen, die sicher fallen können.
   - Die Läufer dürfen nur mit geschlossenen Füßen hüpfen.

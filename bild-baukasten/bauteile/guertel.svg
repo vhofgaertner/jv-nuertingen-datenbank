@@ -1,0 +1,10 @@
+<!-- Gürtel, liegt geknotet auf der Matte -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-54 -38 110 89" width="220" height="178" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path class="rand" d="M-7 23C-12.4 26.3 -16.2 28.6 -22 31C-28.4 33.6 -33.2 34.5 -40 36" fill="none" stroke-linecap="square" stroke-width="10"/>
+  <path class="farbe" stroke="#d3a43b" d="M-7 23C-12.4 26.3 -16.2 28.6 -22 31C-28.4 33.6 -33.2 34.5 -40 36" fill="none" stroke-linecap="square" stroke-width="10"/>
+  <path class="rand" d="M2 24C6.2 27.7 9.1 30.4 14 33C19.5 35.9 23.9 36.7 30 38" fill="none" stroke-linecap="square" stroke-width="10"/>
+  <path class="farbe" stroke="#d3a43b" d="M2 24C6.2 27.7 9.1 30.4 14 33C19.5 35.9 23.9 36.7 30 38" fill="none" stroke-linecap="square" stroke-width="10"/>
+  <path class="rand" d="M-2 20C-11.7 20 -20.1 21.6 -28 16C-34.8 11.2 -40.7 5.3 -40 -3C-39.2 -12.1 -30.2 -15.9 -22 -20C-12 -25 -3.1 -24 8 -23C18.7 -22 29.7 -23.7 36 -15C40.2 -9.2 42.5 -2.7 40 4C37.5 11 30.7 12.9 24 16C15.2 20.1 7.7 20 -2 20Z" fill="none" stroke-width="10"/>
+  <path class="farbe" stroke="#d3a43b" d="M-2 20C-11.7 20 -20.1 21.6 -28 16C-34.8 11.2 -40.7 5.3 -40 -3C-39.2 -12.1 -30.2 -15.9 -22 -20C-12 -25 -3.1 -24 8 -23C18.7 -22 29.7 -23.7 36 -15C40.2 -9.2 42.5 -2.7 40 4C37.5 11 30.7 12.9 24 16C15.2 20.1 7.7 20 -2 20Z" fill="none" stroke-width="10"/>
+  <circle cx="-2" cy="20" r="9" class="farbe" fill="#d3a43b"/>
+</svg>

@@ -1,0 +1,15 @@
+<!-- Symbol: Hand -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-53 -53 94 108" width="188" height="216" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path class="rand" d="M-16 6L-26 -27" fill="none" stroke-width="12"/>
+  <path class="rand" d="M-5 2L-9 -39" fill="none" stroke-width="12"/>
+  <path class="rand" d="M7 2L9 -39" fill="none" stroke-width="12"/>
+  <path class="rand" d="M18 6L27 -26" fill="none" stroke-width="12"/>
+  <path class="rand" d="M-10 26L-38 6" fill="none" stroke-width="12.5"/>
+  <path class="rand" d="M-15 6L17 6C17 12.8 17.2 17.7 15 24C13.7 27.9 12.1 30.4 10 34L10 42L-8 42L-8 34C-10.6 29.7 -12.6 26.8 -14 22C-15.6 16.3 -15.3 12 -15 6Z" fill="#1f1d1c" stroke-width="10"/>
+  <path d="M-16 6L-26 -27" fill="none" stroke="#e8c9a8" stroke-width="12"/>
+  <path d="M-5 2L-9 -39" fill="none" stroke="#e8c9a8" stroke-width="12"/>
+  <path d="M7 2L9 -39" fill="none" stroke="#e8c9a8" stroke-width="12"/>
+  <path d="M18 6L27 -26" fill="none" stroke="#e8c9a8" stroke-width="12"/>
+  <path d="M-10 26L-38 6" fill="none" stroke="#e8c9a8" stroke-width="12.5"/>
+  <path d="M-15 6L17 6C17 12.8 17.2 17.7 15 24C13.7 27.9 12.1 30.4 10 34L10 42L-8 42L-8 34C-10.6 29.7 -12.6 26.8 -14 22C-15.6 16.3 -15.3 12 -15 6Z" fill="#e8c9a8" stroke="#e8c9a8" stroke-width="10"/>
+</svg>

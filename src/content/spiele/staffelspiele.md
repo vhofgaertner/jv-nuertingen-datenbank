@@ -33,6 +33,7 @@ material:
   - (Sandsäckchen)
   - (Puzzles)
   - (Geräte für einen Parcours)
+bild: ../../assets/bilder/staffelspiele.png
 variationen: |-
   - Hin- und Rückweg mit verschiedenen Aufgaben.
   - Jedes Team denkt sich eine Aufgabe für alle aus.

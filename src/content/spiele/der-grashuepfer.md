@@ -16,6 +16,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/der-grashuepfer.png
 verwandteTechniken:
   - ushiro-ukemi
 autor: Valentin Hofgärtner

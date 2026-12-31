@@ -1,0 +1,10 @@
+<!-- Symbol: Stoppuhr: eine Minute -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-46 -58 92 108" width="184" height="216" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="-6" y="-50" width="12" height="12" rx="2" fill="#4c5057"/>
+  <path d="M25 -31L32 -38" fill="none" stroke-width="7"/>
+  <circle cx="0" cy="4" r="38" fill="#c9ced3"/>
+  <circle cx="0" cy="4" r="29" fill="#ffffff"/>
+  <path d="M0 4L0 -25C5.4 -24.1 9.3 -23.7 14 -21C19 -18.1 22.1 -15 25 -10C27.7 -5.3 28.1 -1.4 29 4L0 4Z" fill="#e2bb52"/>
+  <path d="M0 4L0 -19" fill="none" stroke-width="5"/>
+  <circle cx="0" cy="4" r="3.5" fill="#1f1d1c"/>
+</svg>

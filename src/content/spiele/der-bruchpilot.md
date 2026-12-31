@@ -13,6 +13,7 @@ alter:
   - Kinder
 niveau:
   - Einsteiger
+bild: ../../assets/bilder/der-bruchpilot.png
 verwandteTechniken:
   - mae-ukemi
   - ushiro-ukemi

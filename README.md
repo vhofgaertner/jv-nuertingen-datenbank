@@ -18,6 +18,7 @@ src/                             die Seite selbst
   lib/daten.ts                   lädt Einträge, Filter, Vorschaubilder, Videos; Adresse von Pages CMS
   styles/global.css              Gestaltung (Vereinsfarben Schwarz/Rot, Abstände, Karten)
   content.config.ts              liest .pages.yml und prüft die Einträge
+bild-baukasten/                  Bauteile und Skript für die gezeichneten Titelbilder (siehe LIESMICH.md dort)
 ```
 
 Jede Auswahlliste (`type: select`) in `.pages.yml` wird automatisch zu einem Filter.

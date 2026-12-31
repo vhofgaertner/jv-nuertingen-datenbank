@@ -1,0 +1,9 @@
+<!-- Person steht und hält sich beide Hände an den Kopf, Ellbogen zeigen zur Seite -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-34 -78 78 156" width="156" height="312" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M25.2 0C25.2 20.8 20.8 50.4 0 50.4C-20.8 50.4 -25.2 20.8 -25.2 0C-25.2 -20.8 -20.8 -50.4 0 -50.4C20.8 -50.4 25.2 -20.8 25.2 0Z" class="farbe" fill="#ffffff"/>
+  <circle cx="4.8" cy="0" r="24" fill="#5b4030"/>
+  <circle cx="19" cy="-20" r="12.6" fill="#e8c9a8"/>
+  <circle cx="19" cy="20" r="12.6" fill="#e8c9a8"/>
+  <path d="M5.4 -22.4L-9.4 -51.6C-16.3 -67.7 8.4 -78.4 15.4 -62.4L26.6 -31.6Z" class="farbe" fill="#ffffff"/>
+  <path d="M5.4 22.4L-9.4 51.6C-16.3 67.7 8.4 78.4 15.4 62.4L26.6 31.6Z" class="farbe" fill="#ffffff"/>
+</svg>

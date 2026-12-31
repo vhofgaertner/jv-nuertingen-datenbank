@@ -1,0 +1,9 @@
+<!-- Person streckt beide Arme nach oben (von oben gesehen liegen die Hände auf den kurzen Ärmeln) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-34 -66 72 132" width="144" height="264" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M25.2 0C25.2 27.8 13.9 50.4 0 50.4C-13.9 50.4 -25.2 27.8 -25.2 0C-25.2 -27.8 -13.9 -50.4 0 -50.4C13.9 -50.4 25.2 -27.8 25.2 0Z" class="farbe" fill="#ffffff"/>
+  <circle cx="4.8" cy="0" r="24" fill="#5b4030"/>
+  <path d="M-5 -25C5 -23.5 20 -26 20 -41C20 -55 14 -58.5 6 -58.5C-4 -58.5 -16 -53 -17 -41C-18 -31 -13 -26 -5 -25Z" class="farbe" fill="#ffffff"/>
+  <circle cx="12" cy="-41.5" r="11.6" fill="#e8c9a8"/>
+  <path d="M-5 25C5 23.5 20 26 20 41C20 55 14 58.5 6 58.5C-4 58.5 -16 53 -17 41C-18 31 -13 26 -5 25Z" class="farbe" fill="#ffffff"/>
+  <circle cx="12" cy="41.5" r="11.6" fill="#e8c9a8"/>
+</svg>

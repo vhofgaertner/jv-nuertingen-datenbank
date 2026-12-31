@@ -18,6 +18,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/der-dritte-laeuft.png
 variationen: |-
   - **Mit Rollentausch:** Die aufgesprungene Person übernimmt das Fangen.
   - "Schlagspiel" (nur bei Erwachsenen und wenn alle ausdrücklich zugestimmt haben): statt normales Fangen mit dem gefalteten Gürtel fangen

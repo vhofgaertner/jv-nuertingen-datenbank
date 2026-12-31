@@ -1,0 +1,11 @@
+<!-- Symbol: Tower Bridge -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-64 -52 128 100" width="256" height="200" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-32 -12C-36 4 -44 12 -58 14L-58 24L-32 24L-32 -12Z" fill="#83a9c7"/>
+  <path d="M32 -12C36 4 44 12 58 14L58 24L32 24L32 -12Z" fill="#83a9c7"/>
+  <rect x="-16" y="-16" width="32" height="9" fill="#83a9c7"/>
+  <rect x="-34" y="-22" width="20" height="62" fill="#d9bd84"/>
+  <rect x="14" y="-22" width="20" height="62" fill="#d9bd84"/>
+  <path d="M-36 -22L-24 -46L-12 -22L-36 -22Z" fill="#6f7b86"/>
+  <path d="M36 -22L24 -46L12 -22L36 -22Z" fill="#6f7b86"/>
+  <rect x="-58" y="16" width="116" height="9" fill="#83a9c7"/>
+</svg>

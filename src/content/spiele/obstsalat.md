@@ -16,6 +16,7 @@ niveau:
   - Fortgeschrittene
 material:
   - Reifen (einer weniger als Kinder)
+bild: ../../assets/bilder/obstsalat.png
 variationen: |-
   - Es gibt gleich viele Reifen wie Kinder und der Trainer ruft die Obstsorte. Man muss dann immer wieder in einen Reifen derselben Obstsorte.
 autor: Valentin Hofgärtner

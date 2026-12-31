@@ -1,0 +1,11 @@
+<!-- Symbol: Big Ben -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 -64 60 122" width="120" height="244" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0 -50L0 -58" fill="none"/>
+  <path d="M-16 -26L-9 -38L0 -51L9 -38L16 -26L-16 -26Z" fill="#6f7b86"/>
+  <rect x="-16" y="6" width="32" height="40" fill="#d9bd84"/>
+  <path d="M0 16L0 34" fill="none"/>
+  <rect x="-21" y="-26" width="42" height="34" rx="1" fill="#d9bd84"/>
+  <circle cx="0" cy="-9" r="12" fill="#ffffff"/>
+  <path d="M0 -17L0 -9L5 -9" fill="none" stroke-width="3"/>
+  <rect x="-22" y="44" width="44" height="8" rx="1" fill="#d9bd84"/>
+</svg>

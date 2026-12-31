@@ -1,0 +1,4 @@
+<!-- Kleiner Kasten von oben, 95 x 75 cm -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 -50 120 100" width="240" height="200" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="-47.5" y="-37.5" width="95" height="75" rx="6" fill="#5b4030"/>
+</svg>

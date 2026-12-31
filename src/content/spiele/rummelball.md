@@ -20,6 +20,7 @@ niveau:
 material:
   - Medizinball
   - 2 umgedrehte Matten als Tore
+bild: ../../assets/bilder/rummelball.png
 variationen: |-
   - Alle spielen im Stehen.
   - Mit dem Ball in der Hand ist Krabbeln oder Laufen verboten, man muss passen.

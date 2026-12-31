@@ -14,6 +14,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/die-mausefalle.png
 verwandteUebungen:
   - das-auto-in-die-garage
 autor: Valentin Hofgärtner

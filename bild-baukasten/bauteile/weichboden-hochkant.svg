@@ -1,0 +1,8 @@
+<!-- Weichbodenmatte, senkrecht gehalten: Man sieht von oben die Längsseite mit ihren zwei Griffen -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-46 -189 92 378" width="184" height="756" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="-38" y="-180" width="76" height="360" rx="7" fill="#8fb0ca"/>
+  <path class="rand" d="M0 -117L0 -63" fill="none" stroke-width="13"/>
+  <path d="M0 -117L0 -63" fill="none" stroke="#4f718f" stroke-width="13"/>
+  <path class="rand" d="M0 63L0 117" fill="none" stroke-width="13"/>
+  <path d="M0 63L0 117" fill="none" stroke="#4f718f" stroke-width="13"/>
+</svg>

@@ -1,0 +1,12 @@
+<!-- Symbol: Hai, schwimmt nach links -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-68 -48 132 92" width="264" height="184" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 -14L14 -40L-14 -18L8 -14Z" fill="#8b949b"/>
+  <path d="M34 2L56 -26L48 0L54 20L34 8L34 2Z" fill="#8b949b"/>
+  <path d="M-52 -2C-51 -8.8 -43.9 -10.7 -38 -14C-29.4 -18.8 -21.9 -19.6 -12 -20C-2.3 -20.3 5 -19.6 14 -16C24.3 -11.9 36.4 -9 38 2C38.3 4.2 38.4 5.8 38 8C36.2 17.8 23.6 17.3 14 20C4 22.8 -3.7 23.4 -14 22C-23.3 20.7 -30.3 19.4 -38 14C-44.4 9.5 -53.1 5.8 -52 -2Z" fill="#8b949b"/>
+  <path d="M-52 -1C-46.9 -0.9 -44.1 2.2 -40 6L-22 4C-13.9 5.8 -8.2 7.2 0 8C13.3 9.3 22.6 8.2 36 7C28.3 12.8 23 17.1 14 20C4.1 23.2 -3.7 23.4 -14 22C-23.3 20.7 -30.3 19.3 -38 14C-44.3 9.7 -59.6 -1.2 -52 -1Z" fill="#ffffff"/>
+  <path d="M-8 10L10 36L-20 18L-8 10Z" fill="#8b949b"/>
+  <circle cx="-34" cy="-6" r="3.2" fill="#1f1d1c" stroke="none"/>
+  <path d="M-12 -9L-9 1" fill="none" stroke-width="3"/>
+  <path d="M-5 -9L-2 2" fill="none" stroke-width="3"/>
+  <path d="M-40 6L-36 9L-32 5L-28 9L-24 4" fill="none" stroke-width="3"/>
+</svg>

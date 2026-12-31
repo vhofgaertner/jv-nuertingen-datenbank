@@ -1,0 +1,5 @@
+<!-- Spielstein -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-35 -35 70 70" width="140" height="140" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="0" cy="0" r="27" class="farbe" fill="#ffffff"/>
+  <circle cx="0" cy="0" r="16" fill="none"/>
+</svg>

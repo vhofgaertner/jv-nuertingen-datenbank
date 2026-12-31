@@ -1,0 +1,9 @@
+<!-- Person streckt beide Hände nach vorn -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-34 -59 113 118" width="226" height="236" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="58" cy="-25" r="12.6" fill="#e8c9a8"/>
+  <path data-naht="weg" d="M-1 -14.5L48.2 -13.1L49.9 -38.1L1 -43.5L-1 -14.5Z" class="farbe" fill="#ffffff"/>
+  <circle cx="58" cy="25" r="12.6" fill="#e8c9a8"/>
+  <path data-naht="weg" d="M1 43.5L49.9 38.1L48.2 13.1L-1 14.5L1 43.5Z" class="farbe" fill="#ffffff"/>
+  <path d="M25.2 0C25.2 27.8 13.9 50.4 0 50.4C-13.9 50.4 -25.2 27.8 -25.2 0C-25.2 -27.8 -13.9 -50.4 0 -50.4C13.9 -50.4 25.2 -27.8 25.2 0Z" class="farbe" fill="#ffffff"/>
+  <circle cx="4.8" cy="0" r="24" fill="#5b4030"/>
+</svg>

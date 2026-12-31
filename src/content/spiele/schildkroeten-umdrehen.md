@@ -16,6 +16,7 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
+bild: ../../assets/bilder/schildkroeten-umdrehen.png
 variationen: |-
   - Eine Schildkröte gilt erst als umgedreht, wenn sie im Haltegriff liegt.
   - Für Ältere: Hebel und Würgetechniken sind erlaubt. Wer abschlägt, gilt als umgedreht.
@@ -26,7 +27,7 @@ autor: Valentin Hofgärtner
 ---
 ## Ablauf
 
-- 1 bis 3 Kinder sind Fänger, sie warten in der Mitte der Matte.
-- Alle anderen sind Schildkröten und starten auf allen vieren an einer Seite.
+- 1 bis 3 Kinder sind Fänger, sie warten an einem Ende der Matte.
+- Alle anderen sind Schildkröten und starten auf allen vieren an der anderen Seite.
 - Die Schildkröten krabbeln auf die andere Seite. Die Fänger versuchen, sie auf den Rücken zu drehen.
 - Wer umgedreht wurde, ist in der nächsten Runde auch ein Fänger.

@@ -1,0 +1,14 @@
+<!-- Symbol: Ameise -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 -60 120 120" width="240" height="240" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-3 0L-16 -20L-26 -30" fill="none"/>
+  <path d="M1 0L2 -21L-3 -34" fill="none"/>
+  <path d="M5 0L16 -18L23 -30" fill="none"/>
+  <path d="M26 -4L35 -14L43 -14" fill="none"/>
+  <path d="M-3 0L-16 20L-26 30" fill="none"/>
+  <path d="M1 0L2 21L-3 34" fill="none"/>
+  <path d="M5 0L16 18L23 30" fill="none"/>
+  <path d="M26 4L35 14L43 14" fill="none"/>
+  <path d="M-5 0C-5 8.7 -15.3 14 -24 14C-32.7 14 -43 8.7 -43 0C-43 -8.7 -32.7 -14 -24 -14C-15.3 -14 -5 -8.7 -5 0Z" fill="#5b4030"/>
+  <path d="M10 0C10 4.9 4.9 8.5 0 8.5C-4.9 8.5 -10 4.9 -10 0C-10 -4.9 -4.9 -8.5 0 -8.5C4.9 -8.5 10 -4.9 10 0Z" fill="#5b4030"/>
+  <path d="M34 0C34 6.5 27.5 12 21 12C14.5 12 8 6.5 8 0C8 -6.5 14.5 -12 21 -12C27.5 -12 34 -6.5 34 0Z" fill="#5b4030"/>
+</svg>

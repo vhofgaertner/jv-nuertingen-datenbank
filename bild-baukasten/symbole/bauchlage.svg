@@ -1,0 +1,9 @@
+<!-- Auf den Bauch legen: vereinfacht und kräftig, damit es auch klein zu erkennen ist -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-82 -56 150 112" width="300" height="224" stroke="#1f1d1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M13.3 -8.1L52.5 -28.0C65.9 -34.0 56.8 -54.0 43.5 -48.0L2.7 -31.9Z" fill="#ffffff"/>
+  <path d="M-27.0 -27.0L-65.1 -29.0C-81.0 -30.2 -82.9 -6.3 -66.9 -5.0L-29.0 -1.0Z" fill="#ffffff"/>
+  <path d="M2.7 31.9L43.5 48.0C56.8 54.0 65.9 34.0 52.5 28.0L13.3 8.1Z" fill="#ffffff"/>
+  <path d="M-29.0 1.0L-66.9 5.0C-82.9 6.3 -81.0 30.2 -65.1 29.0L-27.0 27.0Z" fill="#ffffff"/>
+  <path d="M24 0C24 20 20 32 6 32C-8 32 -20 28 -32 27C-40 26 -42 14 -42 0C-42 -14 -40 -26 -32 -27C-20 -28 -8 -32 6 -32C20 -32 24 -20 24 0Z" fill="#ffffff"/>
+  <circle cx="33" cy="0" r="21" fill="#5b4030"/>
+</svg>

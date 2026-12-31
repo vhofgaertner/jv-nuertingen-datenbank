@@ -16,6 +16,7 @@ niveau:
   - Fortgeschrittene
 material:
   - 1–2 umgedrehte Matten oder eine Weichbodenmatte
+bild: ../../assets/bilder/krankenhaus.png
 verwandteSpiele:
   - klofange
 autor: Valentin Hofgärtner
