@@ -575,7 +575,7 @@ const bilder = [];
 for (const name of gewuenscht.length ? gewuenscht : alle) {
   if (!alle.includes(name)) throw new Error(`„${name}“ gibt es in szenen/ nicht. Vorhanden: ${alle.join(', ')}`);
   const { default: beschreibung } = await import(pathToFileURL(path.join(HIER, 'szenen', `${name}.mjs`)));
-  bilder.push([name, beschreibung.zeichnung ? svg(BREITE, HOEHE, [beschreibung.zeichnung]) : bild(name, beschreibung)]); // zeichnung: fertiges SVG statt einer Szene auf der Matte
+  bilder.push([name, bild(name, beschreibung)]);
 }
 alsPng(bilder);
 for (const [name] of bilder) console.log(`fertig: src/assets/bilder/${name}.png`);

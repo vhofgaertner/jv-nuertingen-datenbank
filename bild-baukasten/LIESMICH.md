@@ -32,7 +32,7 @@ Auf der Seite erscheint es, sobald im Eintrag `bild: ../../assets/bilder/klofang
 
 Eine Datei in `szenen/` anlegen, benannt nach dem Titel des Spiels (Kleinbuchstaben, Bindestriche, ä = ae). Am einfachsten eine ähnliche Szene kopieren und anpassen.
 
-Alle Sammlungen (z. B. Tiergänge) haben dasselbe Bild `sammlung`, eine Mappe auf Weiß. Es ist die einzige Szene ohne Matte und steht als fertiges SVG in `zeichnung`.
+Der Kartenstapel für Sammlungen und die Karte für Einträge ohne Titelbild gehören nicht hierher, sie stehen in `src/components/Symbole.tsx`.
 
 - `feld: [9, 6]` ist die Größe des Bildausschnitts, immer im Verhältnis 3:2. Die Matte füllt das ganze Bild. Ein Paar oder ein kleiner Kreis: `[6, 4]`, normal: `[9, 6]`, große Aufbauten: `[12, 8]`.
 - Eine Matte (in echt 1 x 1 m) ist in diesen Maßen 1,5 x 1,5 groß, weil auch die Personen größer gezeichnet sind als in echt. Fugen liegen also bei 1.5, 3, 4.5 …

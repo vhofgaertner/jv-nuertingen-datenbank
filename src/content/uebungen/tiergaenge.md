@@ -1,6 +1,7 @@
 ---
 titel: Tiergänge
 kurz: Sammlung von Tierbewegungen, mit denen die Kinder in Bahnen die Matte überqueren.
+sammlung: true
 bereich:
   - Aufwärmen
 gruppengroesse:
@@ -14,7 +15,6 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
-bild: ../../assets/bilder/sammlung.png
 variationen: |-
   - Ein Kind macht ein Tier vor, die anderen raten und machen es nach.
   - Alle Kinder laufen durcheinander und machen auf Kommando ein Tier nach (z.B. Elefant mit Rüssel, Käfer auf dem Rücken liegend, Flamingo auf einem Bein, Robbe liegt auf dem Boden und greift die Füße, ...).

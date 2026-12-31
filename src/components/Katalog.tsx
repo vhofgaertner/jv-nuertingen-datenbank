@@ -1,6 +1,7 @@
 /** Übersicht mit Suche, Filtern und Karten. Läuft im Browser. */
 import { useEffect, useMemo, useState } from 'react';
 import type { Filter, KatalogEintrag } from '../lib/daten';
+import { Karte, Kartenstapel, SammlungsZeichen } from './Symbole';
 
 interface Props {
   eintraege: KatalogEintrag[];
@@ -10,7 +11,7 @@ interface Props {
 type Auswahl = Record<string, string[]>;
 
 /** Ab diesem Anteil an Einträgen mit Titelbild gibt es die Kacheln mit Bild. In einer Kategorie reichen wenige Bilder,
- *  bei „Alle“ müssen es fast alle sein: Sonst stehen dort die Spiele mit Bild zwischen lauter Techniken ohne */
+ *  bei „Alle“ müssen es fast alle sein: Sonst stehen dort die Spiele zwischen lauter Techniken mit demselben allgemeinen Bild */
 const BILDANTEIL = { kategorie: 0.2, alle: 0.9 };
 
 /** Für die Suche: Kleinbuchstaben ohne Akzente, Bindestriche und Leerzeichen ("osotogari" findet "O-soto-gari") */
@@ -59,10 +60,10 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
     localStorage.setItem('ansicht', a);
     localStorage.setItem('kachelbilder', bilder ? 'ja' : 'nein');
   };
-  // Die Ansicht mit Bildern gibt es nur, wenn genug Einträge eines haben (siehe BILDANTEIL). Gezählt wird ohne Filter, damit der Knopf beim Filtern nicht verschwindet.
+  // Die Ansicht mit Bildern gibt es nur, wenn genug Einträge eines haben (siehe BILDANTEIL), der Kartenstapel der Sammlungen zählt mit. Gezählt wird ohne Filter, damit der Knopf beim Filtern nicht verschwindet.
   const bilderMoeglich = useMemo(() => {
     const alle = eintraege.filter((e) => !typ || e.typ === typ);
-    return alle.length > 0 && alle.filter((e) => e.vorschau).length / alle.length >= (typ ? BILDANTEIL.kategorie : BILDANTEIL.alle);
+    return alle.length > 0 && alle.filter((e) => e.vorschau || e.sammlung).length / alle.length >= (typ ? BILDANTEIL.kategorie : BILDANTEIL.alle);
   }, [eintraege, typ]);
   const zeigtBilder = bilderMoeglich && mitBild && ansicht === 'kacheln';
   useEffect(() => {
@@ -285,11 +286,11 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
             <ul className={`raster${ansicht === 'liste' ? ' liste' : ''}`}>
               {treffer.map((e) => (
                 <li key={`${e.typ}/${e.id}`}>
-                  {/* Ohne Bild kein Platzhalter: die Karte zeigt dafür mehr Text und oben einen Streifen in der Farbe der Kategorie */}
-                  <a className={`karte farbe-${e.typ}${zeigtBilder && e.vorschau ? '' : ' ohne-bild'}`} href={e.link}>
-                    {zeigtBilder && e.vorschau && (
+                  {/* Ansicht mit Bildern: Einträge ohne Titelbild bekommen das allgemeine Bild (Karte oder Kartenstapel). Ansicht ohne Bilder: mehr Text und oben ein Streifen in der Farbe der Kategorie */}
+                  <a className={`karte farbe-${e.typ}${zeigtBilder ? '' : ' ohne-bild'}`} href={e.link}>
+                    {zeigtBilder && (
                       <div className="vorschau">
-                        <img src={e.vorschau} alt="" loading="lazy" width={480} height={320} />
+                        {e.vorschau ? <img src={e.vorschau} alt="" loading="lazy" width={480} height={320} /> : e.sammlung ? <Kartenstapel /> : <Karte />}
                         <span className={`typ typ-${e.typ}`}>{e.typName}</span>
                       </div>
                     )}
@@ -298,6 +299,7 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
                         <span>
                           {e.titel}
                           {e.hatVideo && <span className="video-klein" title="Mit Video">▶</span>}
+                          {e.sammlung && <SammlungsZeichen />}
                         </span>
                         <span className={`typ typ-${e.typ}`}>{e.typName}</span>
                       </h3>

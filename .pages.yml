@@ -54,6 +54,7 @@ content:
       - &titel { name: titel, label: Titel, type: string, required: true }
       - &alternativeNamen { name: alternativeNamen, label: Alternative Namen, type: string, list: true, description: 'Optional. Unter welchen Namen ist es noch bekannt? Ein Name pro Zeile. Die Suche findet den Eintrag dann auch darüber.' }
       - &kurz { name: kurz, label: Kurzbeschreibung, type: text, description: 'Optional. 1–2 Sätze für die Karte in der Übersicht. Leer lassen: Dann steht dort der Anfang der Beschreibung.' }
+      - &sammlung { name: sammlung, label: Sammlung, type: boolean, description: 'Optional, lässt sich jederzeit nachtragen. Einschalten, wenn der Eintrag mehrere kleine Spiele oder Übungen zusammenfasst (z. B. Tiergänge). In der Übersicht erscheint dann ein kleiner Kartenstapel hinter dem Titel und, wenn das Titelbild fehlt, ein großer als Bild.' }
       - name: spielform
         label: Spielform
         type: select
@@ -140,6 +141,7 @@ content:
       - *titel
       - *alternativeNamen
       - *kurz
+      - *sammlung
       # WO / WAS wird trainiert
       - name: bereich
         label: Bereich

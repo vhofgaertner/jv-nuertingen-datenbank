@@ -1,6 +1,7 @@
 ---
 titel: Partnerduelle am Platz
 kurz: Sammlung kurzer Zweikämpfe im Stand und am Boden.
+sammlung: true
 spielform:
   - Kämpfen
 gruppengroesse:

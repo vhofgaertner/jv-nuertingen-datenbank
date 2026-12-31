@@ -4,6 +4,7 @@ alternativeNamen:
   - Staffellauf
   - Parcours
 kurz: Sammlung kurzer Staffeln, bei denen immer eine Person oder ein Paar unterwegs ist und die anderen warten.
+sammlung: true
 spielform:
   - Staffel
 gruppengroesse:

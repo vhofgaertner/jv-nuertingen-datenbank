@@ -1,6 +1,7 @@
 ---
 titel: Partnerübungen über die Matte
 kurz: Sammlung von Übungen zum Aufwärmen, bei denen sich zwei Partner gemeinsam von einer Mattenseite zur anderen bewegen.
+sammlung: true
 bereich:
   - Aufwärmen
 gruppengroesse:
@@ -15,7 +16,6 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
-bild: ../../assets/bilder/sammlung.png
 variationen: |-
   - Auf dem Rückweg eine andere Übung machen.
   - Nach jeder Bahn den Partner wechseln.

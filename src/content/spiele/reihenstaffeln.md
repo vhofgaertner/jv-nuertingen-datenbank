@@ -1,6 +1,7 @@
 ---
 titel: Reihenstaffeln
 kurz: Sammlung kurzer Staffeln, bei denen das ganze Team in einer Reihe steht und gleichzeitig mitmacht.
+sammlung: true
 spielform:
   - Staffel
   - Kooperation

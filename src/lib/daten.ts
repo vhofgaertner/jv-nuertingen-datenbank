@@ -13,7 +13,7 @@ export const typLabel = (typ: string) => SAMMLUNGEN.find((s) => s.name === typ)?
 export const felderVon = (typ: string) => SAMMLUNGEN.find((s) => s.name === typ)!.fields;
 
 /** Felder mit eigener Darstellung, die nicht im Steckbrief auftauchen (dazu alle Textfelder, siehe textFelder) */
-const SONDERFELDER = new Set(['titel', 'kurz', 'bild', 'videos', 'entwurf', 'body', 'autor', 'quelle']);
+const SONDERFELDER = new Set(['titel', 'kurz', 'sammlung', 'bild', 'videos', 'entwurf', 'body', 'autor', 'quelle']);
 export const steckbriefFelder = (typ: string) =>
   felderVon(typ).filter((f) => !SONDERFELDER.has(f.name) && f.type !== 'reference' && f.type !== 'rich-text');
 /** Zusätzliche Textfelder (rich-text außer body), z. B. Variationsmöglichkeiten: eigener Abschnitt unter der Beschreibung */
@@ -135,6 +135,7 @@ export interface KatalogEintrag {
   kurz: string;
   link: string;
   vorschau: string | null;
+  sammlung: boolean; // fasst mehrere kleine Spiele oder Übungen zusammen
   hatVideo: boolean;
   neu: string | null; // wann dazugekommen (ISO), siehe hinzugefuegt.ts
   werte: Record<string, string[]>; // Filterwerte je Feld
@@ -214,6 +215,7 @@ export async function fuerKatalog(e: Eintrag): Promise<KatalogEintrag> {
     kurz: hatKurz ? d.kurz || anriss(e.body) : details.join(' · ') || anriss(e.body),
     link: eintragLink(e),
     vorschau,
+    sammlung: Boolean(d.sammlung),
     hatVideo: d.videos.length > 0,
     neu: hinzugefuegt(e.filePath),
     werte,

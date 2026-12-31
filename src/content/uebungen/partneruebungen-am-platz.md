@@ -1,6 +1,7 @@
 ---
 titel: Partnerübungen am Platz
 kurz: Sammlung von Kraft- und Gleichgewichtsübungen zu zweit, für die man keinen Laufweg braucht.
+sammlung: true
 bereich:
   - Aufwärmen
 gruppengroesse:
@@ -16,7 +17,6 @@ alter:
 niveau:
   - Einsteiger
   - Fortgeschrittene
-bild: ../../assets/bilder/sammlung.png
 variationen: |-
   - Nach Wiederholungen oder auf Zeit, z. B. 30 Sekunden pro Übung.
   - Als Stationen: Jedes Paar macht eine andere Übung, auf Signal wird gewechselt.

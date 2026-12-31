@@ -116,7 +116,17 @@ input.suche:focus { outline: none; border-color: var(--akzent); } /* beim Tippen
 .karte:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgb(0 0 0 / 0.1); } /* nur anheben und Schatten, der Rand bleibt */
 .vorschau { position: relative; aspect-ratio: 3 / 2; overflow: hidden; background: var(--linie); }
 .vorschau img { width: 100%; height: 100%; object-fit: cover; }
-/* Karte ohne Bild: kein Platzhalter, stattdessen farbiger Streifen oben, Etikett vor dem Titel und mehr Zeilen Text */
+/* Allgemeines Bild für Einträge ohne Titelbild, hell und dunkel gleich wie die gezeichneten Bilder */
+.ersatzbild { display: block; width: 100%; height: 100%; background: #fff; fill: #fff; stroke: #9a958c; stroke-width: 12; stroke-linejoin: round; }
+.ersatzbild .hell { fill: #e6efe3; } .ersatzbild .mittel { fill: #cfe0cb; } .ersatzbild .dunkel { fill: #adc9a7; }
+.farbe-techniken .ersatzbild .hell { fill: #e6edf6; } .farbe-techniken .ersatzbild .mittel { fill: #cddaea; } .farbe-techniken .ersatzbild .dunkel { fill: #a9bfda; }
+.farbe-uebungen .ersatzbild .hell { fill: #faf0d0; } .farbe-uebungen .ersatzbild .mittel { fill: #f5e5b5; } .farbe-uebungen .ersatzbild .dunkel { fill: #e6cf8e; }
+/* Zeichen für Sammlungen: kleiner Kartenstapel, kräftiger als das große Bild, damit man ihn erkennt */
+.stapel-klein { display: block; width: 100%; fill: #fff; stroke: #1f1d1c; stroke-width: 1.5; }
+.stapel-klein .mittel { fill: #7fbf9c; } .farbe-techniken .stapel-klein .mittel { fill: #8fb0e4; } .farbe-uebungen .stapel-klein .mittel { fill: #e2bb52; }
+.stapel-klein .dunkel { fill: #4b8f6b; } .farbe-techniken .stapel-klein .dunkel { fill: #5878ad; } .farbe-uebungen .stapel-klein .dunkel { fill: #b98f2c; }
+.karte h3 .sammlung { display: inline-block; width: 19px; margin-left: var(--a2); vertical-align: -0.2em; }
+/* Ansicht ohne Bilder: farbiger Streifen oben, Etikett vor dem Titel und mehr Zeilen Text */
 .karte.ohne-bild { border-top: 4px solid var(--farbe); }
 .karte.ohne-bild h3 { display: grid; justify-items: start; row-gap: var(--a2); }
 .karte.ohne-bild h3 .typ { display: inline-block; order: -1; }
@@ -183,6 +193,7 @@ input.suche:focus { outline: none; border-color: var(--akzent); } /* beim Tippen
   .logo .nur-handy { display: inline; }
   .logo img { width: 36px; height: 36px; }
   .typen { margin-top: var(--a1); } /* Reiter näher ans Suchfeld */
+  .typen button { padding-inline: clamp(var(--a1), 1.6vw, var(--a4)); } /* schrumpft mit dem Fenster, sonst passen die Reiter knapp über 480px nicht nebeneinander */
   /* Am Handy zeigt nur die Farbe die Kategorie: Punkt im Reiter (als Legende), Streifen an Karte und Listenzeile.
      Die Etiketten würden auf den kleinen Bildern viel verdecken, sie bleiben nur für Vorleseprogramme da */
   .farbe-spiele { --farbe: #4fae80; } .farbe-techniken { --farbe: #5b8bdb; } .farbe-uebungen { --farbe: #d9b44a; } /* in beiden Modi kräftig, sonst sind schmale Streifen schwer zu unterscheiden */
