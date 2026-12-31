@@ -54,10 +54,10 @@ export default function Katalog({ eintraege, filter, typen }: Props) {
     localStorage.setItem('ansicht', a);
     localStorage.setItem('kachelbilder', bilder ? 'ja' : 'nein');
   };
-  // Kacheln mit und ohne Bild nebeneinander sehen unruhig aus. Bilder gibt es deshalb nur in einer Kategorie,
-  // in der fast alle Einträge eines haben. Gezählt wird die ganze Kategorie, damit der Knopf beim Filtern nicht verschwindet.
+  // Kacheln mit und ohne Bild nebeneinander sehen unruhig aus. Bilder gibt es deshalb nur,
+  // wenn fast alle Einträge der Kategorie eines haben, bei „Alle“ fast alle Einträge überhaupt. Gezählt wird ohne Filter, damit der Knopf beim Filtern nicht verschwindet.
   const bilderMoeglich = useMemo(() => {
-    const alle = eintraege.filter((e) => e.typ === typ);
+    const alle = eintraege.filter((e) => !typ || e.typ === typ);
     return alle.length > 0 && alle.filter((e) => e.vorschau).length / alle.length >= BILDANTEIL;
   }, [eintraege, typ]);
   const zeigtBilder = bilderMoeglich && mitBild && ansicht === 'kacheln';

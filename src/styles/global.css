@@ -117,7 +117,9 @@ input.suche:focus { outline: none; border-color: var(--akzent); } /* beim Tippen
 .karte.ohne-bild h3 { display: grid; justify-items: start; row-gap: var(--a2); }
 .karte.ohne-bild h3 .typ { display: inline-block; order: -1; }
 .karte.ohne-bild .kurz { -webkit-line-clamp: 8; }
-.vorschau .typ { position: absolute; top: var(--a2); left: var(--a2); }
+/* Etikett auf dem Bild: Nur der Hintergrund ist durchsichtig, damit die Zeichnung darunter zu sehen ist. Feste helle Farben, weil die Bilder in beiden Modi gleich aussehen */
+.vorschau .typ { position: absolute; top: var(--a2); left: var(--a2); color: #111; background: rgb(79 174 128 / 0.5); }
+.vorschau .typ-techniken { background: rgb(111 155 224 / 0.5); } .vorschau .typ-uebungen { background: rgb(217 180 74 / 0.5); }
 .karte .text { display: flex; flex-direction: column; gap: var(--a1); flex: 1; padding: var(--a3) var(--a3) var(--a4); }
 .karte h3 { margin: 0; font-size: var(--s-text); line-height: 1.3; }
 .karte p { margin: 0; }
@@ -176,8 +178,8 @@ input.suche:focus { outline: none; border-color: var(--akzent); } /* beim Tippen
   .logo .nur-handy { display: inline; }
   .logo img { width: 36px; height: 36px; }
   .typen { margin-top: var(--a1); } /* Reiter näher ans Suchfeld */
-  /* Liste in einer Kategorie: alle Etiketten wären gleich, der Reiter nennt die Kategorie schon */
-  .raster.liste.in-kategorie .karte h3 .typ { display: none; }
+  /* In einer Kategorie: alle Etiketten wären gleich, der Reiter nennt die Kategorie schon. Auf den kleinen Bildern würden sie außerdem viel verdecken */
+  .raster.in-kategorie .karte .typ { display: none; }
   .liste .karte .text { flex-wrap: wrap; row-gap: var(--a1); white-space: normal; }
 }
 @media (max-width: 480px) {
