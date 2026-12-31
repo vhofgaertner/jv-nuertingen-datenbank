@@ -50,7 +50,9 @@ Eine Datei in `szenen/` anlegen, benannt nach dem Titel des Spiels (Kleinbuchsta
 | `person(x, y, { arme: { links: [x, y] }, beine: { rechts: [x, y] } })` | führt einzelne Arme oder Beine bis zu einem Ort |
 | `person(x, y, { waagerecht: true, arme: … })` | die Arme sind waagerecht auf Schulterhöhe gestreckt und gehen ohne Strich in die Schulter über. Gilt es nur für einen Arm: `waagerecht: 'links'`. Im Liegen ist das von selbst so (abschalten mit `false`). Geht auch mit `'haende-vor'` und `'hand-vor'` |
 | `person(x, y, { springt: true })` | in der Luft: Neben der Person liegt ihr Schatten auf der Matte. Mit einer Zahl die Höhe in Metern, z. B. `springt: 1.2` |
-| `person(x, y, { blass: 0.45 })` | dieselbe Person kurz vorher, z. B. vor dem Umfallen. Danach beiden dieselbe Haarfarbe geben: `vorher.haar = nachher.haar` |
+| `person(x, y, { blass: 0.45 })` | dieselbe Person kurz vorher, z. B. vor dem Umfallen. Danach beiden dasselbe Aussehen geben: `wie(vorher, nachher)` |
+| `wie(person, vorbild)` | dieselbe Person noch einmal, z. B. in der zweiten Hälfte eines geteilten Bildes: gleiche Haut- und Haarfarbe |
+| `person(x, y, { haut: 'dunkel' })` | legt die Hautfarbe fest: `'hell'`, `'mittel'` oder `'dunkel'`. Ohne Angabe wechselt sie von selbst |
 | `person(x, y, { haende: 'flach', arme: … })` | Handflächen statt runder Hände, z. B. wenn zwei sich gegeneinander drücken (Personen, die nach rechts oder links schauen) |
 | `schlag([x, y], richtung, { klein })` | drei kurze Striche, wo etwas auf die Matte schlägt, z. B. eine Hand bei der Fallschule oder ein geworfener Stab. `richtung` zeigt vom Körper weg. `klein: true`: nur zwei kurze Striche, wenn viele klatschen |
 | `person(x, y, { arme: false })` | ohne hängende Arme, z. B. in einem engen Pulk. Führt man einen Arm irgendwohin, fällt der hängende Arm auf dieser Seite von selbst weg |
@@ -86,6 +88,7 @@ Liegen zwei Personen übereinander, am besten `'rumpf'` oder `'rumpf-ruecken'` n
 ### Darum kümmert sich das Skript selbst
 
 - Gürtel: höchstens zwei Farben pro Bild, von Bild zu Bild andere. Passt die Mischung nicht, in der Szene neben `feld` selbst festlegen: `guertel: ['gelb', 'gruen']` (möglich sind `gelb`, `orange`, `gruen`, `blau`, `braun`).
+- Hautfarben: Die meisten Personen sind hell, etwa jede fünfte hat mittlere oder dunkle Haut, auch mancher Trainer. Passt es zur Rolle nicht (z. B. dunkle Haut gerade im schwarzen Team), mit `haut` selbst festlegen.
 - Symbole sitzen genau in der Mitte ihrer Scheibe oder Blase und wirken gleich groß.
 - Marken stehen immer im gleichen, kleinen Abstand neben der Person.
 - Pfeile enden kurz vor Personen und Geräten und laufen unter ihnen durch.
@@ -113,6 +116,7 @@ Eine SVG-Datei in `bauteile/` oder `symbole/` anlegen, am besten eine vorhandene
 - Inhalt gleichmäßig über das Bild verteilen: nicht an einer Stelle drängen, während woanders ein großes Stück leer bleibt. Lieber Personen und Pfeile verschieben oder das Feld verkleinern, als zum Füllen etwas dazuzuzeichnen. Das ganze Bild darf genutzt werden, auch oben links.
 - Personen sind Oval und Kreis. Bei stehenden Personen hängen die Arme eng am Körper. Ausgestreckte Arme und Beine nur zeigen, wenn sie für das Spiel wichtig sind.
 - Im Stehen und Knien ist zwischen Arm und Körper normalerweise ein Strich. Ohne Strich sind Arme, die waagerecht auf Schulterhöhe gestreckt sind (`waagerecht: true`, dazu `arme-seitlich` und `arme-beine-weit`), und die Arme aller Liegenden, damit man die Form des Judogis sieht. Liegt ein Arm am Körper, trennt sie nur eine Linie von der Hand bis zur Achsel. Greift im Stehen eine Hand tiefer oder höher, bleibt der Strich.
+- Sind in einem geteilten Bild (z. B. zwei Staffeln) auf beiden Seiten dieselben Personen, müssen Haut, Haare und Teamfarbe gleich sein: immer `wie` verwenden. Änderungen an einer Hälfte auch in der anderen machen.
 - Weiß ist normal. Blau sind Fänger, eine andere Rolle oder das zweite Team. Rot ist eine Zone. Grau ist der Trainer.
 - Kein Text im Bild, außer ganz kurzen Rufen in Sprechblasen wie „Hey“, „Hi“ und „Komm mit!“. Neue Wörter als Symbol anlegen (Großbuchstabe von -40 bis 40 hoch) und in `bauen.mjs` bei `WOERTER` eintragen. Symbole nur, wenn das Spiel sonst nicht zu erkennen ist.
 - Das Bild muss zu Ablauf, Aufbau und Hinweisen im Eintrag passen (z. B. beim Karottenziehen nicht an den Füßen ziehen). Ändert sich das Spiel, auch die Szene prüfen.

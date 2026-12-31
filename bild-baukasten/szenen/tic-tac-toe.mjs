@@ -16,6 +16,6 @@ export default {
     pfeil(getragen, [4.85, 4.5]);
     const zurueck = person(3.2, 1.5, { blick: 180, farbe: 'blau', rennt: true });
     pfeil(zurueck, [1.95, 1.5]);
-    [blau[0].haar, blau[1].haar, zurueck.haar] = ['#5b4030', '#d3b475', '#3a312d'];
+    [blau[0].aussehen.haar, blau[1].aussehen.haar, zurueck.aussehen.haar] = ['#5b4030', '#d3b475', '#3a312d'];
   },
 };

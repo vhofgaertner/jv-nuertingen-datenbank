@@ -2,7 +2,7 @@
 export default {
   feld: [9, 6],
   guertel: ['gelb', 'gruen'],
-  aufbau({ teil, person, marke, weg, trennung, umklammern }) {
+  aufbau({ wie, teil, person, marke, weg, trennung, umklammern }) {
     const musik = (x, symbol) => marke(symbol, { an: teil('musikbox', x, 5.1, { groesse: 1.25 }), seite: -90, fuellung: 1.2 });
     trennung(4.5);
     musik(0.95, 'note');
@@ -19,7 +19,7 @@ export default {
       const weiss = person(...ort(0.1, -0.2), { haltung: 'rumpf-ruecken', verdeckt: true, blick: dreh, arme: { links: ort(-0.02, -1.33), rechts: ort(0.95, 0.35) }, beine: { links: ort(-1.4, -0.5), rechts: ort(-1.4, 0.15) } });
       const blau = person(...ort(0.03, 0.1), { haltung: 'verbeugt', blick: dreh - 90, farbe: 'blau', arme: { links: [ort(-0.33, -0.6), ort(0.34, -0.86)], rechts: [ort(0.41, -0.6), ort(-0.24, -0.89)] }, beine: { links: [ort(-0.42, 0.6), ort(-0.32, 1.05)], rechts: [ort(0.48, 0.6), ort(0.38, 1.05)] } });
       umklammern(blau, 'links', weiss, 'links');
-      for (const [p, vorher] of [[weiss, vonWeiss], [blau, vonBlau]]) p.haar = vorher.haar;
+      for (const [p, vorher] of [[weiss, vonWeiss], [blau, vonBlau]]) wie(p, vorher);
     };
     musik(5.5, 'note-aus');
     paar(6.6, 1.6, -6, alle[0], alle[1]);

@@ -15,7 +15,10 @@ const ZIEL = path.join(HIER, '..', 'src', 'assets', 'bilder');
 const TINTE = '#1f1d1c', GRUEN = '#9bb996', ROT = '#cf8d80', FUGE = '#f3efe6';
 const FARBEN = { weiss: '#ffffff', blau: '#7096b6', gelb: '#e2bb52', rot: '#c96f5f', orange: '#e08a3c', lila: '#9b82b5', schwarz: '#4c5057', grau: '#8d9399' };
 const SCHATTEN = '#7d9d79';
-const HAUT = '#e8c9a8', BETONT = { gelb: '#f2cf5b', lila: '#b79fd6' };
+const HAUT = '#e8c9a8'; // steht so in den Bauteilen
+const HAEUTE = { hell: { haut: HAUT }, mittel: { haut: '#bd8558', haar: '#3a312d' }, dunkel: { haut: '#80502f', haar: '#2b2422' } }; // mittel und dunkel haben immer dunkle Haare
+const HAUTFOLGE = ['hell', 'dunkel', 'hell', 'hell', 'hell', 'hell', 'mittel', 'hell', 'hell', 'hell']; // der Reihe nach, der Name des Bildes entscheidet, wo es losgeht
+const BETONT = { gelb: '#f2cf5b', lila: '#b79fd6' };
 const HAAR = '#5b4030'; // steht so in den Bauteilen und bleibt beim Trainer, alle anderen bekommen der Reihe nach diese Haarfarben:
 const HAARE = ['#5b4030', '#86613f', '#d3b475', '#3a312d', '#5b4030', '#d3b475', '#86613f', '#5b4030', '#3a312d', '#d3b475'];
 const GURT = '#d3a43b'; // steht so in den Bauteilen
@@ -198,7 +201,8 @@ function gleichmaessig(p, schritt = 2) { // gleich lange Schritte (cm)
 
 // ---------- Ein Bild ----------
 // Alle Orte in Metern (= Matten), gemessen von der linken oberen Ecke. 0 Grad = nach rechts, 90 Grad = nach unten
-function bild(name, { feld = [9, 6], matten = [0, 0], rot = [], fugen, guertel = GURTPAARE[[...name].reduce((n, z) => (n * 31 + z.charCodeAt(0)) % 9973, 7) % GURTPAARE.length], aufbau }) {
+const nummer = (name) => [...name].reduce((n, z) => (n * 31 + z.charCodeAt(0)) % 9973, 7); // aus dem Namen des Bildes, immer dieselbe
+function bild(name, { feld = [9, 6], matten = [0, 0], rot = [], fugen, guertel = GURTPAARE[nummer(name) % GURTPAARE.length], aufbau }) {
   if (Math.abs(feld[0] / feld[1] - 1.5) > 0.001) throw new Error(`${name}: Das Feld muss das Verhältnis 3:2 haben, z. B. 6 x 4, 9 x 6 oder 12 x 8.`);
   const m = BREITE / (feld[0] * 100); // Bildpunkte je cm
   let koepfe = 0, gurte = 0;
@@ -225,11 +229,12 @@ function bild(name, { feld = [9, 6], matten = [0, 0], rot = [], fugen, guertel =
     const rumpf = laden('bauteile', was).inhalt.match(/ d="(M[\d.]+ 0C[^"]*)"[^>]*class="farbe"/)[1], id = `aussen-${++ausschnitte}`;
     return `<clipPath id="${id}"><path clip-rule="evenodd" d="M-300 -300L300 -300L300 300L-300 300Z${rumpf}"/></clipPath>\n<g clip-path="url(#${id})">\n${arm}\n</g>\n${flick}`;
   };
-  const koerperSvg = ({ was, blass, verdeckt, waagerecht, gurt, x, y, drehung, sx, sy, farbe, glieder, haar, ohne, nur, flicken = {}, flick }) => {
+  const koerperSvg = ({ was, blass, verdeckt, waagerecht, gurt, x, y, drehung, sx, sy, farbe, glieder, aussehen, ohne, nur, flicken = {}, flick }) => {
     const glatt = (t) => (verdeckt ? t.split('\n').filter((z) => !z.includes(GURT) && !/fill="none"/.test(z)).join('\n') : t); // liegt jemand darauf: ohne Gürtel und Revers, sonst schauen Reste davon hervor
-    const roh = glatt(ohneArme(waagerecht ? laden('bauteile', was).inhalt : laden('bauteile', was).inhalt.replaceAll(' data-naht="weg"', ''), ohne)).replaceAll(HAAR, haar ?? HAAR).replaceAll(GURT, gurt ?? GURT), arme = '<!--arme-->'; // steht in der Datei, wenn die Arme nicht ganz unten liegen sollen
+    const roh = glatt(ohneArme(waagerecht ? laden('bauteile', was).inhalt : laden('bauteile', was).inhalt.replaceAll(' data-naht="weg"', ''), ohne)).replaceAll(HAAR, HAEUTE[aussehen?.haut]?.haar ?? aussehen?.haar ?? HAAR).replaceAll(GURT, gurt ?? GURT), arme = '<!--arme-->'; // steht in der Datei, wenn die Arme nicht ganz unten liegen sollen
     const inhalt = ohneNaht(roh.includes(arme) ? roh.replace(arme, glieder.join('\n')) : [...glieder, roh, ...(nur === undefined ? Object.values(flicken).map((f) => f(1)) : [])].join('\n'), STRICH / m / sx).split('\n').slice(...(nur === undefined ? [0] : [nur * 2, nur * 2 + 2])).join('\n'); // nur: ein einzelner Arm (zwei Zeilen: Hand und Ärmel)
-    const bunt = farbe ? inhalt.replace(/class="farbe"([^>]*?) (fill|stroke)="[^"]*"/g, `class="farbe"$1 $2="${FARBEN[farbe]}"`) : inhalt;
+    const mitHaut = inhalt.replaceAll(HAUT, HAEUTE[aussehen?.haut ?? 'hell'].haut);
+    const bunt = farbe ? mitHaut.replace(/class="farbe"([^>]*?) (fill|stroke)="[^"]*"/g, `class="farbe"$1 $2="${FARBEN[farbe]}"`) : mitHaut;
     return `<g${blass ? ` opacity="${blass}"` : ''} transform="translate(${zahl(x * m)} ${zahl(y * m)}) rotate(${zahl(drehung)}) scale(${(m * sx).toFixed(4)} ${(m * sy).toFixed(4)})" stroke-width="${(STRICH / m / sx).toFixed(2)}">\n${flick ? ausserhalb(was, raender(bunt, STRICH / m / sx), flick) : raender(bunt, STRICH / m / sx)}\n</g>`;
   };
 
@@ -241,7 +246,7 @@ function bild(name, { feld = [9, 6], matten = [0, 0], rot = [], fugen, guertel =
     gesetzt.push(t);
     return t;
   }
-  function person(x, y, { blick = 0, haltung, trainer, farbe = trainer ? 'grau' : undefined, spiegeln, rennt, springt, blass, verdeckt, haende, waagerecht = /liegend|rumpf|lage/.test(haltung), arme = {}, beine = {} } = {}) { // waagerecht: Arme auf Schulterhöhe gestreckt oder im Liegen, dann ohne Strich an der Schulter. Nur ein Arm: 'links' oder 'rechts'
+  function person(x, y, { blick = 0, haltung, trainer, farbe = trainer ? 'grau' : undefined, spiegeln, rennt, springt, blass, verdeckt, haende, haut, waagerecht = /liegend|rumpf|lage/.test(haltung), arme = {}, beine = {} } = {}) { // waagerecht: Arme auf Schulterhöhe gestreckt oder im Liegen, dann ohne Strich an der Schulter. Nur ein Arm: 'links' oder 'rechts'
     const p = teil(haltung ? `person-${haltung}` : 'person', x, y, { drehung: blick, farbe, spiegeln, groesse: trainer ? TRAINER : 1 });
     p.waagerecht = waagerecht;
     p.haende = haende;
@@ -250,7 +255,8 @@ function bild(name, { feld = [9, 6], matten = [0, 0], rot = [], fugen, guertel =
       const zur = farbe === 'blau' ? guertel.filter((g) => g !== 'blau') : guertel; // Blau auf Blau sieht man nicht
       p.gurt = GUERTEL[zur[[0, 1, 0, 0, 1][gurte++ % 5] % zur.length]];
     }
-    if (!trainer) p.haar = HAARE[koepfe++ % HAARE.length];
+    p.aussehen = trainer ? { haut: haut ?? (nummer(name) % 6 ? 'hell' : 'dunkel') } : { haar: HAARE[koepfe % HAARE.length], haut: haut ?? HAUTFOLGE[(nummer(name) + koepfe) % HAUTFOLGE.length] };
+    if (!trainer) koepfe++;
     for (const [seite, ziel] of Object.entries(beine)) glied(p, 'bein', seite, ziel);
     if (!arme) for (const seite of ['links', 'rechts']) armFrei(p, seite);
     else for (const [seite, ziel] of Object.entries(arme)) glied(p, 'arm', seite, ziel, waagerecht === true || waagerecht === seite);
@@ -267,6 +273,8 @@ function bild(name, { feld = [9, 6], matten = [0, 0], rot = [], fugen, guertel =
     }
     return p;
   }
+  // Dieselbe Person noch einmal, z. B. in der zweiten Hälfte eines geteilten Bildes: gleiche Haut, gleiche Haare
+  const wie = (p, vorbild) => Object.assign(p.aussehen, vorbild.aussehen);
   // Ort am Körper einer Person, z. B. ihre rechte Schulter: punkt(p, 0, 35). Angaben in cm nach vorn und nach rechts
   const punkt = (p, vor, rechts) => aufsFeld(p, [vor, rechts]).map((v) => v / 100);
   // Ort auf einem Kreis um (x, y)
@@ -487,7 +495,7 @@ function bild(name, { feld = [9, 6], matten = [0, 0], rot = [], fugen, guertel =
     }
   }
 
-  aufbau({ teil, person, punkt, rund, halten, umklammern, einhaken, kette, marke, symbol, pfeil, weg, kreisbahn, ballweg, gurt, linie, trennung, kontakt, schlag, sprechblase });
+  aufbau({ teil, person, wie, punkt, rund, halten, umklammern, einhaken, kette, marke, symbol, pfeil, weg, kreisbahn, ballweg, gurt, linie, trennung, kontakt, schlag, sprechblase });
 
   for (const { was, umriss } of gesetzt) {
     const [x0, y0, x1, y1] = kasten(umriss), rand = FLACH.includes(was) ? 0 : RAND * feld[0] * 100;

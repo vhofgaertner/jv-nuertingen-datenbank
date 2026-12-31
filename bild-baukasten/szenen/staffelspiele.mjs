@@ -2,7 +2,7 @@
 export default {
   feld: [9, 6],
   matten: [0.85, 0],
-  aufbau({ teil, person, rund, trennung, weg }) {
+  aufbau({ wie, teil, person, rund, trennung, weg }) {
     trennung(null, 3);
     const wende = (y) => [-90, -45, 0, 45, 90].map((w) => rund(7.85, y, 0.68, w)); // um das letzte Hütchen herum
     const team = (y, unterwegs) => {
@@ -22,6 +22,6 @@ export default {
       weg([[5.85, y - 0.1], [6.9, y - 0.5], ...wende(y), [6.9, y + 0.72]]);
       return p;
     });
-    unten.forEach((p, i) => { p.haar = oben[i].haar; });
+    unten.forEach((p, i) => { wie(p, oben[i]); });
   },
 };

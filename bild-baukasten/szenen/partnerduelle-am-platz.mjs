@@ -2,7 +2,7 @@
 export default {
   feld: [9, 6],
   matten: [0.8, 0],
-  aufbau({ person, gurt, trennung }) {
+  aufbau({ wie, person, gurt, trennung }) {
     trennung(4.5, 3);
     const paare = [];
     // Push-Hands: Handfläche an Handfläche
@@ -20,6 +20,6 @@ export default {
     // Sitzduell: Fußsohlen aneinander
     paare.push(person(5.9, 4.5, { haltung: 'sitzend', blick: 0 }));
     paare.push(person(7.56, 4.5, { haltung: 'sitzend', blick: 180, farbe: 'blau' }));
-    paare.forEach((p, i) => { p.haar = paare[i % 2].haar; }); // überall dieselben zwei
+    paare.forEach((p, i) => { wie(p, paare[i % 2]); }); // überall dieselben zwei
   },
 };
