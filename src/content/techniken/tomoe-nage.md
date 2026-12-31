@@ -1,7 +1,7 @@
 ---
 titel: Tomoe-nage
 autor: Valentin
-deutsch: Kopfwurf
+deutsch: Kreiswurf / Kopfwurf
 videos:
   - url: https://www.youtube.com/watch?v=880WbHvHv6A
     titel: Kodokan Tomoe-nage Demonstration

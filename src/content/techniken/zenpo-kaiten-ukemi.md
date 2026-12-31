@@ -1,7 +1,7 @@
 ---
 titel: Zenpo-kaiten-ukemi
 autor: Valentin
-deutsch: Judorolle vorwärts
+deutsch: Judorolle vorwärts / Fallschule vorwärts
 gruppe: Ukemi
 art:
   - Grundform

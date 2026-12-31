@@ -1,7 +1,7 @@
 ---
 titel: Mae-ukemi
 autor: Valentin
-deutsch: Fallen vorwärts
+deutsch: Fallen vorwärts auf die Unterarme
 gruppe: Ukemi
 art:
   - Grundform

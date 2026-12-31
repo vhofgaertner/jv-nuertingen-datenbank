@@ -1,7 +1,7 @@
 ---
 titel: Ko-soto-gake
 autor: Valentin
-deutsch: Kleiner Außenhaken
+deutsch: Kleiner Außenhaken / Kleines äußeres Einhängen
 videos:
   - url: https://www.youtube.com/watch?v=8b6kY4s4zH4
     titel: Kodokan Ko-soto-gake Demonstration

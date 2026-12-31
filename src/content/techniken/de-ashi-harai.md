@@ -1,7 +1,7 @@
 ---
 titel: De-ashi-harai
 autor: Valentin
-deutsch: Fußfeger
+deutsch: Fußfegen
 videos:
   - url: https://www.youtube.com/watch?v=4BUUvqxi_Kk
     titel: Kodokan De-ashi-harai Demonstration

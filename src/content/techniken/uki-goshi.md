@@ -1,7 +1,7 @@
 ---
 titel: Uki-goshi
 autor: Valentin
-deutsch: Hüftschwung
+deutsch: Hüftschwung / Schwebender Hüftwurf
 videos:
   - url: https://www.youtube.com/watch?v=bPKwtB4lyOQ
     titel: Kodokan Uki-goshi Demonstration

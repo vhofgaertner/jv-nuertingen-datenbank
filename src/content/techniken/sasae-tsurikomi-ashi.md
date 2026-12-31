@@ -1,7 +1,7 @@
 ---
 titel: Sasae-tsurikomi-ashi
 autor: Valentin
-deutsch: Hebezug mit Fußsperre
+deutsch: Hebezugfußhalten / Hebezug mit Fußsperre
 videos:
   - url: https://www.youtube.com/watch?v=699i--pvYmE
     titel: Kodokan Sasae-tsurikomi-ashi Demonstration

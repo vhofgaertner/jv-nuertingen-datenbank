@@ -1,7 +1,7 @@
 ---
 titel: Utsuri-goshi
 autor: Valentin
-deutsch: Umsteige-Hüftwurf
+deutsch: Umsteige-Hüftwurf / Hüftwechselwurf
 videos:
   - url: https://www.youtube.com/watch?v=4pQd_bEnlf0
     titel: Kodokan Utsuri-goshi Demonstration

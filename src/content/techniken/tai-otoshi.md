@@ -1,7 +1,7 @@
 ---
 titel: Tai-otoshi
 autor: Valentin
-deutsch: Körperfallzug
+deutsch: Körpersturz
 videos:
   - url: https://www.youtube.com/watch?v=4x6S3Q-Ktv8
     titel: Kodokan Tai-otoshi Demonstration

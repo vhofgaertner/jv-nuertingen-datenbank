@@ -1,7 +1,7 @@
 ---
 titel: O-soto-otoshi
 autor: Valentin
-deutsch: Großer Außen-Fallwurf
+deutsch: Großer Außensturz
 videos:
   - url: https://www.youtube.com/watch?v=2DsVvDw7b8g
     titel: Kodokan O-soto-otoshi Demonstration

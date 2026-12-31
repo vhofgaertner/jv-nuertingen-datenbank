@@ -1,7 +1,7 @@
 ---
 titel: Yoko-wakare
 autor: Valentin
-deutsch: Seitliches Trennen
+deutsch: Seitliches Trennen / Seitenriss
 videos:
   - url: https://www.youtube.com/watch?v=bp1tscHlePI
     titel: Kodokan Yoko-wakare Demonstration

@@ -1,7 +1,7 @@
 ---
 titel: Morote-gari
 autor: Valentin
-deutsch: Beidhändiges Beinfassen
+deutsch: Beidhandsichel
 videos:
   - url: https://www.youtube.com/watch?v=BHLQS4K85bs
     titel: Kodokan Morote-gari Demonstration
